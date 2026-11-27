@@ -1,0 +1,4 @@
+# Locally retained cartridge builds, save data, and release archives
+*.gba
+*.sav
+/releases/*/*source.zip

@@ -1,0 +1,17 @@
+{
+  "release": "rc28",
+  "sha256": "853663864ac25b257b1c42f78513eadc96112caf596c20279ae94ece7cb338c7",
+  "rom_bytes": 16777216,
+  "header_checksum_valid": true,
+  "save_schema": 24,
+  "ewram_used_bytes": 248620,
+  "ewram_free_bytes": 13524,
+  "host_tests": {
+    "rc25": "passed",
+    "rc26": "passed",
+    "rc27": "passed",
+    "rc28": "passed"
+  },
+  "native_mgba": "pending",
+  "clean_archive_rebuild": "not verified"
+}
