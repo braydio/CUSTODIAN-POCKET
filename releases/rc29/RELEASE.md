@@ -18,3 +18,8 @@ RC29 ROM SHA-256: `87b71b2654e096184ebaf1ddc95db7103e1c6ab5d65e5191b1c9e5b081579
 ROM bytes: 16777216; EWRAM allocated: 248620; EWRAM remaining: 13524. Header checksum valid.
 
 The full source archive, ROM, cumulative manual, preview and patch are provided in the development conversation. This release record does not imply that the complete RC28/RC29 source tree or binary release has been imported into GitHub.
+
+
+## Local consolidation
+
+The source tree was reconstructed from the exact RC28 archive and the committed RC29 delta. A local source archive is retained beside this record; its checksum is recorded in `CUSTODIAN-RC29-validation.json`. A local packed rebuild produced a 16 MiB ROM, but its checksum differs from the release checksum, so it is not treated as the canonical RC29 cartridge. The RC28 ROM remains the latest checksum-verified cartridge in the local release folder.

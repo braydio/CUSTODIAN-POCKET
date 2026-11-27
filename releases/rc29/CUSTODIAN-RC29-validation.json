@@ -1,0 +1,32 @@
+{
+  "release": "rc29",
+  "sha256": "87b71b2654e096184ebaf1ddc95db7103e1c6ab5d65e5191b1c9e5b081579ac2",
+  "rom_bytes": 16777216,
+  "header_checksum_valid": true,
+  "save_schema": 25,
+  "ewram_used_bytes": 248620,
+  "ewram_free_bytes": 13524,
+  "host_tests": {
+    "rc26": "passed",
+    "rc27": "passed",
+    "rc28": "passed",
+    "rc29": "passed",
+    "rc25": "interrupted (timeout)"
+  },
+  "native_mgba": "pending",
+  "clean_archive_rebuild": "not verified",
+  "local_reconstruction": {
+    "baseline_release": "rc28",
+    "baseline_source_sha256": "773d01dc9a3c4e91183f63c0ed6808faadb03b3f3afe80ebc1560e0900e0c9b5",
+    "delta_commit": "2bb7eeae2ae398ea0831787b6372f07195c09d46",
+    "restore_utility_commit": "282a7a7ff81646d8645ffe327bad06efb06d9ab0",
+    "source_archive": "CUSTODIAN-GBA-v1.0.0-rc29-source.zip",
+    "source_archive_sha256": "affc6008b05316e94744605bca4b95b494659c289a7651a8534ac74ed45b85c1",
+    "local_build_attempt": {
+      "status": "checksum_mismatch",
+      "expected_rom_sha256": "87b71b2654e096184ebaf1ddc95db7103e1c6ab5d65e5191b1c9e5b081579ac2",
+      "local_rom_sha256": "a5bd532edfc7b6a4c74082684ac80fd95e4043274b81192f56aa86b86d43a267",
+      "local_rom_bytes": 16777216
+    }
+  }
+}
