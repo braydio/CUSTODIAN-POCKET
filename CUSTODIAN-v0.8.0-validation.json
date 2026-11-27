@@ -1,0 +1,71 @@
+{
+  "version": "0.8.0",
+  "rom_bytes": 8388608,
+  "rom_sha256": "dc2b77a8a5787acdf4b68ea578cc61a3c51b17f3c4ef3e7ac2b6f98bf2a1809e",
+  "header_checksum": "pass",
+  "iwram_code_bytes": 20880,
+  "iwram_bss_bytes": 240,
+  "ewram_bytes": 225472,
+  "ewram_remaining_bytes": 36672,
+  "ewram_change_bytes": 0,
+  "phase_seconds": {
+    "day": 120,
+    "dusk": 30,
+    "night": 90,
+    "dawn": 30
+  },
+  "solar_per_array": {
+    "day": 4,
+    "dusk": 2,
+    "night": 0,
+    "dawn": 2
+  },
+  "simulation_hz": 30,
+  "battery": {
+    "capacity_watt_ticks": 10800,
+    "capacity_watt_seconds": 360,
+    "max_charge_and_discharge_watts": 4,
+    "cost": {
+      "scrap": 3,
+      "stone": 2,
+      "metal": 2,
+      "electronics": 1
+    }
+  },
+  "lamp": {
+    "power_watts": 1,
+    "radius_px": 34,
+    "cost": {
+      "scrap": 1,
+      "stone": 1,
+      "metal": 1,
+      "electronics": 1
+    }
+  },
+  "host_tests": {
+    "preview_sites.py": "pass",
+    "test_industrial.py": "pass",
+    "test_presentation.py": "pass",
+    "test_automation.py": "pass",
+    "test_manufacturing.py": "pass",
+    "test_hostile.py": "pass",
+    "test_survival.py": "pass"
+  },
+  "survival_validation": [
+    "real-map full cycle: 8100 ticks, 81 extractor items (27 at night), battery-powered turret shot and defeated sentinel, no power interruptions, exact energy conservation",
+    "cycle phases: 3600/900/2700/900 ticks; pause and topology refresh preserve clock/energy",
+    "energy network: isolated grids, exact last charge, no negative charge, charge rate, charged demolition clears energy, battery-only fabrication recipe and empty shutdown passed",
+    "lighting: 1454 illuminated native pixels; no aliases when unpowered; daylight and Operator colors preserved",
+    "cycle and energy cadence identical at 15/30/60 Hz simulated presentation"
+  ],
+  "unchanged_baseline_data_sha256": {
+    "world.h": "a4d52d3c64d4a03bdf1e25ace8fe3e1485f58b6eae52351e747686c97d8f06e1",
+    "assets.h": "6b3210c0a895408156ed8df8c27a4be829220095f84d851dc227bac3d0286b6f",
+    "industrial.h": "15d57a58a0e4413301889058d284efb5d38dd3c93f2529e7cc296f84cab43f0e",
+    "world.png": "963d900a94bc871239c59260ed4e00e69ab0cd540e673b3cf45dc8a6bf93d88e",
+    "world.json": "c0a90bd79dc32a89034d3d72dc437c2d61f7a19a3740b87957826cf709a1cbb2"
+  },
+  "legacy_tests_note": "Long automation/manufacturing tests explicitly hold daylight to preserve baseline uninterrupted-power scenario; new survival suite tests live day/night.",
+  "actual_mgba_runtime": "not verified (no emulator executable available)",
+  "clean_archive_rebuild": "pass (byte-identical ROM from clean extracted source archive)"
+}

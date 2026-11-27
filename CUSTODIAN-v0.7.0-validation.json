@@ -1,0 +1,76 @@
+{
+  "version": "0.7.0",
+  "rom_bytes": 8388608,
+  "rom_sha256": "34c1a94ff5170288335c0a1f710a7dbe80672924f997e5a639ae2e3ba9511e88",
+  "cartridge_header_checksum": "pass",
+  "iwram_code_bytes": 18264,
+  "iwram_bss_bytes": 204,
+  "ewram_bytes": 225472,
+  "ewram_remaining_bytes": 36672,
+  "baseline_ewram_bytes": 245760,
+  "ewram_net_reclaimed_bytes": 20288,
+  "packed_terrain_and_power_gross_savings_bytes": 20480,
+  "enemy_pool_bytes": 192,
+  "enemy_slots": 8,
+  "patrol_spawns": [
+    [
+      44,
+      90
+    ],
+    [
+      85,
+      40
+    ],
+    [
+      105,
+      60
+    ]
+  ],
+  "host_tests": {
+    "preview_sites.py": "pass",
+    "test_industrial.py": "pass",
+    "test_presentation.py": "pass",
+    "test_automation.py": "pass",
+    "test_manufacturing.py": "pass",
+    "test_hostile.py": "pass"
+  },
+  "hostile_validation": [
+    "packed state: all 16384 cells, all 16 terrain values and 4 power values, 192-byte actor pool",
+    "patrol: idle patrol, detection radius and blocked sight, alert pursuit around a wall passed",
+    "melee: all eight directions, exact strike window, single hit per swing, rear and wall rejection, stagger and kill passed",
+    "player damage: telegraph, contact hit, invulnerability and non-destructive camp recovery passed",
+    "turret: actual build costs, 3-power allocation, ranged damage, wall shielding, power loss and demolition passed",
+    "raids: opt-in three-unit wave, duplicate trigger guard, turret damage and destruction, clear condition passed",
+    "end-to-end raid: 3 attackers defeated by powered defenses; target turret integrity 7/8",
+    "combat cadence: identical hostile state at simulated 15/30/60 Hz; pause freezes encounter",
+    "actual Reclaimed Frontier patrol encounter and real-map powered turret raid passed"
+  ],
+  "unchanged_baseline_data_sha256": {
+    "world.h": "a4d52d3c64d4a03bdf1e25ace8fe3e1485f58b6eae52351e747686c97d8f06e1",
+    "assets.h": "6b3210c0a895408156ed8df8c27a4be829220095f84d851dc227bac3d0286b6f",
+    "industrial.h": "15d57a58a0e4413301889058d284efb5d38dd3c93f2529e7cc296f84cab43f0e",
+    "world.png": "963d900a94bc871239c59260ed4e00e69ab0cd540e673b3cf45dc8a6bf93d88e",
+    "world.json": "c0a90bd79dc32a89034d3d72dc437c2d61f7a19a3740b87957826cf709a1cbb2"
+  },
+  "timing_sim_hz": 30,
+  "turret": {
+    "scrap": 4,
+    "stone": 2,
+    "metal": 2,
+    "electronics": 1,
+    "power": 3,
+    "integrity": 8,
+    "damage": 1,
+    "range_px": 88,
+    "shot_interval_ticks": 24
+  },
+  "jab": {
+    "damage": 2,
+    "range_px": 24,
+    "strike_nominal_60hz_ticks": 6,
+    "duration_ms": 400
+  },
+  "raid": "manual Select near turret; up to 3 attackers, turret integrity damage/destruction, wave clear",
+  "actual_mgba_runtime": "not verified (no emulator executable available)",
+  "clean_archive_rebuild": "pass (byte-identical ROM)"
+}
