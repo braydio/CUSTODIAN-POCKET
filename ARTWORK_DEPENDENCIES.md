@@ -1,0 +1,51 @@
+# Artwork dependencies — CUSTODIAN: Outpost
+
+**Canonical cross-thread handoff | Gameplay baseline: RC33A | Updated 2026-11-28**
+
+This is the live artwork request queue for the gameplay and artwork development threads. Feature development proceeds independently of artwork production; provisional sprites are permitted until approved replacements are integrated. The previous alternating-turn cadence is superseded by the two parallel threads. The detailed art-series specifications remain in force.
+
+## Active asset requests
+
+| ID | Asset | Introduced | Runtime footprint | Priority | Status | Specification / handoff |
+|---|---|---|---|---|---|---|
+| S01-001 | Vehicle Assembly Plant | RC32 | 2×2 / 32×32 px | P0 | Requested; integration pending | [ART-S01](docs/art/ART-S01_MANIFEST.md) — camera and scale calibration pilot, idle/working/unpowered/damaged |
+| S01-002 | Munitions Warehouse | RC32 | 2×2 / 32×32 px | P1 | Requested; integration pending | [ART-S01](docs/art/ART-S01_MANIFEST.md) — stock overlays and working state |
+| S01-003 | Maintenance Workshop | RC32 | 2×2 / 32×32 px | P1 | Requested; integration pending | [ART-S01](docs/art/ART-S01_MANIFEST.md) — servicing and power states |
+| S02-001 | Barracks | RC32 | 2×2 / 32×32 px | P2 | Queued | Distinct barracks, Vanguard deployment, idle/working/unpowered/damaged |
+| S02-002 | Observation Tower | RC32 | 1×1 / 16×16 px | P2 | Queued | Surveillance array, online/offline, contact indicator; upper layer requires renderer support |
+| S02-003 | Bunker | RC32 | 1×1 / 16×16 px | P2 | Queued | Armored emplacement, firing and damaged states; solid, not enterable |
+| S02-004 | Industrial Refinery | RC33A | 2×2 / 32×32 px | P1 | Requested; provisional art in game | 4 W; 3 scrap → 2 metal per batch; west input/east output; idle, processing, blocked, unpowered, damaged |
+| S02-005 | Heavy Manufacturing Plant | RC33A | 2×2 / 32×32 px | P1 | Requested; provisional art in game | 5 W; 2 scrap + 3 metal → 2 electronics; west input/east output; idle, processing, blocked, unpowered, damaged |
+
+Artwork-thread progress has not been independently reconciled in this initial queue. Requested/queued does not imply that a model has not already been made in that thread. No asset is marked approved or integrated without evidence.
+
+## Upcoming feature dependencies (not yet commissioned)
+
+RC33 follow-up slices: regional warehouse, logistics terminal, industrial power station, substation, reinforced walls and heavy gates. Record actual runtime kinds, footprints, ports, collision, animation signals and acceptance constraints when gameplay contracts are implemented. Do not guess final geometry or commission speculative models as if those contracts were frozen.
+
+Later: Dominion camps and escort vehicles; additional military formations and equipment; civilian industry and settlements; pipes, pumps and liquid-processing machinery; environmental objects. See the [integrated roadmap](docs/roadmaps/INTEGRATED_POST_RC32_ROADMAP.md). No earlier gameplay scope is dropped.
+
+## Handoff workflow
+
+1. **Gameplay thread:** Before closing each feature slice, add/update the rows for every new or changed art dependency. Include stable ID, feature/release, actual runtime kind when known, footprint and anchor, collision/ports, visual states and simulation triggers, priority, and link to any detailed contract. Use provisional art if the final asset is not ready. Do not block unrelated gameplay.
+2. **Artwork thread:** Read this manifest first. Work against the listed contracts and the [3D structure art roadmap](docs/art/3D_PRERENDERED_STRUCTURE_ROADMAP.md). Record model revisions, editable master/GLB path or durable artifact reference, scene-composer project/camera/lighting settings, capture/export manifest, and review evidence. Update the existing row (or link a detailed series document), rather than make a second competing queue.
+3. **Review:** Record review approval separately from technical export readiness. Mark an asset ready for integration only when native-scale output, palette, anchor, masks, states, footprint and provenance are available. A high-resolution render alone is insufficient.
+4. **Gameplay integration:** Consume approved exports, preserve collision and port semantics, bind animation to actual simulation state, test placement/rendering/occlusion/save behavior and resource budget. Record integrating commit/release and evidence. Mark native acceptance separately from host verification.
+5. **Change control:** Keep IDs stable. If a gameplay contract changes, flag the impacted asset for rework and link the reason. Fetch the latest manifest before writing, preserve the other thread's updates, and resolve overlapping edits rather than overwriting them. Keep completed rows as history.
+
+Status vocabulary: queued → requested → modeling → review → approved → export-ready → integrated (host verified) → native accepted. Rework and blocked can occur at any stage; record reason. Provisional runtime art and model review are separate from integration. P0 = shared calibration or blocking dependency; P1 = current feature/near-term integration; P2 = planned conversion. No automatic changes to gameplay mechanics from art review alone.
+
+## Common technical contract
+
+- Editable 3D masters and reproducible material/render/export settings; custom Scene Composer captures may be used for review.
+- Match the actual Operator and square gameplay grid. Native display 240×160, tile 16×16, Operator canvas 52×52 with anchor (26,43), measured idle silhouette 30–33 px tall (RC32 baseline). Camera settings must be calibrated and recorded, not presumed.
+- Base exports match existing footprints and palette constraints; taller visual layers need explicit depth/occlusion support. Preserve anchors, transparent background, ports and collision. Animation follows the simulation.
+- Use the detailed [ART-S01 manifest](docs/art/ART-S01_MANIFEST.md) for asset specifications and measured acceptance gates. Retain editable masters and generated exports in GitHub or a durable linked store; never treat a chat-only preview as the master.
+- Full source checkout and binary backup are still incomplete; current release records are delta-based. Native mGBA acceptance remains pending.
+
+## Reference links
+
+- [Latest gameplay slice — RC33A](releases/rc33a/RELEASE.md)
+- [ART-S01 — measured asset manifest](docs/art/ART-S01_MANIFEST.md)
+- [3D artwork production roadmap](docs/art/3D_PRERENDERED_STRUCTURE_ROADMAP.md)
+- [Integrated gameplay roadmap](docs/roadmaps/INTEGRATED_POST_RC32_ROADMAP.md)
