@@ -1,1 +1,12 @@
 # CUSTODIAN ADVANCE 3
+
+## Development handoff
+
+**[Live 3D artwork dependency manifest](ARTWORK_DEPENDENCIES.md)** — start here for the parallel artwork development thread. Feature developers register new assets and changed runtime contracts; artwork developers record revisions, review and export readiness; integration is tracked separately.
+
+- [Integrated gameplay roadmap](docs/roadmaps/INTEGRATED_POST_RC32_ROADMAP.md)
+- [3D artwork roadmap](docs/art/3D_PRERENDERED_STRUCTURE_ROADMAP.md)
+- [ART-S01 detailed asset specifications](docs/art/ART-S01_MANIFEST.md)
+- [RC33A gameplay release](releases/rc33a/RELEASE.md)
+
+The artwork and gameplay threads proceed in parallel; no mandatory alternating-turn cadence. Pending native acceptance and the delta-based repository backup are documented in the release records.
