@@ -1,4 +1,6 @@
 # CUSTODIAN: Outpost — 3D Asset Series 01
+
+> **Workflow update (2026-11-28):** The gameplay and artwork threads now run in parallel. The [root artwork dependency manifest](../../ARTWORK_DEPENDENCIES.md) is the live handoff and status authority; the alternating cadence below is historical. Asset specifications and acceptance gates remain unchanged.
 Status: planned; RC32 baseline measured; no models created or integrated. Series ID: ART-S01, Military Industry. First art slice precedes RC33 gameplay; subsequent art and feature slices alternate.
 
 ## Baseline measurements
