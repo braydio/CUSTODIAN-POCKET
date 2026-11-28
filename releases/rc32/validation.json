@@ -1,0 +1,23 @@
+{
+  "release": "rc32",
+  "sha256": "ab6d042f59218bd836cc12827596160de09b107fca879314309baa0a94751c0b",
+  "rom_bytes": 16777216,
+  "header_checksum_valid": true,
+  "save_schema": 28,
+  "ewram_used_bytes": 248620,
+  "ewram_free_bytes": 13524,
+  "iwram_code_bytes": 19040,
+  "iwram_bss_bytes": 2048,
+  "host_tests": {
+    "rc22": "passed",
+    "rc24": "passed",
+    "rc29": "passed",
+    "rc30": "passed",
+    "rc31": "passed",
+    "rc32": "passed",
+    "rc25": "timed out"
+  },
+  "native_mgba": "pending",
+  "clean_archive_rebuild": "byte-identical",
+  "baseline_sha256": "ab502ccd07e0af7dac84ea550e61cd461cdcf1650408e3d380df375ed3d89d53"
+}
