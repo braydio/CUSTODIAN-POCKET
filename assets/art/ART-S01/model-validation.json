@@ -1,0 +1,154 @@
+{
+  "status": "GLB reload and bounds verified; Scene Composer review pending",
+  "coordinate_system": "glTF Y up, front +Z, base centered at origin",
+  "logical_footprint": [
+    2,
+    2
+  ],
+  "models": [
+    {
+      "file": "S01-001-Vehicle-Assembly-Plant.glb",
+      "sha256": "b07f5d5e021d2a75ce4a01297f8a295953137e0f0634c54138e3f5911acdd8b5",
+      "bytes": 155640,
+      "mesh_nodes": 196,
+      "triangles": 8160,
+      "bounds_glb_y_up": [
+        [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          1.46,
+          1.0
+        ]
+      ],
+      "materials": [
+        "black",
+        "concrete",
+        "cyan",
+        "edge",
+        "foundation",
+        "gold",
+        "graphite",
+        "gunmetal",
+        "olive",
+        "olive_dark",
+        "olive_light",
+        "roof",
+        "rust",
+        "silver",
+        "steel",
+        "white"
+      ],
+      "glb_self_contained": true,
+      "normal_attributes_present": true,
+      "animation_clips": 0,
+      "material_count": 16
+    },
+    {
+      "file": "S01-002-Munitions-Warehouse.glb",
+      "sha256": "1cbf2ab55de937178ffcf967313207d6546fc4bed71ed5b11a0fa4bba40c9fe4",
+      "bytes": 118768,
+      "mesh_nodes": 184,
+      "triangles": 7616,
+      "bounds_glb_y_up": [
+        [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          1.235,
+          1.0
+        ]
+      ],
+      "materials": [
+        "black",
+        "concrete",
+        "crate",
+        "cyan",
+        "edge",
+        "foundation",
+        "gold",
+        "graphite",
+        "gunmetal",
+        "olive",
+        "olive_dark",
+        "olive_light",
+        "silver",
+        "steel",
+        "white"
+      ],
+      "glb_self_contained": true,
+      "normal_attributes_present": true,
+      "animation_clips": 0,
+      "material_count": 15
+    },
+    {
+      "file": "S01-003-Maintenance-Workshop.glb",
+      "sha256": "34c25745e4c9f1fb848f3b93fd0e5c9aef88b63d70c6e6e6b91bd34382e9d208",
+      "bytes": 158008,
+      "mesh_nodes": 183,
+      "triangles": 7296,
+      "bounds_glb_y_up": [
+        [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          1.1145,
+          1.0
+        ]
+      ],
+      "materials": [
+        "black",
+        "concrete",
+        "cyan",
+        "edge",
+        "foundation",
+        "glass",
+        "gold",
+        "graphite",
+        "gunmetal",
+        "olive",
+        "olive_dark",
+        "olive_light",
+        "roof",
+        "rubber",
+        "silver",
+        "steel",
+        "white"
+      ],
+      "glb_self_contained": true,
+      "normal_attributes_present": true,
+      "animation_clips": 0,
+      "material_count": 17
+    }
+  ],
+  "generator_sha256": "1d1aa7a43ab5c5d64de418839bfbd6488e37e2ddff61fc920c9fe112b38cf5a4",
+  "tool_versions": {
+    "python": "3.13.5",
+    "trimesh": "4.11.1",
+    "numpy": "2.3.5"
+  },
+  "preview_camera_design_z_up": {
+    "position": [
+      3.1,
+      -4.5,
+      4.3
+    ],
+    "target": [
+      0,
+      0,
+      0.6
+    ],
+    "projection": "orthographic",
+    "parallel_scale_half_height": 1.55,
+    "calibrated_to_operator": false
+  }
+}
