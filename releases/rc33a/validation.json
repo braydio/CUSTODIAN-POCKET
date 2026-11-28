@@ -1,0 +1,21 @@
+{
+  "release": "rc33a",
+  "baseline": "rc32",
+  "baseline_sha256": "6ccb9bf91d60f15bd7c95a9c601d37e736b29e151a208330872b56da639d8783",
+  "sha256": "7d18325ba5f12a90831546b54613c5e19cdae4397127eea27667ad9365199357",
+  "rom_bytes": 16777216,
+  "header_checksum_valid": true,
+  "save_schema": 29,
+  "ewram_used_bytes": 248620,
+  "ewram_free_bytes": 13524,
+  "iwram_code_bytes": 18504,
+  "iwram_bss_bytes": 2048,
+  "host_tests": {
+    "rc33": "passed final",
+    "rc32": "passed before final UI-only changes",
+    "final_rc20_rc31_rc32_parallel": "timed out; no result"
+  },
+  "native_mgba": "pending",
+  "clean_archive_rebuild": "byte-identical",
+  "archive_embedded_validation": "pre-rebuild snapshot; this external validation supersedes it"
+}
