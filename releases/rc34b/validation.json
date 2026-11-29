@@ -1,0 +1,37 @@
+{
+  "release": "rc34b",
+  "baseline": "rc34a",
+  "baseline_sha256": "f66c42987d826ec30e519be71e129f344bd3ef846adbcb50d90c1c7951227e71",
+  "rom_sha256": "eb3cb59ac804072cc993a2442b221d385c64fb2216574360d51d1a1aa06078c9",
+  "rom_bytes": 16777216,
+  "header_checksum_valid": true,
+  "save_schema": 35,
+  "ewram_used_bytes": 250668,
+  "ewram_free_bytes": 11476,
+  "iwram_code_bytes": 18864,
+  "iwram_bss_bytes": 2136,
+  "host_tests": {
+    "rc34b": "passed final source",
+    "rc34a": "passed before final local raw intake/render refinement",
+    "rc33e": "passed with intentional movement assertion update before final local raw intake/render refinement",
+    "rc33d": "standalone retry passed before final local raw intake/render refinement",
+    "rc33c": "passed before final local raw intake/render refinement",
+    "rc33b": "passed before final local raw intake/render refinement"
+  },
+  "regional_contracts": {
+    "completed": 48,
+    "per_region": 12,
+    "authored_map": true,
+    "local_recipe_fixture": "authored terrain with seeded materials/licenses; no natural campaign"
+  },
+  "ux": {
+    "solid_splitter_configurations": 12,
+    "walk_px_s": 135,
+    "sprint_px_s": 240,
+    "manual_off": "tested refinery and pump; assembly/service controls integrated, dedicated toggle tests pending"
+  },
+  "clean_archive_rebuild": "byte-identical (final runtime before validation metadata update)",
+  "native_mgba": "pending",
+  "full_inherited_regression": "pending",
+  "human_campaign_balance": "pending"
+}
