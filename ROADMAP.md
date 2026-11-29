@@ -1,6 +1,6 @@
 # CUSTODIAN: Outpost — Master development roadmap
 
-Baseline: RC33E, 2026-11-29. Current candidate is host-verified; native acceptance and clean RC33E archive rebuild are pending. This living index consolidates existing approved requirements and proposed sequencing, not an independent source-code audit or a declaration of completion. Original RE1–RE5 and CE1–CE5 contracts remain authoritative.
+Baseline: RC34A, 2026-11-29. Current candidate is host-verified with byte-identical clean packed rebuild; native acceptance remains pending. This living index consolidates existing approved requirements and proposed sequencing, not an independent source-code audit or a declaration of completion. Original RE1–RE5 and CE1–CE5 contracts remain authoritative.
 
 ## Vision and working rules
 
@@ -20,6 +20,8 @@ RC33D: three concurrent paid jobs across stations within existing global three-u
 
 RC33E: faster movement and shorter light recovery, physical offscreen raid staging, mobilization/directional warning, interruptible locked strikes, dawn withdrawal, offscreen arrival guard and persistent raid state. See [RC33E release](releases/rc33e/RELEASE.md) and [validation](releases/rc33e/validation.json). Prepared-defense and natural campaign cases, native timing and clean rebuild remain pending; blocked retreat remains bounded and full camp routing remains RC34C/D.
 
+RC34A: directional water pipes, powered shoreline pumps, passive tanks and wet refineries using actual water terrain and conserved local buffers. Authored Drainage Basin chain produces metal; v33→v34 migration and RC32–RC33E focused regressions passed. See [release](releases/rc34a/RELEASE.md) and [validation](releases/rc34a/validation.json). Pressure, split outputs, multiple fluids and liquid cargo are not implemented; regional specialization remains RC34B.
+
 ## Proposed next release sequence
 
 ### RC33E — Operator experience and combat responsiveness (host-verified candidate)
@@ -28,7 +30,7 @@ Preserve difficulty while making defense and attack decisions matter. Prioritize
 
 ### RC34 — Fluids, regional industry and living frontlines
 
-- RC34A: typed fluid foundation; constructible pipes, powered pumps and tanks; explicit source/input/output ports; physical connectivity and direction rules, bounded transfer, conservation, capacity, blocked/disabled behavior, demolition safeguards, persistent storage and migration. Start with one useful fluid (proposed water) and one actual consumer/recipe; no fake liquid overlays. Inspect encoding, save budget and existing terrain first. Drainage Basin is the intended regional source; if full regional access is not yet viable, a testable local source is acceptable for this first slice, with regional integration tracked in RC34B. Register art contracts.
+- RC34A (host-verified candidate): water-only fluid foundation; constructible pipes, powered pumps and tanks; explicit source/input/output ports; physical connectivity and direction rules, bounded transfer, conservation, capacity, blocked/disabled behavior, demolition safeguards, persistent storage and migration. Start with one useful fluid (proposed water) and one actual consumer/recipe; no fake liquid overlays. Inspect encoding, save budget and existing terrain first. Drainage Basin is the intended regional source; if full regional access is not yet viable, a testable local source is acceptable for this first slice, with regional integration tracked in RC34B. Register art contracts.
 - RC34B: specialize regional production (Scrap Field reclamation and recovered alloys; Stone Ridge precision parts/electronics; Relic Archive ancient recipes/technology; Drainage Basin pumping/liquid processing). Finite stock/demand, meaningful exports, restoration unlocks, conservation, anti-infinite-exchange safeguards. Extend fluid-dependent production in tested steps, not arbitrary resource proliferation.
 - RC34C: Dominion forward camps/strongholds that require delivered stock and reserves; bounded escort groups, defended shipments, scouting and ambushes, local patrols and safe-route selection. Make enemy logistics matter to expansion. Preserve disabled cargo recovery.
 - RC34D: persistent occupation/reclamation, territorial counteroffensives, escalation Dormant → Aware → Contested → Hostile → Siege, historical intelligence and actionable warnings. Integrate forts, roads, repair, surveillance and economy. Test actual natural campaigns, not only injected combat fixtures.
@@ -71,4 +73,4 @@ See [live queue](ARTWORK_DEPENDENCIES.md), [3D production roadmap](docs/art/3D_P
 - [RC33D release](releases/rc33d/RELEASE.md) and [validation](releases/rc33d/validation.json)
 - [Artwork dependencies](ARTWORK_DEPENDENCIES.md)
 
-Next: human RC33E playtest feedback and corrections as needed, then RC34A. This roadmap does not itself modify gameplay, create models, or establish acceptance.
+Next: RC34B regional industrial specialization. Independent playtesting continues for RC33E and later candidates; corrections may be prioritized based on evidence. This roadmap does not itself modify gameplay, create models, or establish acceptance.
