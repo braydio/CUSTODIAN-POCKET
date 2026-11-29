@@ -20,3 +20,17 @@ Preserve raid intensity, enemy HP, damage, numbers, strategic targeting and fini
 Compare a representative early-game base with otherwise identical conditions: ignored raid; timely Operator intervention; and prepared defensive infrastructure (separate later-stage variant). The ignored raid should remain dangerous. Timely intervention must measurably change at least one meaningful outcome: battery HP, disablement, attacker losses, or withdrawal. Do not require advanced construction to obtain the first defensive win. Verify approach cues, strike interruption, withdrawal, dawn cleanup, save/load, finite reserve accounting, existing raid/convoy/gate/fortification regressions, memory and native timing. Human playtesting remains pending; record reaction window and actual damage rather than claiming success from host fixtures alone.
 
 RC33E is a proposed focused correction before RC34A; fluids and all other master-roadmap commitments remain in scope. No gameplay changes have been made by this document.
+
+## Additional playtest finding — physical continuity
+
+Owner reports enemies appeared on top of the battery, punched it several times, took two steps away, then apparently teleported home. This is observed behavior, not yet a confirmed code-level diagnosis. Audit ordinary night raids and Dominion operation paths separately, including spawn selection, visibility, target adjacency, withdrawal completion, dawn cleanup, timeout cleanup and reserve refunds.
+
+### Required raid lifecycle
+- Mobilize at a plausible reachable staging location outside the player's currently visible area, away from the objective and occupied cells. Prefer a real hostile hold/camp or world ingress when available. Do not spawn directly at the battery; if no valid staging location/path exists, defer the operation rather than teleport around obstacles.
+- Travel along collision- and elevation-valid paths; walls, gates, terrain, patrols and player interception must matter. Telegraph the approach through available intelligence; no free omniscient tracking.
+- Commit to readable sabotage strikes; allow the Operator to interrupt, damage, pursue or force a retreat. Preserve existing damage and raid strength by default.
+- Withdraw physically to a reachable return/staging point. Never visibly disappear due solely to success, a timer, dawn, or stepping away from the objective. If blocked, reroute or remain in a bounded stranded/engaged state; do not award a successful return or replenish reserves without actual qualifying arrival. Offscreen retirement is permitted only after reaching a valid exit/return point and meeting visibility and accounting conditions.
+- Save and restore the operation phase, position, destination, damage and reserve ownership without duplicated forces or unexplained relocations. Respect existing fixed pools; do not increase enemy counts to compensate.
+
+### Additional acceptance
+In the owner's representative early-game base, follow raiders continuously from detection through approach, strike and withdrawal. Repeat with obstructed approach, intercepted retreat, dawn during contact, a timeout, and save/load mid-retreat. Assert no visible pop-in/pop-out or impossible traversal; objective damage and attacker outcomes must be recorded; reserve refunds require actual return. Confirm with native playtesting separately. These requirements extend RC33E; full enemy camp expansion stays on RC34C/D.
