@@ -1,0 +1,11 @@
+# RC33B — Industrial Infrastructure
+
+Second bounded F01 gameplay slice, based on RC33A. Four tier-2 structures in Fabrication: regional warehouse (60 shared items), industrial solar power station (12/6/0 W), electrical substation (same-level radius-three local distribution and cardinal grid connectivity), logistics terminal (40 shared items, 1 W console). Original storage remains 20. All storage is physical and uses existing belt/courier APIs; mixed-material arrivals respect shared capacity. Terminal context menu opens the existing Supply network; it does not add route slots or restrict the original global menu. Existing courier batches, reserves and carry-cap rules remain unchanged.
+
+Substation damage disconnects its relay; repair rebuilds the topology. Generators have no night output; batteries remain necessary. A disabled generator stops generating. Command Works includes new generator output, demand and capacities. Four provisional palette-indexed sprites; editable 3D requirements in RC33B_ART_REQUIREMENTS.md. No new 3D assets.
+
+Save schema v30; v29 migration tested with an existing refinery and progress. Focused RC33B, RC33A (catalogue expectation updated for eight entries), and RC32 host suites passed. Controlled fixtures test simultaneous operation of both batch processors, terminal power, day/night transitions, relay damage and repair, contested mixed-material belt arrivals, physical charter delivery above old capacity, terminal menu, demolition guard, persistence and command reporting. Native ARM build succeeded. Native mGBA boot/audio/FPS/flash, natural campaign balance, full inherited regression suite and real elevation boundary acceptance remain outstanding.
+
+F01 remaining: reinforced walls and heavy gates, independent military production queues, further logistics/traffic management and subsequent fluid processing. No scope dropped. No final v1.0.0 acceptance.
+
+Clean archive rebuild: byte-identical. ROM SHA-256: `abe857b494e5d089001476b2ae8a88ffe632912feac0be1755a4a418196a4255`. Source ZIP SHA-256: `b7af78531c81e3fbbd285f712c048057a507b74ca415fc500cf94750a670bac7`. Full standalone source and ROM are provided in chat. Repository source backup requires exact RC33A baseline.
