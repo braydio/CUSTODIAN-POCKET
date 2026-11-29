@@ -1,6 +1,6 @@
 # Artwork dependencies — CUSTODIAN: Outpost
 
-**Canonical cross-thread handoff | Gameplay baseline: RC33D (reconstructed) | Updated 2026-11-28**
+**Canonical cross-thread handoff | Gameplay baseline: RC33E | Updated 2026-11-28**
 
 This is the live artwork request queue for the gameplay and artwork development threads. Feature development proceeds independently of artwork production; provisional sprites are permitted until approved replacements are integrated. The previous alternating-turn cadence is superseded by the two parallel threads. The detailed art-series specifications remain in force.
 
@@ -30,6 +30,10 @@ Artwork-thread progress has not been independently reconciled in this initial qu
 
 No new model families. Existing assembly plant, barracks, maintenance workshop, refinery, heavy factory and logistics terminal require per-building operation/paused/repair and reserve-policy presentation as applicable. See [RC33D artwork integration addendum](docs/art/RC33D_ART_REQUIREMENTS.md). Preserve other thread progress and existing IDs.
 
+## RC33E Operator and raid animation addendum
+
+No new model families. Existing Operator and hostile animation contracts now use shorter light-combo durations, unchanged contact poses and longer raid structure-strike telegraphs. See [RC33E animation integration addendum](docs/art/RC33E_ART_REQUIREMENTS.md). Preserve all existing asset IDs and artwork-thread progress.
+
 ## Upcoming feature dependencies (not yet commissioned)
 
 RC33 follow-up slices: independent military production queues, broader logistics and liquid processing. Record actual runtime kinds, footprints, ports, collision, animation signals and acceptance constraints when gameplay contracts are implemented. Do not guess final geometry or commission speculative models as if those contracts were frozen.
@@ -56,7 +60,8 @@ Status vocabulary: queued → requested → modeling → review → approved →
 
 ## Reference links
 
-- [Latest gameplay slice — RC33D](releases/rc33d/RELEASE.md)
+- [Latest gameplay slice — RC33E](releases/rc33e/RELEASE.md)
+- [RC33D gameplay slice](releases/rc33d/RELEASE.md)
 - [RC33C gameplay slice](releases/rc33c/RELEASE.md)
 - [RC33C detailed fortification artwork requirements](docs/art/RC33C_ART_REQUIREMENTS.md)
 - [RC33B detailed infrastructure artwork requirements](docs/art/RC33B_ART_REQUIREMENTS.md)
