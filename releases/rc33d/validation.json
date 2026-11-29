@@ -1,0 +1,22 @@
+{
+  "release": "rc33d",
+  "reconstructed": true,
+  "baseline": "rc33c",
+  "baseline_sha256": "148feed6ef1bc304b7c8ece25d20568bb2975355bb9da10c58b26bcf20983498",
+  "rom_sha256": "4265e6a6550905bbfd9b910d67ecc4e1d18fc4c524fa7400319e165ab7f22bb5",
+  "rom_bytes": 16777216,
+  "save_schema": 32,
+  "header_checksum_valid": true,
+  "ewram_used_bytes": 248620,
+  "ewram_free_bytes": 13524,
+  "iwram_code_bytes": 18480,
+  "iwram_bss_bytes": 2104,
+  "host_tests": {
+    "rc33d": "passed",
+    "rc33c": "passed",
+    "rc32": "passed"
+  },
+  "native_mgba": "pending",
+  "clean_archive_rebuild": "not yet tested",
+  "original_rc33d_binary_identity": "not recoverable"
+}
