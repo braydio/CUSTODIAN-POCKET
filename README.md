@@ -8,6 +8,8 @@
 - [Integrated gameplay roadmap](docs/roadmaps/INTEGRATED_POST_RC32_ROADMAP.md)
 - [3D artwork roadmap](docs/art/3D_PRERENDERED_STRUCTURE_ROADMAP.md)
 - [ART-S01 detailed asset specifications](docs/art/ART-S01_MANIFEST.md)
+- [RC33E gameplay release](releases/rc33e/RELEASE.md)
+- [RC33E animation requirements](docs/art/RC33E_ART_REQUIREMENTS.md)
 - [RC33D gameplay release](releases/rc33d/RELEASE.md)
 - [RC33D automation artwork addendum](docs/art/RC33D_ART_REQUIREMENTS.md)
 - [RC33C gameplay release](releases/rc33c/RELEASE.md)
