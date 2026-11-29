@@ -1,6 +1,6 @@
 # Artwork dependencies — CUSTODIAN: Outpost
 
-**Canonical cross-thread handoff | Gameplay baseline: RC34A | Updated 2026-11-28**
+**Canonical cross-thread handoff | Gameplay baseline: RC34B | Updated 2026-11-29**
 
 This is the live artwork request queue for the gameplay and artwork development threads. Feature development proceeds independently of artwork production; provisional sprites are permitted until approved replacements are integrated. The previous alternating-turn cadence is superseded by the two parallel threads. The detailed art-series specifications remain in force.
 
@@ -27,6 +27,7 @@ This is the live artwork request queue for the gameplay and artwork development 
 | S03-002 | Shoreline Water Pump | RC34A | 1×1 / 16×16 px | P1 | Requested; provisional art in game | [RC34A contract](docs/art/RC34A_ART_REQUIREMENTS.md) — kind 68; west natural intake/east outlet, 2 W, dry/paused/powered/damaged |
 | S03-003 | Water Storage Tank | RC34A | 1×1 / 16×16 px | P1 | Requested; provisional art in game | [RC34A contract](docs/art/RC34A_ART_REQUIREMENTS.md) — kind 69; west inlet/east outlet, 32 water, level states |
 | S03-004 | Wet Refinery | RC34A | 2×2 / 32×32 px | P1 | Requested; provisional art in game | [RC34A contract](docs/art/RC34A_ART_REQUIREMENTS.md) — kind 70; south-west fluid inlet, west solid input/east solid output, 5 W, operational states |
+| S03-005 | Configurable Solid Splitter | RC34B | 1×1 / 16×16 px | P1 | Requested; eight new provisional variants in game | [RC34B contract](docs/art/RC34B_ART_REQUIREMENTS.md) — kinds 29–32; four headings × three output pairs; rear input, walkable |
 
 Artwork-thread progress has not been independently reconciled in this initial queue. Requested/queued does not imply that a model has not already been made in that thread. No asset is marked approved or integrated without evidence.
 
@@ -38,9 +39,13 @@ No new model families. Existing assembly plant, barracks, maintenance workshop, 
 
 No new model families. Existing Operator and hostile animation contracts now use shorter light-combo durations, unchanged contact poses and longer raid structure-strike telegraphs. See [RC33E animation integration addendum](docs/art/RC33E_ART_REQUIREMENTS.md). Preserve all existing asset IDs and artwork-thread progress.
 
+## RC34B artwork integration addendum
+
+Existing machines require a distinct manual-off presentation; stored inventory and actual ports remain visible. Configurable splitter outputs require native-scale directional markings matching the actual routing mode. See [RC34B contract](docs/art/RC34B_ART_REQUIREMENTS.md). Operator distance-driven walk/sprint timing now targets 135/240 px/s. No new model families or change to other thread's approval status.
+
 ## Upcoming feature dependencies (not yet commissioned)
 
-Upcoming: RC34B regional exclusive production and finite trade/demand; RC34C/D Dominion infrastructure and territorial counteroffensives. Record actual runtime kinds, footprints, ports, collision, animation signals and acceptance constraints when gameplay contracts are implemented. Do not guess final geometry or commission speculative models as if those contracts were frozen.
+Upcoming: RC34C/D Dominion infrastructure and territorial counteroffensives; deeper regional commodities and fluid branching remain follow-up scope. Record actual runtime kinds, footprints, ports, collision, animation signals and acceptance constraints when gameplay contracts are implemented. Do not guess final geometry or commission speculative models as if those contracts were frozen.
 
 Later: Dominion camps and escort vehicles; additional military formations and equipment; civilian industry and settlements; pipes, pumps and liquid-processing machinery; environmental objects. See the [integrated roadmap](docs/roadmaps/INTEGRATED_POST_RC32_ROADMAP.md). No earlier gameplay scope is dropped.
 
@@ -64,7 +69,9 @@ Status vocabulary: queued → requested → modeling → review → approved →
 
 ## Reference links
 
-- [Latest gameplay slice — RC34A](releases/rc34a/RELEASE.md)
+- [Latest gameplay slice — RC34B](releases/rc34b/RELEASE.md)
+- [RC34B artwork integration requirements](docs/art/RC34B_ART_REQUIREMENTS.md)
+- [RC34A gameplay slice](releases/rc34a/RELEASE.md)
 - [RC34A detailed fluid infrastructure requirements](docs/art/RC34A_ART_REQUIREMENTS.md)
 - [RC33E gameplay slice](releases/rc33e/RELEASE.md)
 - [RC33D gameplay slice](releases/rc33d/RELEASE.md)
