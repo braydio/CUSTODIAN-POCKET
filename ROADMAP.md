@@ -1,0 +1,68 @@
+# CUSTODIAN: Outpost — Master development roadmap
+
+Baseline: reconstructed RC33D, 2026-11-29. Current candidate is host-verified; native acceptance and clean RC33D archive rebuild are pending. This living index consolidates existing approved requirements and proposed sequencing, not an independent source-code audit or a declaration of completion. Original RE1–RE5 and CE1–CE5 contracts remain authoritative.
+
+## Vision and working rules
+
+A native GBA ancient-industrial frontier civilization simulator: the Operator physically explores, fights, builds, maintains and commands an interconnected regional economy. Industry, logistics, power, territorial warfare and exploration must have meaningful consequences. Avoid cosmetic-only systems, central-screen routine alerts and unbounded world-sized simulation allocations.
+
+Gameplay and 3D artwork proceed in parallel. Update [ARTWORK_DEPENDENCIES.md](ARTWORK_DEPENDENCIES.md) at every feature slice with real building/actor contracts. Keep stable asset IDs, provisional sprites where needed, editable masters, calibrated render settings, review evidence and explicit host/native integration state. Do not invent artwork-thread progress.
+
+## Established baseline
+
+RC27–29: physical ammunition convoys, local enemy interdiction, observed convoy intelligence and bounded raiding parties.
+RC30–31: Dominion carrier supply, four recoverable wrecks, forward command posts.
+RC32: six military structures, specialized local inventories, tower surveillance and repairs.
+RC33A: batch refinery and heavy manufacturing.
+RC33B: regional warehouse, power station, substation and logistics terminal.
+RC33C: reinforced walls, heavy gates, armored roads, persistent repairable breaches.
+RC33D: three concurrent paid jobs across stations within existing global three-unit cap; up to eight custom local output targets; workshop maintenance using unreserved scrap and surplus power; optional night reserve policy; inspection-time infrastructure counts. No region-wide stock targets, repeat-order queue, general alert history or new dispatch planner. Prior RC33D run was reconstructed from RC33C; binary identity with the lost run is unknown.
+
+## Proposed next release sequence
+
+### RC34 — Fluids, regional industry and living frontlines
+
+- RC34A: typed fluid foundation; constructible pipes, powered pumps and tanks; explicit source/input/output ports; physical connectivity and direction rules, bounded transfer, conservation, capacity, blocked/disabled behavior, demolition safeguards, persistent storage and migration. Start with one useful fluid (proposed water) and one actual consumer/recipe; no fake liquid overlays. Inspect encoding, save budget and existing terrain first. Drainage Basin is the intended regional source; if full regional access is not yet viable, a testable local source is acceptable for this first slice, with regional integration tracked in RC34B. Register art contracts.
+- RC34B: specialize regional production (Scrap Field reclamation and recovered alloys; Stone Ridge precision parts/electronics; Relic Archive ancient recipes/technology; Drainage Basin pumping/liquid processing). Finite stock/demand, meaningful exports, restoration unlocks, conservation, anti-infinite-exchange safeguards. Extend fluid-dependent production in tested steps, not arbitrary resource proliferation.
+- RC34C: Dominion forward camps/strongholds that require delivered stock and reserves; bounded escort groups, defended shipments, scouting and ambushes, local patrols and safe-route selection. Make enemy logistics matter to expansion. Preserve disabled cargo recovery.
+- RC34D: persistent occupation/reclamation, territorial counteroffensives, escalation Dormant → Aware → Contested → Hostile → Siege, historical intelligence and actionable warnings. Integrate forts, roads, repair, surveillance and economy. Test actual natural campaigns, not only injected combat fixtures.
+
+### RC35 — Combined arms and logistics at scale
+
+- RC35A: reclaim memory and measure native frame cost before expanding fixed military/courier pools. Improve route contention, elevation transitions, valid crossings, range/energy, charging and recovery, capacity upgrades, safe reassignment and dispatch risk. No silent cargo deletion. Improve friendly military gate access and logistics routing as supported.
+- RC35B: specialized units, formations, escort/patrol/attack/defend coordination and combined arms. Retain meaningful manufacturing, ammunition, power and repair costs. Larger armies only after measured budget; current cap three.
+- RC35C: equipment and armaments: melee/ranged manufacture, armor and slots; actuators, servos, plating, sensors, emitters and relic cores with actual economic use. Validate four-stage combo, heavy attack, dodge, stamina, poise/stagger, impact timing and input conflicts against CE1. Preserve all six CE2 archetypes: Sentinel, Stalker, Bastion, Watcher, Lancer, Warden; distinct counterplay, bounded navigation/telegraphs and exactly-once salvage. Audit existing features before claiming gaps resolved.
+- RC35D (if needed): independent repeat-order and stock-target production, improved logistics priorities and regional dispatch controls, persistent shortage/breach/underpowered alerts, supply throughput and reserve management. Preserve current per-station job and target behavior.
+
+### RC36 — Living civilization, exploration and regional progression
+
+- RC36A: living outposts/settlements, regional activity and population presentation; meaningful reasons to build, supply and defend each region. Bounded simulation, no decorative claims of autonomous settlement economy.
+- RC36B: environmental diversity, ridge and crossing improvements, discoverable ruins, exclusive regional technology, exploration relics, unique research and guarded sites.
+- RC36C: Warden guardian progression with recognizable phases, telegraphs, recovery windows, distinctive art, guarded territory and exclusive rewards; deterministic boss status, exactly-once unlocks, defeat/reset/recovery and no permanent softlocks.
+- RC36D: regional operations dashboard with world map, routes, depots, vehicles, trade stations, risk, stocks, demand, throughput, priorities, restoration status and actionable management. 240x160 readability and consistent menu pause. Refine onboarding, economy, controls, camera, contextual sprint and punch responsiveness; keep routine notices outside central play area.
+
+### RC37 and onward — Optimization, balance and release acceptance
+
+- Full inherited regression coverage (including earlier RC25 timeout), clean archive reproducible build, checksum manifest, measure ROM/EWRAM/IWRAM and worst-case frame timing. Current RC33D: 16 MiB ROM, 248620/262144 EWRAM bytes, 13524 free, IWRAM code 18480, BSS 2104; these are baseline manifest values, not future guarantees.
+- Native mGBA boot/input/audio, frame-rate/performance, cold flash save/load, original v0.9.0 migration and current-schema migration, redundant/disposable-save interruption/recovery. Human fresh-campaign economy, established-network and multi-night balance, combat fairness, onboarding, exploration and progression. No final v1.0.0 release until critical gates pass.
+- Complete artwork integration and collision/readability review; source repository standalone import, durable binary and editable-master backup. Current GitHub release deltas require exact baseline ZIPs.
+
+## Parallel art programme
+
+See [live queue](ARTWORK_DEPENDENCIES.md), [3D production roadmap](docs/art/3D_PRERENDERED_STRUCTURE_ROADMAP.md), [ART-S01](docs/art/ART-S01_MANIFEST.md) and per-release addenda. S01 military industry; subsequent military/civilian infrastructure, defenses, vehicles, characters, enemy camps, fluids/pumps and environmental families. Author real 3D masters and pre-render to native GBA sprites, not runtime 3D. Match Operator camera, palette, lighting and anchor; separate footprint from height/occlusion; use real production, power, cargo, damage and repair states. Track approval/export/integration/native acceptance independently. Do not block unrelated feature work.
+
+## Scope crosswalk and release requirements
+
+- RE1 regional industry → RC34A/B, RC36; RE2 custom routes → RC35A/D; RE3 courier manufacturing/energy → RC35A; RE4 supply defense → RC34C/D, RC35B; RE5 dashboard → RC35D/36D.
+- CE1 responsive combat → RC35C/36D; CE2 hostile diversity → RC35C/36C; CE3 equipment → RC35C; CE4 territorial conflict → RC34C/D/35B; CE5 Wardens → RC36C. Existing implementation status must be checked before work; shared requirements are not counted twice.
+- Every candidate: native ROM, complete source/assets/tests, cumulative Field Manual, release notes, validation record, relevant inherited tests, clean rebuild, artwork contract updates when dependencies change, GitHub backup and in-chat downloads. Clearly label partial, timed-out and untested gates. Use intermediate release candidates rather than drop requirements. Exact recipes, building dimensions, counts and timings are implementation decisions pending testing.
+
+## Authoritative references
+
+- [Original regional expansion](docs/roadmaps/original/REGIONAL_EXPANSION_ROADMAP.md)
+- [Original combat expansion](docs/roadmaps/original/COMBAT_EXPANSION_ROADMAP.md)
+- [Integrated post-RC32 roadmap](docs/roadmaps/INTEGRATED_POST_RC32_ROADMAP.md)
+- [RC33D release](releases/rc33d/RELEASE.md) and [validation](releases/rc33d/validation.json)
+- [Artwork dependencies](ARTWORK_DEPENDENCIES.md)
+
+Next implementation: RC34A. This roadmap does not itself modify gameplay, create models, or establish acceptance.
