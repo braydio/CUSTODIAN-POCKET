@@ -7,6 +7,8 @@
 - [Integrated gameplay roadmap](docs/roadmaps/INTEGRATED_POST_RC32_ROADMAP.md)
 - [3D artwork roadmap](docs/art/3D_PRERENDERED_STRUCTURE_ROADMAP.md)
 - [ART-S01 detailed asset specifications](docs/art/ART-S01_MANIFEST.md)
+- [RC33C gameplay release](releases/rc33c/RELEASE.md)
+- [RC33C fortification artwork requirements](docs/art/RC33C_ART_REQUIREMENTS.md)
 - [RC33B gameplay release](releases/rc33b/RELEASE.md)
 - [RC33B infrastructure artwork requirements](docs/art/RC33B_ART_REQUIREMENTS.md)
 - [RC33A gameplay release](releases/rc33a/RELEASE.md)
