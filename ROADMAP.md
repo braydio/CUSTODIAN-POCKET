@@ -1,6 +1,6 @@
 # CUSTODIAN: Outpost — Master development roadmap
 
-Baseline: reconstructed RC33D, 2026-11-29. Current candidate is host-verified; native acceptance and clean RC33D archive rebuild are pending. This living index consolidates existing approved requirements and proposed sequencing, not an independent source-code audit or a declaration of completion. Original RE1–RE5 and CE1–CE5 contracts remain authoritative.
+Baseline: RC33E, 2026-11-29. Current candidate is host-verified; native acceptance and clean RC33E archive rebuild are pending. This living index consolidates existing approved requirements and proposed sequencing, not an independent source-code audit or a declaration of completion. Original RE1–RE5 and CE1–CE5 contracts remain authoritative.
 
 ## Vision and working rules
 
@@ -18,9 +18,11 @@ RC33B: regional warehouse, power station, substation and logistics terminal.
 RC33C: reinforced walls, heavy gates, armored roads, persistent repairable breaches.
 RC33D: three concurrent paid jobs across stations within existing global three-unit cap; up to eight custom local output targets; workshop maintenance using unreserved scrap and surplus power; optional night reserve policy; inspection-time infrastructure counts. No region-wide stock targets, repeat-order queue, general alert history or new dispatch planner. Prior RC33D run was reconstructed from RC33C; binary identity with the lost run is unknown.
 
+RC33E: faster movement and shorter light recovery, physical offscreen raid staging, mobilization/directional warning, interruptible locked strikes, dawn withdrawal, offscreen arrival guard and persistent raid state. See [RC33E release](releases/rc33e/RELEASE.md) and [validation](releases/rc33e/validation.json). Prepared-defense and natural campaign cases, native timing and clean rebuild remain pending; blocked retreat remains bounded and full camp routing remains RC34C/D.
+
 ## Proposed next release sequence
 
-### RC33E — Operator experience and combat responsiveness (playtest correction)
+### RC33E — Operator experience and combat responsiveness (host-verified candidate)
 
 Preserve difficulty while making defense and attack decisions matter. Prioritize actionable advance warning, readable interruptible strikes, meaningful Operator intervention and accurate outcome feedback; validate against the owner's early-game industrial base. See [playtest finding and acceptance criteria](docs/roadmaps/PLAYTEST_RAID_AGENCY.md). Expand this slice to locomotion, contextual controls, punch/attack timing, combo buffering, camera response and nonblocking feedback. Measure before/after and preserve world cadence. See [Operator experience specification](docs/roadmaps/RC33E_OPERATOR_EXPERIENCE.md). This proposed correction precedes RC34A without displacing fluids or territorial warfare.
 
@@ -69,4 +71,4 @@ See [live queue](ARTWORK_DEPENDENCIES.md), [3D production roadmap](docs/art/3D_P
 - [RC33D release](releases/rc33d/RELEASE.md) and [validation](releases/rc33d/validation.json)
 - [Artwork dependencies](ARTWORK_DEPENDENCIES.md)
 
-Next proposed implementation: RC33E, then RC34A. This roadmap does not itself modify gameplay, create models, or establish acceptance.
+Next: human RC33E playtest feedback and corrections as needed, then RC34A. This roadmap does not itself modify gameplay, create models, or establish acceptance.
