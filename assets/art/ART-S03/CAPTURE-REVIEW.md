@@ -1,0 +1,3 @@
+# ART-S03 capture review
+
+Reviewed supplied ART-S03 Scene Composer Review Captures archive. All 21 jobs report done; all 21 render hashes and 8 model hashes match supplied records. Eight beauty captures, four clay, four depth and five comparisons. All four buildings distinguishable; civilian visual identity successful. Retain provisional 65-degree elevation, zero yaw, four-unit isolated capture span. Recommend modestly reduced local work-light intensity and increased copper, blue and orange saturation/contrast; no major remodeling. Approve proceeding to transparent production captures; final sprite palette, Operator staging, runtime occlusion and native GBA acceptance remain pending. No S03 model changes in this review.
