@@ -1,0 +1,35 @@
+{
+  "release": "rc34a",
+  "baseline": "rc33e",
+  "baseline_sha256": "ba8ddf824ee688c21b6e27c98442a373e174295154513d2ce809a5eb53d5e76e",
+  "rom_sha256": "3e65a3e31fd0fe477338a8ce5081f4babb02a99d9b61fd6905a6e2692dd7eebe",
+  "rom_bytes": 16777216,
+  "header_checksum_valid": true,
+  "save_schema": 34,
+  "ewram_used_bytes": 248620,
+  "ewram_free_bytes": 13524,
+  "iwram_code_bytes": 18708,
+  "iwram_bss_bytes": 2136,
+  "host_tests": {
+    "rc34a": "passed",
+    "rc33e": "passed",
+    "rc33d": "passed",
+    "rc33c": "passed",
+    "rc33b": "passed",
+    "rc33": "passed",
+    "rc32": "passed"
+  },
+  "rc33d_retry": "parallel compiler killed; standalone retry passed",
+  "authored_world_fluid_chain": "passed; seeded materials, no natural campaign",
+  "flow_fixture": {
+    "saturated_water": 52,
+    "recipe_water": 2,
+    "recipe_scrap": 2,
+    "recipe_metal": 2
+  },
+  "native_mgba": "pending",
+  "clean_archive_rebuild": "byte-identical (final runtime, before final validation metadata update)",
+  "full_inherited_regression": "pending",
+  "human_campaign_balance": "pending",
+  "prepared_defense_and_natural_raid": "pending"
+}
