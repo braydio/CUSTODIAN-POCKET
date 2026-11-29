@@ -1,6 +1,6 @@
 # Artwork dependencies — CUSTODIAN: Outpost
 
-**Canonical cross-thread handoff | Gameplay baseline: RC33B | Updated 2026-11-28**
+**Canonical cross-thread handoff | Gameplay baseline: RC33C | Updated 2026-11-28**
 
 This is the live artwork request queue for the gameplay and artwork development threads. Feature development proceeds independently of artwork production; provisional sprites are permitted until approved replacements are integrated. The previous alternating-turn cadence is superseded by the two parallel threads. The detailed art-series specifications remain in force.
 
@@ -20,12 +20,15 @@ This is the live artwork request queue for the gameplay and artwork development 
 | S02-007 | Industrial Power Station | RC33B | 2×2 / 32×32 px | P1 | Requested; provisional art in game | [RC33B contract](docs/art/RC33B_ART_REQUIREMENTS.md) — kind 54; 12/6/0 W solar generation; operating/offline/damaged |
 | S02-008 | Electrical Substation | RC33B | 1×1 / 16×16 px | P1 | Requested; provisional art in game | [RC33B contract](docs/art/RC33B_ART_REQUIREMENTS.md) — kind 55; energized/offline/damaged relay |
 | S02-009 | Logistics Terminal | RC33B | 2×2 / 32×32 px | P1 | Requested; provisional art in game | [RC33B contract](docs/art/RC33B_ART_REQUIREMENTS.md) — kind 56; 40 items; 1 W console; stock/power/damage |
+| S02-010 | Reinforced Wall | RC33C | 1×1 / 16×16 px | P1 | Requested; provisional art in game | [RC33C contract](docs/art/RC33C_ART_REQUIREMENTS.md) — kind 57 / breach 63; 16 connectivity masks; repairable rubble |
+| S02-011 | Heavy Gate | RC33C | 1×1 / 16×16 px | P1 | Requested; provisional art in game | [RC33C contract](docs/art/RC33C_ART_REQUIREMENTS.md) — kinds 58–61; both axes, closed/open, failed-open and repaired; post collision |
+| S02-012 | Armored Road | RC33C | 1×1 / 16×16 px | P1 | Requested; provisional art in game | [RC33C contract](docs/art/RC33C_ART_REQUIREMENTS.md) — kind 62; connected paving, sabotage and repair states |
 
 Artwork-thread progress has not been independently reconciled in this initial queue. Requested/queued does not imply that a model has not already been made in that thread. No asset is marked approved or integrated without evidence.
 
 ## Upcoming feature dependencies (not yet commissioned)
 
-RC33 follow-up slices: reinforced walls, heavy gates and independent military production queues. Record actual runtime kinds, footprints, ports, collision, animation signals and acceptance constraints when gameplay contracts are implemented. Do not guess final geometry or commission speculative models as if those contracts were frozen.
+RC33 follow-up slices: independent military production queues, broader logistics and liquid processing. Record actual runtime kinds, footprints, ports, collision, animation signals and acceptance constraints when gameplay contracts are implemented. Do not guess final geometry or commission speculative models as if those contracts were frozen.
 
 Later: Dominion camps and escort vehicles; additional military formations and equipment; civilian industry and settlements; pipes, pumps and liquid-processing machinery; environmental objects. See the [integrated roadmap](docs/roadmaps/INTEGRATED_POST_RC32_ROADMAP.md). No earlier gameplay scope is dropped.
 
@@ -49,7 +52,8 @@ Status vocabulary: queued → requested → modeling → review → approved →
 
 ## Reference links
 
-- [Latest gameplay slice — RC33B](releases/rc33b/RELEASE.md)
+- [Latest gameplay slice — RC33C](releases/rc33c/RELEASE.md)
+- [RC33C detailed fortification artwork requirements](docs/art/RC33C_ART_REQUIREMENTS.md)
 - [RC33B detailed infrastructure artwork requirements](docs/art/RC33B_ART_REQUIREMENTS.md)
 - [ART-S01 — measured asset manifest](docs/art/ART-S01_MANIFEST.md)
 - [3D artwork production roadmap](docs/art/3D_PRERENDERED_STRUCTURE_ROADMAP.md)
