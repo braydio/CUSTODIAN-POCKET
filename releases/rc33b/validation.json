@@ -1,0 +1,22 @@
+{
+  "release": "rc33b",
+  "baseline": "rc33a",
+  "baseline_sha256": "562d53e5a9aaff278175e903d8f8652ef7387f224fa46eb5d22a4b53da4c3b01",
+  "sha256": "abe857b494e5d089001476b2ae8a88ffe632912feac0be1755a4a418196a4255",
+  "rom_bytes": 16777216,
+  "header_checksum_valid": true,
+  "save_schema": 30,
+  "ewram_used_bytes": 248620,
+  "ewram_free_bytes": 13524,
+  "iwram_code_bytes": 18468,
+  "iwram_bss_bytes": 2048,
+  "host_tests": {
+    "rc33b": "passed final",
+    "rc33": "passed (catalogue expectation updated)",
+    "rc32": "passed"
+  },
+  "native_mgba": "pending; executable unavailable",
+  "full_inherited_regressions": "pending",
+  "clean_archive_rebuild": "byte-identical",
+  "artwork": "provisional native sprites, 3D models pending"
+}
