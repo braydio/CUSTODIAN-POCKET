@@ -1,6 +1,6 @@
 # Artwork dependencies — CUSTODIAN: Outpost
 
-**Canonical cross-thread handoff | Gameplay baseline: RC33C | Updated 2026-11-28**
+**Canonical cross-thread handoff | Gameplay baseline: RC33D (reconstructed) | Updated 2026-11-28**
 
 This is the live artwork request queue for the gameplay and artwork development threads. Feature development proceeds independently of artwork production; provisional sprites are permitted until approved replacements are integrated. The previous alternating-turn cadence is superseded by the two parallel threads. The detailed art-series specifications remain in force.
 
@@ -25,6 +25,10 @@ This is the live artwork request queue for the gameplay and artwork development 
 | S02-012 | Armored Road | RC33C | 1×1 / 16×16 px | P1 | Requested; provisional art in game | [RC33C contract](docs/art/RC33C_ART_REQUIREMENTS.md) — kind 62; connected paving, sabotage and repair states |
 
 Artwork-thread progress has not been independently reconciled in this initial queue. Requested/queued does not imply that a model has not already been made in that thread. No asset is marked approved or integrated without evidence.
+
+## RC33D automation addendum
+
+No new model families. Existing assembly plant, barracks, maintenance workshop, refinery, heavy factory and logistics terminal require per-building operation/paused/repair and reserve-policy presentation as applicable. See [RC33D artwork integration addendum](docs/art/RC33D_ART_REQUIREMENTS.md). Preserve other thread progress and existing IDs.
 
 ## Upcoming feature dependencies (not yet commissioned)
 
@@ -52,7 +56,8 @@ Status vocabulary: queued → requested → modeling → review → approved →
 
 ## Reference links
 
-- [Latest gameplay slice — RC33C](releases/rc33c/RELEASE.md)
+- [Latest gameplay slice — RC33D](releases/rc33d/RELEASE.md)
+- [RC33C gameplay slice](releases/rc33c/RELEASE.md)
 - [RC33C detailed fortification artwork requirements](docs/art/RC33C_ART_REQUIREMENTS.md)
 - [RC33B detailed infrastructure artwork requirements](docs/art/RC33B_ART_REQUIREMENTS.md)
 - [ART-S01 — measured asset manifest](docs/art/ART-S01_MANIFEST.md)
