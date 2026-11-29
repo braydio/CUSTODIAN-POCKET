@@ -1,0 +1,14 @@
+# RC33D — Autonomous Industrial Operations (reconstructed build)
+
+Reconstructed from the verified RC33C archive after the original RC33D run did not leave recoverable source/ROM artifacts. This is not a byte-identical recovery of that earlier run.
+
+- Independent military assembly: select a powered dedicated factory or barracks using the existing War menu. Up to three paid jobs can run concurrently across separate stations, within the three-unit global cap. Each job pauses when its own station loses power, waits for a clear deployment cell, and prevents demolition while paid work is pending. Switching the selected station preserves progress. No repeat-order queue or larger army cap.
+- Local fabrication output targets: face a fabricator, refinery or heavy factory, press R and choose Cycle output target. Cycle from the default full buffer through zero (pause) and batch-sized increments. Up to eight nondefault targets; existing inputs and output are preserved. Production resumes when enough output leaves the machine. These are machine-buffer targets, not region-wide demand or warehouse stock targets.
+- Automated maintenance: powered maintenance workshops spend one unreserved local scrap and one unit of available surplus power per repair, at most once per second, within four Manhattan tiles on the same elevation. Disabled structures are preferred, then nearer structures. Existing repair amount applies. Occupied wall breaches cannot be rebuilt; a disabled workshop needs external repair. Reuses existing service and repair systems.
+- Night reserve: face a powered logistics terminal, R > Toggle night reserve. Global optional policy pauses noncritical consumers at night, preserving available battery throughput for turrets, observation towers and logistics terminals. Does not create new power; existing daytime and ordinary nighttime allocation remains available when disabled.
+- Logistics terminal inspection reports counts of breaches, disabled structures, unpowered consumers and powered stalled fabricators. Existing shipment priorities and supply network remain unchanged. This is a snapshot while inspecting; no new automatic dispatch planner or alert history.
+- Save v32 adds bounded pending jobs, output targets and reserve preference. RC33C v31 migration and v32 save/load tested. New automation reuses existing buildings; no new runtime art types.
+
+Focused reconstructed RC33D, RC33C and RC32 host suites passed. Native ARM build passed. Native mGBA boot/audio/performance, cold-save behavior on real emulator, full inherited regressions and campaign balance remain pending. The complete release is a candidate, not v1.0.0 final.
+
+Reconstructed ROM SHA-256: `4265e6a6550905bbfd9b910d67ecc4e1d18fc4c524fa7400319e165ab7f22bb5`. Full ROM and standalone source provided in the gameplay thread.
