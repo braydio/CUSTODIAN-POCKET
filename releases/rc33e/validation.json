@@ -1,0 +1,30 @@
+{
+  "release": "rc33e",
+  "baseline": "rc33d reconstructed",
+  "baseline_sha256": "70e39b84242558ae2342c222fa629f329d0420f946fe93339df64d3e9f223285",
+  "rom_sha256": "f762ebd2e337dd1cc0e18436d83cb620c0f66306231ca2be54fdffc059c398f0",
+  "rom_bytes": 16777216,
+  "header_checksum_valid": true,
+  "save_schema": 33,
+  "ewram_used_bytes": 248620,
+  "ewram_free_bytes": 13524,
+  "iwram_code_bytes": 18480,
+  "iwram_bss_bytes": 2136,
+  "host_tests": {
+    "rc33e": "passed final",
+    "rc33d": "passed",
+    "rc33c": "timeout, no result"
+  },
+  "fixture": {
+    "ignored_first_damage_ticks": 230,
+    "battery_initial_hp": 6,
+    "ignored_hp": 5,
+    "intervened_hp": 6,
+    "operator_position": "test positioned near first raider; not full human playtest"
+  },
+  "native_mgba": "pending",
+  "clean_archive_rebuild": "not run",
+  "full_inherited_regression": "pending",
+  "authored_world_natural_raid": "pending",
+  "prepared_defense": "pending"
+}
