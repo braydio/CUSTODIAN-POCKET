@@ -20,9 +20,9 @@ RC33D: three concurrent paid jobs across stations within existing global three-u
 
 ## Proposed next release sequence
 
-### RC33E — Raid agency and combat readability (playtest correction)
+### RC33E — Operator experience and combat responsiveness (playtest correction)
 
-Preserve difficulty while making defense and attack decisions matter. Prioritize actionable advance warning, readable interruptible strikes, meaningful Operator intervention and accurate outcome feedback; validate against the owner's early-game industrial base. See [playtest finding and acceptance criteria](docs/roadmaps/PLAYTEST_RAID_AGENCY.md). This proposed correction precedes RC34A without displacing fluids or territorial warfare.
+Preserve difficulty while making defense and attack decisions matter. Prioritize actionable advance warning, readable interruptible strikes, meaningful Operator intervention and accurate outcome feedback; validate against the owner's early-game industrial base. See [playtest finding and acceptance criteria](docs/roadmaps/PLAYTEST_RAID_AGENCY.md). Expand this slice to locomotion, contextual controls, punch/attack timing, combo buffering, camera response and nonblocking feedback. Measure before/after and preserve world cadence. See [Operator experience specification](docs/roadmaps/RC33E_OPERATOR_EXPERIENCE.md). This proposed correction precedes RC34A without displacing fluids or territorial warfare.
 
 ### RC34 — Fluids, regional industry and living frontlines
 
@@ -58,7 +58,7 @@ See [live queue](ARTWORK_DEPENDENCIES.md), [3D production roadmap](docs/art/3D_P
 ## Scope crosswalk and release requirements
 
 - RE1 regional industry → RC34A/B, RC36; RE2 custom routes → RC35A/D; RE3 courier manufacturing/energy → RC35A; RE4 supply defense → RC34C/D, RC35B; RE5 dashboard → RC35D/36D.
-- CE1 responsive combat → RC35C/36D; CE2 hostile diversity → RC35C/36C; CE3 equipment → RC35C; CE4 territorial conflict → RC34C/D/35B; CE5 Wardens → RC36C. Existing implementation status must be checked before work; shared requirements are not counted twice.
+- CE1 responsive combat → RC33E/35C/36D; CE2 hostile diversity → RC35C/36C; CE3 equipment → RC35C; CE4 territorial conflict → RC34C/D/35B; CE5 Wardens → RC36C. Existing implementation status must be checked before work; shared requirements are not counted twice.
 - Every candidate: native ROM, complete source/assets/tests, cumulative Field Manual, release notes, validation record, relevant inherited tests, clean rebuild, artwork contract updates when dependencies change, GitHub backup and in-chat downloads. Clearly label partial, timed-out and untested gates. Use intermediate release candidates rather than drop requirements. Exact recipes, building dimensions, counts and timings are implementation decisions pending testing.
 
 ## Authoritative references
