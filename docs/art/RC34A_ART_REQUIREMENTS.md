@@ -1,0 +1,12 @@
+# RC34A — Fluid infrastructure artwork handoff
+
+Provisional indexed art is in the gameplay build. No editable 3D masters were created. Register the following stable IDs; preserve prior artwork status and separate review, export, integration and native acceptance.
+
+| ID | Asset | Runtime IDs | Footprint | Contract |
+|---|---|---|---|---|
+| S03-001 | Directional fluid pipe | 64–67 (N/E/S/W) | 1×1 / 16×16 px | Walkable low pipe, all valid incoming cardinal links plus fixed outlet, four directions, native 16 connection masks per direction (only legal combinations used). Cap 4 water. Readable direction, empty/filled indicator, damaged/disabled. No raised collider. |
+| S03-002 | Shoreline water pump | 68 | 1×1 / 16×16 px | Solid tile; west-facing intake beside actual water terrain, east discharge, 8 HP, 2 W. Intake assembly, pump body, motor, short visible connectors aligned to tile centers. Powered/dry/paused/damaged; cap 4 water. Do not imply working when paused, unpowered or source missing. |
+| S03-003 | Water storage tank | 69 | 1×1 / 16×16 px | Solid tile; west inlet/east outlet, 10 HP, passive, 32 water. Distinct vessel, readable level indicator empty/partial/full and damaged. No enterable geometry. |
+| S03-004 | Wet refinery | 70 | 2×2 / 32×32 px | Solid footprint, top-left anchor plus existing three footprint markers; west solid input ports, east metal output ports, south fluid inlet on SW cell. 14 HP, 5 W; 8 water and 8 metal output. Distinct heat-exchange vessel and cooling pipes; idle, actively processing, output-blocked, water-starved, unpowered, damaged. Animation driven by actual recipe eligibility and progress, not free-running. |
+
+All tile edges/port positions must agree with actual runtime. Center each 1×1 ground base on one logical tile; 2×2 anchor at top-left of four tiles. Native pilot within footprint, transparent corners, same environment palette; taller upper geometry needs explicit renderer occlusion work. Keep editable GLB/.blend masters, lighting/camera calibration, material definitions, ground anchor, measured opaque bounds, palette/export metadata and native captures. Existing Operator scale and ART-S01 camera contract remain authoritative. No invented new gameplay types or pipe-crossing capabilities. Existing state overlay can be driven by component_in (water), machine_progress (refinery batch), damage_get, power_get, pump_source, pause flag (metal_in for pump), water_destination and fab eligibility. Record source/master revision and review evidence separately.
