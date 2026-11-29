@@ -20,6 +20,10 @@ RC33D: three concurrent paid jobs across stations within existing global three-u
 
 ## Proposed next release sequence
 
+### RC33E — Raid agency and combat readability (playtest correction)
+
+Preserve difficulty while making defense and attack decisions matter. Prioritize actionable advance warning, readable interruptible strikes, meaningful Operator intervention and accurate outcome feedback; validate against the owner's early-game industrial base. See [playtest finding and acceptance criteria](docs/roadmaps/PLAYTEST_RAID_AGENCY.md). This proposed correction precedes RC34A without displacing fluids or territorial warfare.
+
 ### RC34 — Fluids, regional industry and living frontlines
 
 - RC34A: typed fluid foundation; constructible pipes, powered pumps and tanks; explicit source/input/output ports; physical connectivity and direction rules, bounded transfer, conservation, capacity, blocked/disabled behavior, demolition safeguards, persistent storage and migration. Start with one useful fluid (proposed water) and one actual consumer/recipe; no fake liquid overlays. Inspect encoding, save budget and existing terrain first. Drainage Basin is the intended regional source; if full regional access is not yet viable, a testable local source is acceptable for this first slice, with regional integration tracked in RC34B. Register art contracts.
@@ -65,4 +69,4 @@ See [live queue](ARTWORK_DEPENDENCIES.md), [3D production roadmap](docs/art/3D_P
 - [RC33D release](releases/rc33d/RELEASE.md) and [validation](releases/rc33d/validation.json)
 - [Artwork dependencies](ARTWORK_DEPENDENCIES.md)
 
-Next implementation: RC34A. This roadmap does not itself modify gameplay, create models, or establish acceptance.
+Next proposed implementation: RC33E, then RC34A. This roadmap does not itself modify gameplay, create models, or establish acceptance.
