@@ -1,0 +1,23 @@
+{
+  "release": "rc33c",
+  "baseline": "rc33b",
+  "baseline_sha256": "b7af78531c81e3fbbd285f712c048057a507b74ca415fc500cf94750a670bac7",
+  "sha256": "7583a4b8aceb6cea2ab9995037fdcc30415815a3f7126ddddb03fdc86dce9164",
+  "rom_bytes": 16777216,
+  "header_checksum_valid": true,
+  "save_schema": 31,
+  "ewram_used_bytes": 248620,
+  "ewram_free_bytes": 13524,
+  "iwram_code_bytes": 18860,
+  "iwram_bss_bytes": 2048,
+  "host_tests": {
+    "rc33c": "passed final gameplay",
+    "rc33b": "passed",
+    "rc33a": "passed",
+    "rc24": "passed"
+  },
+  "native_mgba": "pending; executable unavailable",
+  "full_inherited_regressions": "pending",
+  "clean_archive_rebuild": "byte-identical",
+  "artwork": "provisional native indexed tiles; 3D dependencies registered separately"
+}
