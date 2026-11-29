@@ -7,6 +7,8 @@
 - [Integrated gameplay roadmap](docs/roadmaps/INTEGRATED_POST_RC32_ROADMAP.md)
 - [3D artwork roadmap](docs/art/3D_PRERENDERED_STRUCTURE_ROADMAP.md)
 - [ART-S01 detailed asset specifications](docs/art/ART-S01_MANIFEST.md)
+- [RC33B gameplay release](releases/rc33b/RELEASE.md)
+- [RC33B infrastructure artwork requirements](docs/art/RC33B_ART_REQUIREMENTS.md)
 - [RC33A gameplay release](releases/rc33a/RELEASE.md)
 
 The artwork and gameplay threads proceed in parallel; no mandatory alternating-turn cadence. Pending native acceptance and the delta-based repository backup are documented in the release records.
