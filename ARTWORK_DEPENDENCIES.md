@@ -1,6 +1,6 @@
 # Artwork dependencies — CUSTODIAN: Outpost
 
-**Canonical cross-thread handoff | Gameplay baseline: RC34C | Updated 2026-11-29**
+**Canonical cross-thread handoff | Gameplay baseline: RC34C.1 | Updated 2026-11-29**
 
 This is the live artwork request queue for the gameplay and artwork development threads. Feature development proceeds independently of artwork production; provisional sprites are permitted until approved replacements are integrated. The previous alternating-turn cadence is superseded by the two parallel threads. The detailed art-series specifications remain in force.
 
@@ -47,6 +47,10 @@ Existing machines require a distinct manual-off presentation; stored inventory a
 
 Existing stronghold footprint/renderer now distinguishes supply hub and forward camp; optional Sentinel convoy escort uses the existing actor family. See [RC34C integration requirements](docs/art/RC34C_ART_REQUIREMENTS.md). No new actor or construction kind, and no approval status change. The melee reticle and notifications are UI overlays.
 
+## RC34C.1 command interface addendum
+
+UI-only update; no new models or simulation-state contracts. See [RC34C.1 integration notes](docs/art/RC34C1_ART_REQUIREMENTS.md).
+
 ## Upcoming feature dependencies (not yet commissioned)
 
 Upcoming: RC34C/D Dominion infrastructure and territorial counteroffensives; deeper regional commodities and fluid branching remain follow-up scope. Record actual runtime kinds, footprints, ports, collision, animation signals and acceptance constraints when gameplay contracts are implemented. Do not guess final geometry or commission speculative models as if those contracts were frozen.
@@ -73,7 +77,8 @@ Status vocabulary: queued → requested → modeling → review → approved →
 
 ## Reference links
 
-- [Latest gameplay slice — RC34C](releases/rc34c/RELEASE.md)
+- [Latest gameplay slice — RC34C.1](releases/rc34c1/RELEASE.md)
+- [RC34C gameplay slice](releases/rc34c/RELEASE.md)
 - [RC34C Dominion artwork requirements](docs/art/RC34C_ART_REQUIREMENTS.md)
 - [RC34B gameplay slice](releases/rc34b/RELEASE.md)
 - [RC34B artwork integration requirements](docs/art/RC34B_ART_REQUIREMENTS.md)
