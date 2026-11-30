@@ -1,6 +1,6 @@
 # Artwork dependencies — CUSTODIAN: Outpost
 
-**Canonical cross-thread handoff | Gameplay baseline: RC34C.1 | Updated 2026-11-29**
+**Canonical cross-thread handoff | Gameplay baseline: RC34C.2 | Updated 2026-11-29**
 
 This is the live artwork request queue for the gameplay and artwork development threads. Feature development proceeds independently of artwork production; provisional sprites are permitted until approved replacements are integrated. The previous alternating-turn cadence is superseded by the two parallel threads. The detailed art-series specifications remain in force.
 
@@ -51,6 +51,10 @@ Existing stronghold footprint/renderer now distinguishes supply hub and forward 
 
 UI-only update; no new models or simulation-state contracts. See [RC34C.1 integration notes](docs/art/RC34C1_ART_REQUIREMENTS.md).
 
+## RC34C.2 power-view addendum
+
+No new model families. UI overlays reflect real allocated electrical states and battery charge, with native-scale labels and bars; see [integration notes](docs/art/RC34C2_ART_REQUIREMENTS.md). Preserve existing geometry, art approvals and integration status.
+
 ## Upcoming feature dependencies (not yet commissioned)
 
 Upcoming: RC34C/D Dominion infrastructure and territorial counteroffensives; deeper regional commodities and fluid branching remain follow-up scope. Record actual runtime kinds, footprints, ports, collision, animation signals and acceptance constraints when gameplay contracts are implemented. Do not guess final geometry or commission speculative models as if those contracts were frozen.
@@ -77,7 +81,8 @@ Status vocabulary: queued → requested → modeling → review → approved →
 
 ## Reference links
 
-- [Latest gameplay slice — RC34C.1](releases/rc34c1/RELEASE.md)
+- [Latest gameplay slice — RC34C.2](releases/rc34c2/RELEASE.md)
+- [RC34C.1 gameplay slice](releases/rc34c1/RELEASE.md)
 - [RC34C gameplay slice](releases/rc34c/RELEASE.md)
 - [RC34C Dominion artwork requirements](docs/art/RC34C_ART_REQUIREMENTS.md)
 - [RC34B gameplay slice](releases/rc34b/RELEASE.md)
