@@ -2,6 +2,9 @@
 
 ## Development handoff
 
+- [RC34C.2 — Power View release](releases/rc34c2/RELEASE.md)
+- [RC34C.2 — Quick start](releases/rc34c2/QUICK_START.md)
+
 **[Live 3D artwork dependency manifest](ARTWORK_DEPENDENCIES.md)** — start here for the parallel artwork development thread. Feature developers register new assets and changed runtime contracts; artwork developers record revisions, review and export readiness; integration is tracked separately.
 
 - **[Current master development roadmap](ROADMAP.md)**
