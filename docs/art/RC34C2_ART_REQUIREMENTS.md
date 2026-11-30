@@ -1,0 +1,3 @@
+# RC34C.2 artwork integration addendum
+
+No new models, footprints, ports, palette families or construction types. Native UI glyphs are composited over existing structures after world actors; battery fill and direction are derived from the actual allocator, not an independent animation clock. Keep small state markers and battery bars visible at 240x160, reserve clear HUD space, and preserve actual electrical topology. Cyan allocated, muted idle/off, gold reserve/generation/discharge, red no power/disabled/empty; shape and text convey state in addition to color. Existing model and integration approval statuses remain unchanged. Native and human readability pending.
