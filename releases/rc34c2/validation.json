@@ -1,0 +1,31 @@
+{
+  "release": "RC34C.2",
+  "baseline": "RC34C.1",
+  "baseline_sha256": "13f051c068b94976e1e058399798766ced80587b01a88c165e5d0d8c2a558b8a",
+  "rom_sha256": "6fabb438bfdf5d414313a26fb52e35ba2f326862f992025f3ba8c06d388201eb",
+  "rom_bytes": 16777216,
+  "header_checksum_valid": true,
+  "save_schema": 36,
+  "ewram_used_bytes": 250668,
+  "ewram_free_bytes": 11476,
+  "iwram_code_bytes": 21112,
+  "iwram_bss_bytes": 2312,
+  "host_tests": {
+    "rc34c2": "passed final",
+    "rc34c1": "passed standalone; 22 tasks",
+    "rc34c": "passed standalone; title assertion updated",
+    "rc34b": "passed standalone"
+  },
+  "fixture": {
+    "industrial_day_charge_w": 2,
+    "defensive_day_charge_w": 1,
+    "industrial_night_draw_w": 2,
+    "defensive_night_draw_w": 3,
+    "separate_grid_roots": true
+  },
+  "native_mgba": "pending",
+  "native_pizza_boy": "pending",
+  "human_usability": "pending",
+  "full_inherited_regression": "pending",
+  "clean_archive_rebuild": "byte-identical final runtime; validation metadata updated afterward"
+}
