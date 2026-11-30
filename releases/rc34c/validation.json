@@ -1,0 +1,30 @@
+{
+  "release": "rc34c",
+  "baseline": "rc34b",
+  "baseline_sha256": "4d8c7686d50e4b1dda206885ad90a4972dc28a9c41e0503f6a55158c0e03e426",
+  "rom_sha256": "199e3f375fb6f4b9009a163759d8e2464c961cf8dfc920ae4991e0deedc303d9",
+  "rom_bytes": 16777216,
+  "header_checksum_valid": true,
+  "header_revision": 36,
+  "title_label": "FRONTIER / RC34C",
+  "title_render": "host preview visually checked",
+  "save_schema": 36,
+  "ewram_used_bytes": 250668,
+  "ewram_free_bytes": 11476,
+  "iwram_code_bytes": 21088,
+  "iwram_bss_bytes": 2244,
+  "host_tests": {
+    "rc34c": "passed final source after title correction",
+    "rc34b": "passed before title-only correction",
+    "rc34a": "passed before title-only correction",
+    "rc33e": "passed before title-only correction",
+    "rc33d": "passed before title-only correction",
+    "rc30": "passed before title-only correction (fixture adapted to new hub semantics)",
+    "rc19": "passed before title-only correction"
+  },
+  "native_mgba": "pending",
+  "native_pizza_boy": "pending",
+  "clean_archive_rebuild": "byte-identical (final runtime before final validation metadata update)",
+  "full_inherited_regression": "pending",
+  "human_campaign_balance": "pending"
+}
