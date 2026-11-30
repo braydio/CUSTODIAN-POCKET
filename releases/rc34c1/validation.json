@@ -1,0 +1,23 @@
+{
+  "release": "RC34C.1",
+  "baseline": "RC34C",
+  "baseline_sha256": "231fec844cc7f51e7e7d6e59ae414173cadd70dded737805f28f59229ca39539",
+  "rom_sha256": "a7102ac02198bb9f20e34752a8bd80d0280f3a85e15810a06652c89332497316",
+  "rom_bytes": 16777216,
+  "header_checksum_valid": true,
+  "header_revision": 36,
+  "save_schema": 36,
+  "ewram_used_bytes": 250668,
+  "ewram_free_bytes": 11476,
+  "iwram_code_bytes": 21088,
+  "iwram_bss_bytes": 2304,
+  "host_tests": {
+    "rc34c1": "passed final, 21 task entries, physical inputs, return stack, guide, resume, save/load and pause",
+    "rc34c": "passed final; navigation/title assertions updated for RC34C.1"
+  },
+  "native_mgba": "pending",
+  "native_pizza_boy": "pending",
+  "human_usability": "pending",
+  "full_inherited_regression": "pending",
+  "clean_archive_rebuild": "byte-identical final runtime, before validation metadata update"
+}
