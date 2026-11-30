@@ -1,6 +1,6 @@
 # CUSTODIAN: Outpost — Master development roadmap
 
-Baseline: RC34C.1, 2026-11-30. Current candidate is host-verified with byte-identical clean packed rebuild; native acceptance remains pending. This living index consolidates existing approved requirements and proposed sequencing, not an independent source-code audit or a declaration of completion. Original RE1–RE5 and CE1–CE5 contracts remain authoritative.
+Baseline: RC34C.2, 2026-11-30. Current candidate is host-verified with byte-identical clean packed rebuild; native acceptance remains pending. This living index consolidates existing approved requirements and proposed sequencing, not an independent source-code audit or a declaration of completion. Original RE1–RE5 and CE1–CE5 contracts remain authoritative.
 
 ## Vision and working rules
 
@@ -28,6 +28,8 @@ RC34C: Dominion supply hubs, forward camps, physical carrier resupply, optional 
 
 RC34C.1: Outpost Command usability update; six task categories plus save/settings, 21 direct destinations, nested Back behavior, quick save, direct resume, seven help topics, corrected strategic version labels and new quick-start guide. v36 unchanged; focused UI and RC34C host regressions passed, clean rebuild byte-identical. See [release](releases/rc34c1/RELEASE.md) and [quick start](releases/rc34c1/QUICK_START.md). UX-07 initial delivery; legacy screen simplification and unlock-aware discoverability remain follow-up scope.
 
+RC34C.2: power viewing overlay, local electrical network selection, battery charge bars and actual allocation-state markers; 22 direct command destinations; grid report and estimated nighttime endurance. Same v36 save schema, no new EWRAM, four focused host suites and byte-identical clean rebuild. See [release](releases/rc34c2/RELEASE.md), [quick start](releases/rc34c2/QUICK_START.md) and [validation](releases/rc34c2/validation.json). Native playtesting pending; exact per-grid battery flow watts and surplus service attribution remain follow-up work.
+
 ## Rolling playtest improvements (2026-11-29)
 
 Owner feedback from ongoing play: machine on/off controls, rotation of placed transporters, remaining directional splitter variants, notification history, combat targeting reticle, and movement feeling slightly too fast. These are tracked improvements; UX-01/02/03/06 have initial implementations in RC34B, while UX-04/05 have initial implementations in RC34C. Fold them into the existing release sequence alongside the main feature work; no separate blocking polish milestone. Exact UI bindings, speed values, missing variants and save representation are implementation decisions after checking the current source.
@@ -42,6 +44,10 @@ Owner feedback from ongoing play: machine on/off controls, rotation of placed tr
 | UX-06 | RC34B | **Movement fine-tuning:** modestly reduce RC33E walking/sprinting speed as indicated by playtest feedback; measure against current nominal 150/270 px/s baseline, retain next-tick response, diagonal normalization, collision sweep, terrain/road effects and camera responsiveness. Initial tuning may favor a small reduction rather than revert all RC33E gains; exact values subject to human playtest. Do not change global simulation cadence. |
 
 | UX-07 | RC34C.1 / RC34D / RC35A | **Menu architecture and discoverability:** owner reports menu sprawl and unclear terminology. Audit all entry points and nested navigation; consolidate into task-oriented destinations (industry, logistics, military, map/intelligence, inventory/research, journal/settings), add visible button prompts, breadcrumbs, consistent back behavior, plain-language labels and concise contextual explanations. Provide direct local actions where appropriate; avoid hidden Select cycling as the only access to essential features. Retain existing functionality and controls, simulation pause semantics and save compatibility. Ship a short current-version quick-start/menu map; reconcile obsolete historical instructions in the cumulative manual. Test actual navigation at 240×160 and with a beginner playtest. Roll out incrementally alongside territorial warfare and logistics. |
+
+| UX-08 | RC34C.2 / RC35A | **Power overlay:** live allocated watts, generator output, off/reserve/disabled/unpowered states and actual connected-grid highlighting. Initial implementation host-verified in RC34C.2. |
+| UX-09 | RC34C.2 / RC35A | **Grid and battery report:** independent grid generation, demand, allocated load, usable battery charge/capacity, charge/discharge bank counts, rate and estimated endurance. First cut host-verified; exact grid-local charging/discharging watts, surplus service attribution and more accurate endurance forecasting remain open. |
+| UX-10 | RC34C.2 / RC35A | **Persistent state readability:** battery bars and small structure state markers in normal play; overlay distinguishes additional states. First cut host-verified; native readability and art integration review pending. |
 
 Keep these IDs stable and record implementation and test evidence in the corresponding release notes/validation. Advance regional specialization, Dominion infrastructure, and combined arms as scheduled. If a quality item proves larger than expected, carry its outstanding portion explicitly into the next appropriate slice rather than pause feature delivery. Register revised artwork/animation/UI contracts only when the actual runtime changes are known.
 
