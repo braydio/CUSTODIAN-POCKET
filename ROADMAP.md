@@ -1,6 +1,6 @@
 # CUSTODIAN: Outpost — Master development roadmap
 
-Baseline: RC34B, 2026-11-29. Current candidate is host-verified with byte-identical clean packed rebuild; native acceptance remains pending. This living index consolidates existing approved requirements and proposed sequencing, not an independent source-code audit or a declaration of completion. Original RE1–RE5 and CE1–CE5 contracts remain authoritative.
+Baseline: RC34C, 2026-11-30. Current candidate is host-verified with byte-identical clean packed rebuild; native acceptance remains pending. This living index consolidates existing approved requirements and proposed sequencing, not an independent source-code audit or a declaration of completion. Original RE1–RE5 and CE1–CE5 contracts remain authoritative.
 
 ## Vision and working rules
 
@@ -24,9 +24,11 @@ RC34A: directional water pipes, powered shoreline pumps, passive tanks and wet r
 
 RC34B: commissioned local regional recipes within 12 Manhattan tiles of sites, all 48 existing finite authored-world trade deliveries verified; manual machine power controls, belt/pipe/junction rotation, twelve solid splitter configurations and movement tuning to 135/240 px/s. See [release](releases/rc34b/RELEASE.md) and [validation](releases/rc34b/validation.json). No additional transportable specialist commodity type, replenishing regional market or fluid branching yet. Dedicated assembly/service-toggle acceptance and native balance remain pending.
 
+RC34C: Dominion supply hubs, forward camps, physical carrier resupply, optional Sentinel escorts, persistent 16-event notification history and melee target brackets. Corrected the stale RC26 title label via centralized release_version.h. See [release](releases/rc34c/RELEASE.md) and [validation](releases/rc34c/validation.json). Final focused host suite and byte-identical clean rebuild passed; inherited targeted suites passed before title-only correction. Full escort navigation, ranged targeting and expanded territorial intelligence remain follow-up scope.
+
 ## Rolling playtest improvements (2026-11-29)
 
-Owner feedback from ongoing play: machine on/off controls, rotation of placed transporters, remaining directional splitter variants, notification history, combat targeting reticle, and movement feeling slightly too fast. These are tracked improvements; UX-01/02/03/06 have initial implementations in RC34B, while UX-04/05 remain queued. Fold them into the existing release sequence alongside the main feature work; no separate blocking polish milestone. Exact UI bindings, speed values, missing variants and save representation are implementation decisions after checking the current source.
+Owner feedback from ongoing play: machine on/off controls, rotation of placed transporters, remaining directional splitter variants, notification history, combat targeting reticle, and movement feeling slightly too fast. These are tracked improvements; UX-01/02/03/06 have initial implementations in RC34B, while UX-04/05 have initial implementations in RC34C. Fold them into the existing release sequence alongside the main feature work; no separate blocking polish milestone. Exact UI bindings, speed values, missing variants and save representation are implementation decisions after checking the current source.
 
 | ID | Target slice | Requirement and acceptance |
 |---|---|---|
@@ -90,4 +92,4 @@ See [live queue](ARTWORK_DEPENDENCIES.md), [3D production roadmap](docs/art/3D_P
 - [RC33D release](releases/rc33d/RELEASE.md) and [validation](releases/rc33d/validation.json)
 - [Artwork dependencies](ARTWORK_DEPENDENCIES.md)
 
-Next: RC34C Dominion Infrastructure with UX-04 notification history and UX-05 targeting as scheduled. Retain outstanding regional commodity, fluid branching and advanced logistics scope. Independent playtesting continues for RC33E and later candidates; corrections may be prioritized based on evidence. This roadmap does not itself modify gameplay, create models, or establish acceptance.
+Next: RC34D Territorial Counteroffensives, including expanded UX-04 intelligence/history and persistent strategic conflict. UX-05 ranged targeting remains RC35C. Retain outstanding regional commodity, fluid branching and advanced logistics scope. Independent playtesting continues for RC33E and later candidates; corrections may be prioritized based on evidence. This roadmap does not itself modify gameplay, create models, or establish acceptance.
