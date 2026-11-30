@@ -1,0 +1,5 @@
+# RC34C.2 — Power view quick guide
+
+Tap L, choose Show power view and A. Repeat to hide. Start > Industry > Power view opens grid summary; L/R change actual connected network, A toggles overlay and returns to play. Start resumes without toggling. White corner denotes the selected grid; dots and battery bars remain outside overlay. Number = watts generated or allocated to a consumer. M manual off; R reserve paused; ! no power; X disabled; S no sunlight; battery + charging, - draining, F full, I idle, 0 empty. Face a battery for exact percentage and state.
+
+Read fixed load/request, current/max solar, battery storage (Ws), max rate (W) and night load. 90-second night energy = night load × 90. One standard battery (360 Ws, 4 W max) can nominally support one standard turret (3 W, 270 Ws/night); two need 540 Ws and 6 W, so two standard batteries or one advanced (720 Ws, 8 W). Charge first and keep grids distinct. Estimates exclude opportunistic service consumption and assume usable charge and unchanged topology. No change to v36 saves; back up `.sav` and use in-game Continue.
