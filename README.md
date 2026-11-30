@@ -8,6 +8,8 @@
 - [Integrated gameplay roadmap](docs/roadmaps/INTEGRATED_POST_RC32_ROADMAP.md)
 - [3D artwork roadmap](docs/art/3D_PRERENDERED_STRUCTURE_ROADMAP.md)
 - [ART-S01 detailed asset specifications](docs/art/ART-S01_MANIFEST.md)
+- **[RC34C.1 quick start and command map](releases/rc34c1/QUICK_START.md)**
+- [RC34C.1 interface update](releases/rc34c1/RELEASE.md)
 - [RC34C gameplay release](releases/rc34c/RELEASE.md)
 - [RC34C Dominion artwork requirements](docs/art/RC34C_ART_REQUIREMENTS.md)
 - [RC34B gameplay release](releases/rc34b/RELEASE.md)
