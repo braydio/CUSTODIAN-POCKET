@@ -1,6 +1,6 @@
 # CUSTODIAN: Outpost — Master development roadmap
 
-Baseline: RC34C.2, 2026-11-30. Current candidate is host-verified with byte-identical clean packed rebuild; native acceptance remains pending. This living index consolidates existing approved requirements and proposed sequencing, not an independent source-code audit or a declaration of completion. Original RE1–RE5 and CE1–CE5 contracts remain authoritative.
+Baseline: RC34C.3, 2026-12-01. Consolidated candidate is host-verified; clean archive rebuild and native acceptance remain pending. This living index consolidates existing approved requirements and proposed sequencing, not an independent source-code audit or a declaration of completion. Original RE1–RE5 and CE1–CE5 contracts remain authoritative.
 
 ## Vision and working rules
 
@@ -29,6 +29,8 @@ RC34C: Dominion supply hubs, forward camps, physical carrier resupply, optional 
 RC34C.1: Outpost Command usability update; six task categories plus save/settings, 21 direct destinations, nested Back behavior, quick save, direct resume, seven help topics, corrected strategic version labels and new quick-start guide. v36 unchanged; focused UI and RC34C host regressions passed, clean rebuild byte-identical. See [release](releases/rc34c1/RELEASE.md) and [quick start](releases/rc34c1/QUICK_START.md). UX-07 initial delivery; legacy screen simplification and unlock-aware discoverability remain follow-up scope.
 
 RC34C.2: power viewing overlay, local electrical network selection, battery charge bars and actual allocation-state markers; 22 direct command destinations; grid report and estimated nighttime endurance. Same v36 save schema, no new EWRAM, four focused host suites and byte-identical clean rebuild. See [release](releases/rc34c2/RELEASE.md), [quick start](releases/rc34c2/QUICK_START.md) and [validation](releases/rc34c2/validation.json). Native playtesting pending; exact per-grid battery flow watts and surplus service attribution remain follow-up work.
+
+RC34C.3: reconciled canonical RC34C.2 and two separately produced Power View variants. Exact canonical reconstruction matched its published ROM hash; inherited gameplay retained, combined battery flow marks and grid-local planning report, local/pinned highlighting, same v36 save. Four focused host suites passed; final power fixture passed after presentation refinement. See [release](releases/rc34c3/RELEASE.md), [quick start](releases/rc34c3/QUICK_START.md) and [validation](releases/rc34c3/validation.json). This is the preferred next gameplay baseline; RC34D remains next. Historical RC34C.2 variants remain intact. Exact measured per-grid flow and service attribution remain open.
 
 ## Rolling playtest improvements (2026-11-29)
 
