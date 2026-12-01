@@ -1,0 +1,26 @@
+{
+  "release": "RC34C.3",
+  "baseline": "canonical RC34C.2 reconstructed from RC34C.1 + verified GitHub delta",
+  "canonical_baseline_rom_sha256": "6fabb438bfdf5d414313a26fb52e35ba2f326862f992025f3ba8c06d388201eb",
+  "rom_sha256": "0804537776459eaf1e440e4c6bb31e01bd9d8cab6fcae877a03f47232de25085",
+  "rom_bytes": 16777216,
+  "header_revision": 38,
+  "header_checksum_valid": true,
+  "save_schema": 36,
+  "ewram_used_bytes": 250668,
+  "ewram_free_bytes": 11476,
+  "iwram_code_bytes": 21112,
+  "iwram_bss_bytes": 2316,
+  "host_tests": {
+    "rc34c2_consolidated": "passed before last presentation-only refinement",
+    "rc34c1": "passed, 22 destinations",
+    "rc34c": "passed",
+    "rc34b": "passed",
+    "rc34c2_final": "passed (same fixture compiled -O0)"
+  },
+  "native_mgba": "pending",
+  "native_pizza_boy": "pending",
+  "clean_archive_rebuild": "pending",
+  "human_usability": "pending",
+  "full_inherited_regression": "pending"
+}
