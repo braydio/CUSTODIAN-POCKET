@@ -2,6 +2,9 @@
 
 ## Development handoff
 
+- **[RC34C.3 — Consolidated gameplay baseline](releases/rc34c3/RELEASE.md)**
+- [RC34C.3 — Quick start](releases/rc34c3/QUICK_START.md)
+
 - [RC34C.2 — Power View release](releases/rc34c2/RELEASE.md)
 - [RC34C.2 — Quick start](releases/rc34c2/QUICK_START.md)
 
