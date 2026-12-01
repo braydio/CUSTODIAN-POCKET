@@ -1,6 +1,6 @@
 # Artwork dependencies — CUSTODIAN: Outpost
 
-**Canonical cross-thread handoff | Gameplay baseline: RC34C.2 | Updated 2026-11-29**
+**Canonical cross-thread handoff | Gameplay baseline: RC34C.3 | Updated 2026-11-29**
 
 This is the live artwork request queue for the gameplay and artwork development threads. Feature development proceeds independently of artwork production; provisional sprites are permitted until approved replacements are integrated. The previous alternating-turn cadence is superseded by the two parallel threads. The detailed art-series specifications remain in force.
 
@@ -54,6 +54,10 @@ UI-only update; no new models or simulation-state contracts. See [RC34C.1 integr
 ## RC34C.2 power-view addendum
 
 No new model families. UI overlays reflect real allocated electrical states and battery charge, with native-scale labels and bars; see [integration notes](docs/art/RC34C2_ART_REQUIREMENTS.md). Preserve existing geometry, art approvals and integration status.
+
+## RC34C.3 consolidation addendum
+
+No new model families or changed simulation contracts. Preserve runtime power state marks and battery flow/charge indicators independently of baked structure art. See [RC34C.3 artwork integration](docs/art/RC34C3_ART_REQUIREMENTS.md).
 
 ## Upcoming feature dependencies (not yet commissioned)
 
