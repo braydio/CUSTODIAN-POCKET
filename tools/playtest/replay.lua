@@ -31,7 +31,9 @@ local function on_frame()
     if finished then return end
     local ok,err = pcall(function()
         local now = emu:currentFrame()
-        if now ~= start_frame + total + 1 then error("nonconsecutive emulator frame") end
+        -- The GBA end-of-frame callback can run before the counter advances.
+        if start_frame == nil then start_frame = now end
+        if now ~= start_frame + total then error("nonconsecutive emulator frame") end
         local s=Cfg.steps[step]
         total=total+1;offset=offset+1
         file:write(string.format("%d,%d,%d,%d,%s\n",total,now,s.mask,emu:getKeys(),s.label))
@@ -54,7 +56,6 @@ local ok,err=pcall(function()
     assert(not io.open(Cfg.out.."/inputs.csv","r"),"run directory already started")
     file=assert(io.open(Cfg.out.."/inputs.csv","w"))
     file:write("relative_frame,emulator_frame,requested_mask,observed_mask,label\n")
-    start_frame=emu:currentFrame()
     screenshot("000_initial")
     key_id=callbacks:add("keysRead",on_keys)
     frame_id=callbacks:add("frame",on_frame)
