@@ -1,6 +1,6 @@
 # CUSTODIAN: Outpost — Master development roadmap
 
-Baseline: RC34C.3, 2026-12-01. Consolidated candidate is host-verified; clean archive rebuild and native acceptance remain pending. This living index consolidates existing approved requirements and proposed sequencing, not an independent source-code audit or a declaration of completion. Original RE1–RE5 and CE1–CE5 contracts remain authoritative.
+Baseline: RC34D, 2026-12-05. Host-verified first territorial slice; byte-identical clean rebuild, native acceptance pending. This living index consolidates existing approved requirements and proposed sequencing, not an independent source-code audit or a declaration of completion. Original RE1–RE5 and CE1–CE5 contracts remain authoritative.
 
 ## Vision and working rules
 
@@ -31,6 +31,8 @@ RC34C.1: Outpost Command usability update; six task categories plus save/setting
 RC34C.2: power viewing overlay, local electrical network selection, battery charge bars and actual allocation-state markers; 22 direct command destinations; grid report and estimated nighttime endurance. Same v36 save schema, no new EWRAM, four focused host suites and byte-identical clean rebuild. See [release](releases/rc34c2/RELEASE.md), [quick start](releases/rc34c2/QUICK_START.md) and [validation](releases/rc34c2/validation.json). Native playtesting pending; exact per-grid battery flow watts and surplus service attribution remain follow-up work.
 
 RC34C.3: reconciled canonical RC34C.2 and two separately produced Power View variants. Exact canonical reconstruction matched its published ROM hash; inherited gameplay retained, combined battery flow marks and grid-local planning report, local/pinned highlighting, same v36 save. Four focused host suites passed; final power fixture passed after presentation refinement. See [release](releases/rc34c3/RELEASE.md), [quick start](releases/rc34c3/QUICK_START.md) and [validation](releases/rc34c3/validation.json). This is the preferred next gameplay baseline; RC34D remains next. Historical RC34C.2 variants remain intact. Exact measured per-grid flow and service attribution remain open.
+
+RC34D: persistent vacant claims, military influence, stock-gated camp retaliation, five threat labels and sector-tagged history. [Release](releases/rc34d/RELEASE.md). Independent escalation AI, physical long-distance deployment and natural campaign balance remain open.
 
 ## Rolling playtest improvements (2026-11-29)
 
@@ -104,4 +106,4 @@ See [live queue](ARTWORK_DEPENDENCIES.md), [3D production roadmap](docs/art/3D_P
 - [RC33D release](releases/rc33d/RELEASE.md) and [validation](releases/rc33d/validation.json)
 - [Artwork dependencies](ARTWORK_DEPENDENCIES.md)
 
-Next: RC34D Territorial Counteroffensives, including expanded UX-04 intelligence/history and persistent strategic conflict. UX-05 ranged targeting remains RC35C. Retain outstanding regional commodity, fluid branching and advanced logistics scope. Independent playtesting continues for RC33E and later candidates; corrections may be prioritized based on evidence. This roadmap does not itself modify gameplay, create models, or establish acceptance.
+Next: RC35A advanced logistics; retain outstanding RC34D territorial acceptance and escalation work. UX-05 ranged targeting remains RC35C. Retain outstanding regional commodity, fluid branching and advanced logistics scope. Independent playtesting continues for RC33E and later candidates; corrections may be prioritized based on evidence. This roadmap does not itself modify gameplay, create models, or establish acceptance.
