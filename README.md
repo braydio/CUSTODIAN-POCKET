@@ -2,6 +2,8 @@
 
 ## Development handoff
 
+- [RC34D territorial warfare candidate](releases/rc34d/RELEASE.md)
+
 - **[RC34C.3 — Consolidated gameplay baseline](releases/rc34c3/RELEASE.md)**
 - [RC34C.3 — Quick start](releases/rc34c3/QUICK_START.md)
 
