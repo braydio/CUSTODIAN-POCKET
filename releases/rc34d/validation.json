@@ -1,0 +1,30 @@
+{
+  "rom_sha256": "8a277f94e786613aee84e892adbe7c0617983c262fa53b1c38f5bb17689a9377",
+  "source_sha256": "624cef272b7396c07b2a96340908d284706bc109816147deb8aa1eeffdc91522",
+  "delta_sha256": "1fcbf55839e94a75f6bc379226a10c6fa6665e08c94c23a9ac4a0bfa6fe83b94",
+  "delta_length": 6512,
+  "delta_fnv": "0x3c842ed",
+  "changed_files": [
+    "FIELD_MANUAL.md",
+    "RC34D_RELEASE.md",
+    "game.c",
+    "persistence.h",
+    "release_version.h",
+    "territory.h",
+    "test_rc34c.py",
+    "test_rc34c1.py",
+    "test_rc34c2.py",
+    "test_rc34d.py",
+    "ui_rc4.h"
+  ],
+  "save_version": 37,
+  "host_tests": [
+    "RC34D occupation/retaliation/migration",
+    "RC34C",
+    "RC34C1",
+    "RC34C2"
+  ],
+  "native": "pending",
+  "clean_rebuild": "byte-identical",
+  "ewram": 250668
+}
