@@ -1,0 +1,24 @@
+{
+  "rom_sha256": "a089cce321bdc742df4debfd00d635b7eba4286f55befc770fc790cf16f73b2f",
+  "source_sha256": "3d43635e96130ceb75106a131ac9a070273bf2483a97e199f5e976e704b24b95",
+  "delta_sha256": "9a718f93f4b2dbd5d0a2c2463e5207e6b3fe34e434c67e460f55bbfa03551449",
+  "save_version": 37,
+  "changed_files": [
+    "FIELD_MANUAL.md",
+    "RC35A_RELEASE.md",
+    "courier.h",
+    "game.c",
+    "release_version.h",
+    "test_rc34c.py",
+    "test_rc34d.py",
+    "test_rc35a.py",
+    "ui_rc4.h"
+  ],
+  "host_tests": [
+    "RC35A final",
+    "RC34D and RC34C1 before endpoint refinement",
+    "RC34C2 final"
+  ],
+  "native": "pending",
+  "clean_rebuild": "byte-identical"
+}
