@@ -1,6 +1,6 @@
 # Artwork dependencies — CUSTODIAN: Outpost
 
-**Canonical cross-thread handoff | Gameplay baseline: RC34D | Updated 2026-11-29**
+**Canonical cross-thread handoff | Gameplay baseline: RC35A | Updated 2026-11-29**
 
 This is the live artwork request queue for the gameplay and artwork development threads. Feature development proceeds independently of artwork production; provisional sprites are permitted until approved replacements are integrated. The previous alternating-turn cadence is superseded by the two parallel threads. The detailed art-series specifications remain in force.
 
@@ -62,6 +62,10 @@ No new model families or changed simulation contracts. Preserve runtime power st
 ## RC34D integration
 
 No new model families. Existing military units, camps and territory UI reused; preserve their existing contracts. [Release](releases/rc34d/RELEASE.md).
+
+## RC35A integration
+
+Existing vehicle and depot artwork reused; no new model families or footprint changes. [Release](releases/rc35a/RELEASE.md).
 
 ## Upcoming feature dependencies (not yet commissioned)
 
