@@ -1,6 +1,6 @@
 # CUSTODIAN: Outpost — Master development roadmap
 
-Baseline: RC34D, 2026-12-05. Host-verified first territorial slice; byte-identical clean rebuild, native acceptance pending. This living index consolidates existing approved requirements and proposed sequencing, not an independent source-code audit or a declaration of completion. Original RE1–RE5 and CE1–CE5 contracts remain authoritative.
+Baseline: RC35A, 2026-12-05. First advanced logistics slice, host-tested and byte-identical clean rebuild; native acceptance pending. This living index consolidates existing approved requirements and proposed sequencing, not an independent source-code audit or a declaration of completion. Original RE1–RE5 and CE1–CE5 contracts remain authoritative.
 
 ## Vision and working rules
 
@@ -33,6 +33,8 @@ RC34C.2: power viewing overlay, local electrical network selection, battery char
 RC34C.3: reconciled canonical RC34C.2 and two separately produced Power View variants. Exact canonical reconstruction matched its published ROM hash; inherited gameplay retained, combined battery flow marks and grid-local planning report, local/pinned highlighting, same v36 save. Four focused host suites passed; final power fixture passed after presentation refinement. See [release](releases/rc34c3/RELEASE.md), [quick start](releases/rc34c3/QUICK_START.md) and [validation](releases/rc34c3/validation.json). This is the preferred next gameplay baseline; RC34D remains next. Historical RC34C.2 variants remain intact. Exact measured per-grid flow and service attribution remain open.
 
 RC34D: persistent vacant claims, military influence, stock-gated camp retaliation, five threat labels and sector-tagged history. [Release](releases/rc34d/RELEASE.md). Independent escalation AI, physical long-distance deployment and natural campaign balance remain open.
+
+RC35A: exact outbound/return admission, surplus charging at both endpoints, unpaved following, alternating equal-priority iteration, fixed safe-route sector boundaries. [Release](releases/rc35a/RELEASE.md). Cargo modules, pool expansion, new crossings, full traffic acceptance and exact service telemetry remain open.
 
 ## Rolling playtest improvements (2026-11-29)
 
@@ -106,4 +108,4 @@ See [live queue](ARTWORK_DEPENDENCIES.md), [3D production roadmap](docs/art/3D_P
 - [RC33D release](releases/rc33d/RELEASE.md) and [validation](releases/rc33d/validation.json)
 - [Artwork dependencies](ARTWORK_DEPENDENCIES.md)
 
-Next: RC35A advanced logistics; retain outstanding RC34D territorial acceptance and escalation work. UX-05 ranged targeting remains RC35C. Retain outstanding regional commodity, fluid branching and advanced logistics scope. Independent playtesting continues for RC33E and later candidates; corrections may be prioritized based on evidence. This roadmap does not itself modify gameplay, create models, or establish acceptance.
+Next: RC35B combined arms, carrying outstanding RC35A logistics scope forward; retain outstanding RC34D territorial acceptance and escalation work. UX-05 ranged targeting remains RC35C. Retain outstanding regional commodity, fluid branching and advanced logistics scope. Independent playtesting continues for RC33E and later candidates; corrections may be prioritized based on evidence. This roadmap does not itself modify gameplay, create models, or establish acceptance.
