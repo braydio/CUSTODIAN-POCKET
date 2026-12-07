@@ -1,0 +1,31 @@
+{
+  "parent_sha256": "7f2bdc5ad8a21feea90e425a0e94d4e3642efbfc375052b7dfed2f1c66f059bd",
+  "source_sha256": "8d9457c3b24ba2e78c0aeaac90b5d9a807a14d1b989552dc8448e4833a172883",
+  "rom_sha256": "672ba2c83e290ae39632fe151d792ea64c0cef7b0322cb702369dad8d854ce6b",
+  "delta_sha256": "a36a78f638156b17a0a90b8a64cc7d24325f6ddab3d2a9d154f4c5549977891d",
+  "save_version": 38,
+  "host_pass": [
+    "RC35C",
+    "RC34C1 23 destinations",
+    "RC35B logistics and migration"
+  ],
+  "pending": [
+    "RC34C2 timeout",
+    "native",
+    "clean archive rebuild",
+    "beginner playtest"
+  ],
+  "ewram": 250668,
+  "changed_files": [
+    "FIELD_MANUAL.md",
+    "RC35C_RELEASE.md",
+    "approachability.h",
+    "controls_rc3.h",
+    "persistence.h",
+    "release_version.h",
+    "test_rc34c.py",
+    "test_rc34c1.py",
+    "test_rc35c.py",
+    "ui_rc4.h"
+  ]
+}
