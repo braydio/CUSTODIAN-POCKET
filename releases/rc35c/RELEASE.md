@@ -1,0 +1,6 @@
+# RC35C — Industrial Approachability (first slice)
+Exact RC35B parent archive verified: 7f2bdc5ad8a21feea90e425a0e94d4e3642efbfc375052b7dfed2f1c66f059bd.
+- Start then Select opens a live suggested industrial milestone; also Journal > Next objective. Eight stages inspect existing non-disabled structures. This is a presence checklist, not proof of connectivity or production.
+- Face a machine, R, A (Inspect), R (Help). A returns to status. Live recipe costs including regional discounts, rated power, output quantity, battery capacity/rate and next-action advice. Diagnostics distinguish damage, manual pause, night reserve, no allocation, output capacity/target, missing scrap/metal/water and fluid outlet issues. Belt advice is generic, not full path diagnosis.
+- Existing 22 destinations retained, one added. No simulation changes, no new save fields (v38), no new art. Stock-target guidance added to field guide.
+- ARM packed build, focused RC35C, 23 command links and RC35B logistics/migration tests passed. RC34C2 rerun timed out; native acceptance, clean archive rebuild and beginner campaign testing pending. Full guided progression, route-specific diagnostics and deeper navigation simplification remain open.
