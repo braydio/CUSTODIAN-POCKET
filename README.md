@@ -2,7 +2,9 @@
 
 ## Development handoff
 
-- **[RC35B — Stock-driven Logistics (latest recorded candidate)](releases/rc35b/RELEASE.md)** — source archive backup pending; next RC35C Industrial Approachability.
+- **[RC35C — Industrial Approachability (latest candidate)](releases/rc35c/RELEASE.md)**
+
+- **[RC35B — Stock-driven Logistics (verified parent)](releases/rc35b/RELEASE.md)** — exact parent archive recovered; standalone parent backup still required.
 
 - [RC35A advanced logistics candidate](releases/rc35a/RELEASE.md)
 
