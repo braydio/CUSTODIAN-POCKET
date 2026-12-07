@@ -1,6 +1,6 @@
 # CUSTODIAN: Outpost — Master development roadmap
 
-Baseline: RC35B — Stock-driven Logistics (reconciled 2026-12-07). Latest recorded candidate; save v38, v37 migration and ARM/targeted host tests reported passed. Native acceptance, full regression, profiling and clean archive rebuild evidence remain pending. Release metadata is committed; RC35B source bytes are not backed up in GitHub. Original RE1–RE5 and CE1–CE5 contracts remain authoritative.
+Baseline: RC35C — Industrial Approachability (2026-12-07). Exact RC35B parent verified, ARM build and focused host tests passed; v38 unchanged. Native, clean rebuild and beginner campaign acceptance pending. Original RE1–RE5 and CE1–CE5 remain authoritative.
 
 ## Vision and working rules
 
@@ -37,6 +37,8 @@ RC34D: persistent vacant claims, military influence, stock-gated camp retaliatio
 RC35A: exact outbound/return admission, surplus charging at both endpoints, unpaved following, alternating equal-priority iteration, fixed safe-route sector boundaries. [Release](releases/rc35a/RELEASE.md). Cargo modules, pool expansion, new crossings, full traffic acceptance and exact service telemetry remain open.
 
 RC35B: stopped supply routes can configure destination stock targets; zero retains unlimited delivery. Full batches only; inbound cargo counts toward target and managed route capacity. No global demand registry or dynamic source selection. Parent source SHA matches RC35A validation. [Release and reported validation](releases/rc35b/RELEASE.md). Save v38; v37 migration reported passed. Combined arms was not delivered by this release.
+
+RC35C: live eight-stage structure-presence checklist, Start/Select shortcut, Journal objective, contextual machine help with live recipe and diagnostic advice, 23 command destinations. [Release](releases/rc35c/RELEASE.md) / [validation](releases/rc35c/validation.json). Full connectivity and route diagnostics, deeper guided progression and beginner testing remain open. RC34C2 rerun timed out.
 
 ## Rolling playtest improvements (2026-11-29)
 
@@ -76,12 +78,12 @@ Preserve difficulty while making defense and attack decisions matter. Prioritize
 
 - RC35A (initial delivery recorded; remaining scope carried forward): close remaining UX-03 transport configurations if needed; reclaim memory and measure native frame cost before expanding fixed military/courier pools. Improve route contention, elevation transitions, valid crossings, range/energy, charging and recovery, capacity upgrades, safe reassignment and dispatch risk. No silent cargo deletion. Improve friendly military gate access and logistics routing as supported.
 - RC35B (delivered candidate): stock-driven logistics, not combined arms. See established baseline above.
-- RC35C — Industrial Approachability (next, per RC35B release): guided objectives, contextual machine help, actionable diagnostics and simplified navigation. Prioritize teaching the actual production chain, power, logistics and progression; preserve existing controls and functionality. Close remaining UX-07 discoverability work and improve UX-08–10 explanations without claiming exact service telemetry.
+- RC35C — Industrial Approachability (first slice delivered; remaining scope): guided objectives, contextual machine help, actionable diagnostics and simplified navigation. Prioritize teaching the actual production chain, power, logistics and progression; preserve existing controls and functionality. Close remaining UX-07 discoverability work and improve UX-08–10 explanations without claiming exact service telemetry.
 - RC35D — Combined Arms (reassigned from former RC35B): specialized units, formations, escort/patrol/attack/defend coordination, meaningful manufacturing, ammunition, power and repair costs. Larger armies only after measured budget; current recorded cap three. Retain territorial escalation and supply-defense follow-up.
 - RC35E — Equipment and combat (reassigned from former RC35C): refine UX-05 ranged targeting; melee/ranged manufacture, armor and slots; actuators, servos, plating, sensors, emitters and relic cores with actual economic use. Validate four-stage combo, heavy attack, dodge, stamina, poise/stagger, impact timing and input conflicts against CE1. Preserve all six CE2 archetypes: Sentinel, Stalker, Bastion, Watcher, Lancer, Warden; distinct counterplay, bounded navigation/telegraphs and exactly-once salvage.
 - RC35F — Industrial management and remaining logistics (reassigned from former RC35D): independent repeat orders, regional stock targets beyond RC35B per-route targets, dispatch priorities, persistent shortage/breach/underpowered alerts, supply throughput and reserves. Retain cargo upgrades, crossings, fluid branching, safe reassignment, recovery, traffic acceptance, exact service telemetry and fleet profiling. No global demand registry or dynamic sourcing is assumed delivered.
 
-RC35D–F labels are proposed reconciliation assignments, not released versions. Before extending RC35B, recover the exact standalone source archive (SHA256 7f2bdc5ad8a21feea90e425a0e94d4e3642efbfc375052b7dfed2f1c66f059bd), verify it and back up source bytes or a verified delta. Expected ROM SHA256 4ba15349469d3a5b0f1fa39ee6de159eed70a007d7c84251d158885e66cca4bb.
+RC35D–F labels are proposed reconciliation assignments, not released versions. RC35B parent was recovered and verified for RC35C. Preserve the exact standalone source archive (SHA256 7f2bdc5ad8a21feea90e425a0e94d4e3642efbfc375052b7dfed2f1c66f059bd), verify it and back up source bytes or a verified delta. Expected ROM SHA256 4ba15349469d3a5b0f1fa39ee6de159eed70a007d7c84251d158885e66cca4bb.
 
 ### RC36 — Living civilization, exploration and regional progression
 
@@ -114,4 +116,4 @@ See [live queue](ARTWORK_DEPENDENCIES.md), [3D production roadmap](docs/art/3D_P
 - [RC33D release](releases/rc33d/RELEASE.md) and [validation](releases/rc33d/validation.json)
 - [Artwork dependencies](ARTWORK_DEPENDENCIES.md)
 
-Next: RC35C Industrial Approachability, per RC35B release. Preserve outstanding territorial, industrial, logistics and combat scope in RC35D–F and RC36–37. Independent playtesting continues; native acceptance remains pending. This roadmap reconciliation does not modify gameplay, create models or establish acceptance.
+Next: RC35D Combined Arms; carry forward outstanding RC35C approachability scope. Preserve outstanding territorial, industrial, logistics and combat scope in RC35D–F and RC36–37. Independent playtesting continues; native acceptance remains pending. This roadmap reconciliation does not modify gameplay, create models or establish acceptance.
