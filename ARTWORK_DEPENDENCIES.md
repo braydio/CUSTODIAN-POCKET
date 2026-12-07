@@ -1,10 +1,12 @@
 # Artwork dependencies — CUSTODIAN: Outpost
 
-**Canonical cross-thread handoff | Gameplay baseline: RC35B | Updated 2026-12-07**
+**Canonical cross-thread handoff | Gameplay baseline: RC35C | Updated 2026-12-07**
 
 This is the live artwork request queue for the gameplay and artwork development threads. Feature development proceeds independently of artwork production; provisional sprites are permitted until approved replacements are integrated. The previous alternating-turn cadence is superseded by the two parallel threads. The detailed art-series specifications remain in force.
 
 RC35B release metadata describes route stock-target controls; no new artwork contract is documented. Existing asset requests and integration statuses are unchanged pending source inspection.
+
+RC35C adds UI-only guidance and diagnostics; no new asset contracts. Existing queue unchanged.
 
 ## Active asset requests
 
