@@ -2,11 +2,13 @@
 
 ## Development handoff
 
+- **[RC35B — Stock-driven Logistics (latest recorded candidate)](releases/rc35b/RELEASE.md)** — source archive backup pending; next RC35C Industrial Approachability.
+
 - [RC35A advanced logistics candidate](releases/rc35a/RELEASE.md)
 
 - [RC34D territorial warfare candidate](releases/rc34d/RELEASE.md)
 
-- **[RC34C.3 — Consolidated gameplay baseline](releases/rc34c3/RELEASE.md)**
+- **[RC34C.3 — Historical consolidated gameplay baseline](releases/rc34c3/RELEASE.md)**
 - [RC34C.3 — Quick start](releases/rc34c3/QUICK_START.md)
 
 - [RC34C.2 — Power View release](releases/rc34c2/RELEASE.md)
