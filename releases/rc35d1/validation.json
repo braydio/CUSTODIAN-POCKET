@@ -1,0 +1,45 @@
+{
+  "release": "RC35D.1",
+  "parent_sha256": "9e9b7becd7d0ef1ece8f9f7c5f591d6464c6518e8ec46f24ae96f469c9306ad8",
+  "source_sha256": "895fe05665d649b73fc041fc5c653360e873604a6cbf368d0a57a69ec9729e35",
+  "rom_sha256": "1a39cfb9d73a08cf3f74765eebc12b64a03b86bbab2d5c880e35f6357017a513",
+  "rom_bytes": 16777216,
+  "save_version": 38,
+  "ewram_bytes": 250668,
+  "iwram_code_bytes": 21112,
+  "iwram_bss_bytes": 2316,
+  "passed": [
+    "ARM7 packed build",
+    "ROM header",
+    "51 unique catalogue entries and label width checks",
+    "23 task links, pause/back, physical keys",
+    "directed extractor-to-depot path, reversed belt, buffer diagnostics",
+    "Fracture timing/assets/skip",
+    "ZIP integrity and exact text delta reconstruction"
+  ],
+  "pending": [
+    "inherited RC35D regression command timed out; RC35C not reached",
+    "full inherited suite",
+    "native emulator boot/playback/audio/controls/save",
+    "full legacy screen audit and beginner campaign",
+    "clean rebuild"
+  ],
+  "delta_sha256": "d5d6c4348f76a143513e2b0727a980557dc569bca650481a295c6aa37b953d90",
+  "changed_files": [
+    "approachability.h",
+    "controls_rc3.h",
+    "test_rc32.py",
+    "test_rc33.py",
+    "test_rc33c.py",
+    "test_rc3_campaign.py",
+    "test_surfaces.py",
+    "ui_rc3.h",
+    "ui_rc4.h",
+    "persistence.h",
+    "release_version.h",
+    "test_rc34c.py",
+    "FIELD_MANUAL.md",
+    "RC35D1_RELEASE.md",
+    "test_rc35d1.py"
+  ]
+}
