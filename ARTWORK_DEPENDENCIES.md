@@ -1,6 +1,6 @@
 # Artwork dependencies — CUSTODIAN: Outpost
 
-**Canonical cross-thread handoff | Gameplay baseline: RC35D | Updated 2026-12-09**
+**Canonical cross-thread handoff | Gameplay baseline: RC35D.1 | Updated 2026-12-09**
 
 This is the live artwork request queue for the gameplay and artwork development threads. Feature development proceeds independently of artwork production; provisional sprites are permitted until approved replacements are integrated. The previous alternating-turn cadence is superseded by the two parallel threads. The detailed art-series specifications remain in force.
 
@@ -15,6 +15,8 @@ RC35C.1 introduces a provisional original procedural 240×160 opening cinematic;
 **Remaster request expanded (2026-12-09):** CIN-001 / RC35C.2 is a parallel authored 3D cinematic workstream. [Shot, export and acceptance specification](docs/roadmaps/ASCENDANCY_AND_EXPERIENCE.md). Commission matching intact/ruined city scene masters, established Lattice geometry and identifiable breakable structures, transit/cloud/ash/debris layers, original soundscape, ~12s native sequence. Keep provisional playback until replacement passes; no changed approval status and no blocker to RC35D. ASC-01–05 potential industrial/strategic asset families are planning-only; register concrete runtime contracts after implementation. UX-11–15 primarily interface, not a new model commission.
 
 RC35D first Combined Arms slice reuses existing Vanguard, Siege and convoy visual families; no new model or footprint contract. Existing art approval statuses unchanged. [Release](releases/rc35d/RELEASE.md). Preserve CIN-001 and future Ascendancy requests.
+
+RC35D.1 clarity pass is UI/read-only diagnostics only; no new model, sprite, port or footprint contracts. [Release](releases/rc35d1/RELEASE.md). Prior artwork requests, CIN-001 and approval statuses unchanged.
 
 ## Active asset requests
 
