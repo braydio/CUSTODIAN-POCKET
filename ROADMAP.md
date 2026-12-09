@@ -1,6 +1,6 @@
 # CUSTODIAN: Outpost — Master development roadmap
 
-Baseline: RC35D — Combined Arms (2026-12-09). Exact RC35C.1 parent verified; native ARM packed build, focused combined-arms, Fracture and approachability host tests passed; v38 unchanged. Native acceptance, full regression and clean rebuild pending. RC35D.1 Clarity and Flow remains next; original RE1–RE5 and CE1–CE5 remain authoritative.
+Baseline: RC35D.1 — Clarity and Flow (2026-12-09). Exact RC35D parent verified; ARM build, 51 catalogue entries, 23 command links, directed scrap-to-depot path, belt diagnostics and Fracture checks passed. Save v38 and measured memory unchanged. Native acceptance, inherited regression (RC35D timed out), clean rebuild and full beginner campaign pending. RC35E Equipment and Combat next; UX-11–15 ongoing; original RE1–RE5 and CE1–CE5 authoritative.
 
 ## Vision and working rules
 
@@ -44,7 +44,7 @@ RC35C.1: The Fracture opening cinematic, provisional authored procedural art, na
 
 ## Additive owner roadmap expansion (2026-12-09)
 
-[Detailed requirements and acceptance gates: Experience and Ascendancy](docs/roadmaps/ASCENDANCY_AND_EXPERIENCE.md). RC35D Combined Arms first slice delivered; RC35D.1 is next gameplay milestone; existing RC35E/F, RC36 and RC37 scope stays intact. Cinematic remaster is parallel, not a gameplay dependency. RC35D.1 adds a dedicated clarity/flow pass; UX-11–15 become continuing acceptance requirements. RC38A–E are proposed endgame expansion labels, not a reason to delay existing acceptance gates.
+[Detailed requirements and acceptance gates: Experience and Ascendancy](docs/roadmaps/ASCENDANCY_AND_EXPERIENCE.md). RC35D Combined Arms and RC35D.1 clarity first slices delivered; RC35E is next gameplay milestone; existing RC35E/F, RC36 and RC37 scope stays intact. Cinematic remaster is parallel, not a gameplay dependency. RC35D.1 adds a dedicated clarity/flow pass; UX-11–15 become continuing acceptance requirements. RC38A–E are proposed endgame expansion labels, not a reason to delay existing acceptance gates.
 
 - RC35C.2 / CIN-001 — The Fracture: Cinematic Remaster; camera-matched authored 3D city, actual Lattice, physical destruction, original soundscape, ~12 seconds, 240×160 export and native review.
 - RC35D.1 / UX-11–15 — Outpost Command: Clarity and Flow; exhaustive screen audit, task-oriented architecture, terminology, consistent native layouts, progressive disclosure, real chain diagnostics, beginner task tests and documentation.
@@ -90,11 +90,11 @@ Preserve difficulty while making defense and attack decisions matter. Prioritize
 - RC35B (delivered candidate): stock-driven logistics, not combined arms. See established baseline above.
 - RC35C — Industrial Approachability (first slice delivered; remaining scope): guided objectives, contextual machine help, actionable diagnostics and simplified navigation. Prioritize teaching the actual production chain, power, logistics and progression; preserve existing controls and functionality. Close remaining UX-07 discoverability work and improve UX-08–10 explanations without claiming exact service telemetry.
 - RC35D — Combined Arms ([first slice delivered](releases/rc35d/RELEASE.md); remaining scope): mixed Vanguard/Siege screening, siege objective priority, distinct convoy escort positions, stock-aware resupply and clearer unit-order UI are host-verified. Outstanding: specialized units, formations, escort/patrol/attack/defend coordination, meaningful manufacturing, ammunition, power and repair costs. Larger armies only after measured budget; current recorded cap three. Retain territorial escalation and supply-defense follow-up.
-- RC35D.1 — Outpost Command: Clarity and Flow (additional planned slice, UX-11–15): see [expanded specification](docs/roadmaps/ASCENDANCY_AND_EXPERIENCE.md); review all menus/build selectors, simplify wording and navigation, improve real chain diagnostics and native beginner acceptance. Incremental fixes may ship earlier.
+- RC35D.1 — Outpost Command: Clarity and Flow ([first slice delivered](releases/rc35d1/RELEASE.md), UX-11–15 ongoing): reorganized 51 building selections, explicit costs/locks, 23 task links, terminology and directed scrap path; remaining legacy screen, production chain and beginner validation: see [expanded specification](docs/roadmaps/ASCENDANCY_AND_EXPERIENCE.md); review all menus/build selectors, simplify wording and navigation, improve real chain diagnostics and native beginner acceptance. Incremental fixes may ship earlier.
 - RC35E — Equipment and combat (reassigned from former RC35C): refine UX-05 ranged targeting; melee/ranged manufacture, armor and slots; actuators, servos, plating, sensors, emitters and relic cores with actual economic use. Validate four-stage combo, heavy attack, dodge, stamina, poise/stagger, impact timing and input conflicts against CE1. Preserve all six CE2 archetypes: Sentinel, Stalker, Bastion, Watcher, Lancer, Warden; distinct counterplay, bounded navigation/telegraphs and exactly-once salvage.
 - RC35F — Industrial management and remaining logistics (reassigned from former RC35D): independent repeat orders, regional stock targets beyond RC35B per-route targets, dispatch priorities, persistent shortage/breach/underpowered alerts, supply throughput and reserves. Retain cargo upgrades, crossings, fluid branching, safe reassignment, recovery, traffic acceptance, exact service telemetry and fleet profiling. No global demand registry or dynamic sourcing is assumed delivered.
 
-RC35D first slice is delivered; RC35D.1 and RC35E–F remain planned. RC35B parent was recovered and verified for RC35C. Preserve the exact standalone source archive (SHA256 7f2bdc5ad8a21feea90e425a0e94d4e3642efbfc375052b7dfed2f1c66f059bd), verify it and back up source bytes or a verified delta. Expected ROM SHA256 4ba15349469d3a5b0f1fa39ee6de159eed70a007d7c84251d158885e66cca4bb.
+RC35D and RC35D.1 first slices delivered; RC35E–F remain planned. RC35B parent was recovered and verified for RC35C. Preserve the exact standalone source archive (SHA256 7f2bdc5ad8a21feea90e425a0e94d4e3642efbfc375052b7dfed2f1c66f059bd), verify it and back up source bytes or a verified delta. Expected ROM SHA256 4ba15349469d3a5b0f1fa39ee6de159eed70a007d7c84251d158885e66cca4bb.
 
 ### RC36 — Living civilization, exploration and regional progression
 
@@ -137,4 +137,4 @@ See [live queue](ARTWORK_DEPENDENCIES.md), [3D production roadmap](docs/art/3D_P
 - [RC33D release](releases/rc33d/RELEASE.md) and [validation](releases/rc33d/validation.json)
 - [Artwork dependencies](ARTWORK_DEPENDENCIES.md)
 
-Next: RC35D.1 Clarity and Flow; carry forward outstanding RC35C approachability and RC35D combined-arms scope. Parallel RC35C.2 cinematic remaster; continuing UX-11–15; additive RC38 Ascendancy expansion. Preserve outstanding territorial, industrial, logistics and combat scope in RC35E–F and RC36–37. Independent playtesting continues; native acceptance remains pending.
+Next: RC35E Equipment and Combat; carry forward RC35C/RC35D.1 UX-11–15 and RC35D combined-arms scope. Parallel RC35C.2 cinematic remaster and additive RC38 Ascendancy retained. Preserve RC35F, RC36–37 and independent playtesting. Native acceptance remains pending.
