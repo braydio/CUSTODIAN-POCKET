@@ -12,6 +12,8 @@ RC35C adds UI-only guidance and diagnostics; no new asset contracts. Existing qu
 
 RC35C.1 introduces a provisional original procedural 240×160 opening cinematic; no existing building/actor requests change. Future authored replacement: matching camera-locked intact and ruined city scenes, established Lattice geometry, separable intact/shattered segments, cloud/transport/ash layers, single whiteout. Editable masters and approved 240×160 indexed exports; native playback not yet accepted. See [The Fracture](releases/rc35c1/RELEASE.md). Preserve existing 108-frame timing or revise deliberately with the gameplay thread.
 
+**Remaster request expanded (2026-12-09):** CIN-001 / RC35C.2 is a parallel authored 3D cinematic workstream. [Shot, export and acceptance specification](docs/roadmaps/ASCENDANCY_AND_EXPERIENCE.md). Commission matching intact/ruined city scene masters, established Lattice geometry and identifiable breakable structures, transit/cloud/ash/debris layers, original soundscape, ~12s native sequence. Keep provisional playback until replacement passes; no changed approval status and no blocker to RC35D. ASC-01–05 potential industrial/strategic asset families are planning-only; register concrete runtime contracts after implementation. UX-11–15 primarily interface, not a new model commission.
+
 ## Active asset requests
 
 | ID | Asset | Introduced | Runtime footprint | Priority | Status | Specification / handoff |
