@@ -1,12 +1,16 @@
 # Artwork dependencies — CUSTODIAN: Outpost
 
-**Canonical cross-thread handoff | Gameplay baseline: RC35C | Updated 2026-12-07**
+**Canonical cross-thread handoff | Gameplay baseline: RC35C.1 | Updated 2026-12-08**
 
 This is the live artwork request queue for the gameplay and artwork development threads. Feature development proceeds independently of artwork production; provisional sprites are permitted until approved replacements are integrated. The previous alternating-turn cadence is superseded by the two parallel threads. The detailed art-series specifications remain in force.
 
 RC35B release metadata describes route stock-target controls; no new artwork contract is documented. Existing asset requests and integration statuses are unchanged pending source inspection.
 
 RC35C adds UI-only guidance and diagnostics; no new asset contracts. Existing queue unchanged.
+
+## Cinematic artwork — CIN-001
+
+RC35C.1 introduces a provisional original procedural 240×160 opening cinematic; no existing building/actor requests change. Future authored replacement: matching camera-locked intact and ruined city scenes, established Lattice geometry, separable intact/shattered segments, cloud/transport/ash layers, single whiteout. Editable masters and approved 240×160 indexed exports; native playback not yet accepted. See [The Fracture](releases/rc35c1/RELEASE.md). Preserve existing 108-frame timing or revise deliberately with the gameplay thread.
 
 ## Active asset requests
 
