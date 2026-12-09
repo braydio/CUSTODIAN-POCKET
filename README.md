@@ -21,6 +21,7 @@
 **[Live 3D artwork dependency manifest](ARTWORK_DEPENDENCIES.md)** — start here for the parallel artwork development thread. Feature developers register new assets and changed runtime contracts; artwork developers record revisions, review and export readiness; integration is tracked separately.
 
 - **[Current master development roadmap](ROADMAP.md)**
+- [Cinematic remaster, Outpost Command clarity and Ascendancy expansion](docs/roadmaps/ASCENDANCY_AND_EXPERIENCE.md) — additive workstreams; RC35D Combined Arms remains next.
 - [Integrated gameplay roadmap](docs/roadmaps/INTEGRATED_POST_RC32_ROADMAP.md)
 - [3D artwork roadmap](docs/art/3D_PRERENDERED_STRUCTURE_ROADMAP.md)
 - [ART-S01 detailed asset specifications](docs/art/ART-S01_MANIFEST.md)
