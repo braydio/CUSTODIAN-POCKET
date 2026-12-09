@@ -40,6 +40,16 @@ RC35B: stopped supply routes can configure destination stock targets; zero retai
 
 RC35C: live eight-stage structure-presence checklist, Start/Select shortcut, Journal objective, contextual machine help with live recipe and diagnostic advice, 23 command destinations. [Release](releases/rc35c/RELEASE.md) / [validation](releases/rc35c/validation.json). Full connectivity and route diagnostics, deeper guided progression and beginner testing remain open. RC34C2 rerun timed out.
 
+RC35C.1: The Fracture opening cinematic, provisional authored procedural art, native ARM build and focused checks passed; native playback/audio and clean rebuild pending. [Release](releases/rc35c1/RELEASE.md).
+
+## Additive owner roadmap expansion (2026-12-09)
+
+[Detailed requirements and acceptance gates: Experience and Ascendancy](docs/roadmaps/ASCENDANCY_AND_EXPERIENCE.md). RC35D Combined Arms remains next gameplay milestone; existing RC35E/F, RC36 and RC37 scope stays intact. Cinematic remaster is parallel, not a gameplay dependency. RC35D.1 adds a dedicated clarity/flow pass; UX-11–15 become continuing acceptance requirements. RC38A–E are proposed endgame expansion labels, not a reason to delay existing acceptance gates.
+
+- RC35C.2 / CIN-001 — The Fracture: Cinematic Remaster; camera-matched authored 3D city, actual Lattice, physical destruction, original soundscape, ~12 seconds, 240×160 export and native review.
+- RC35D.1 / UX-11–15 — Outpost Command: Clarity and Flow; exhaustive screen audit, task-oriented architecture, terminology, consistent native layouts, progressive disclosure, real chain diagnostics, beginner task tests and documentation.
+- RC38 / ASC-01–05 — Ascendancy: earned industrial and strategic supremacy, remote operations and autonomous defense, backed by actual regional capacity and logistics.
+
 ## Rolling playtest improvements (2026-11-29)
 
 Owner feedback from ongoing play: machine on/off controls, rotation of placed transporters, remaining directional splitter variants, notification history, combat targeting reticle, and movement feeling slightly too fast. These are tracked improvements; UX-01/02/03/06 have initial implementations in RC34B, while UX-04/05 have initial implementations in RC34C. Fold them into the existing release sequence alongside the main feature work; no separate blocking polish milestone. Exact UI bindings, speed values, missing variants and save representation are implementation decisions after checking the current source.
@@ -80,6 +90,7 @@ Preserve difficulty while making defense and attack decisions matter. Prioritize
 - RC35B (delivered candidate): stock-driven logistics, not combined arms. See established baseline above.
 - RC35C — Industrial Approachability (first slice delivered; remaining scope): guided objectives, contextual machine help, actionable diagnostics and simplified navigation. Prioritize teaching the actual production chain, power, logistics and progression; preserve existing controls and functionality. Close remaining UX-07 discoverability work and improve UX-08–10 explanations without claiming exact service telemetry.
 - RC35D — Combined Arms (reassigned from former RC35B): specialized units, formations, escort/patrol/attack/defend coordination, meaningful manufacturing, ammunition, power and repair costs. Larger armies only after measured budget; current recorded cap three. Retain territorial escalation and supply-defense follow-up.
+- RC35D.1 — Outpost Command: Clarity and Flow (additional planned slice, UX-11–15): see [expanded specification](docs/roadmaps/ASCENDANCY_AND_EXPERIENCE.md); review all menus/build selectors, simplify wording and navigation, improve real chain diagnostics and native beginner acceptance. Incremental fixes may ship earlier.
 - RC35E — Equipment and combat (reassigned from former RC35C): refine UX-05 ranged targeting; melee/ranged manufacture, armor and slots; actuators, servos, plating, sensors, emitters and relic cores with actual economic use. Validate four-stage combo, heavy attack, dodge, stamina, poise/stagger, impact timing and input conflicts against CE1. Preserve all six CE2 archetypes: Sentinel, Stalker, Bastion, Watcher, Lancer, Warden; distinct counterplay, bounded navigation/telegraphs and exactly-once salvage.
 - RC35F — Industrial management and remaining logistics (reassigned from former RC35D): independent repeat orders, regional stock targets beyond RC35B per-route targets, dispatch priorities, persistent shortage/breach/underpowered alerts, supply throughput and reserves. Retain cargo upgrades, crossings, fluid branching, safe reassignment, recovery, traffic acceptance, exact service telemetry and fleet profiling. No global demand registry or dynamic sourcing is assumed delivered.
 
@@ -97,6 +108,16 @@ RC35D–F labels are proposed reconciliation assignments, not released versions.
 - Full inherited regression coverage (including earlier RC25 timeout), clean archive reproducible build, checksum manifest, measure ROM/EWRAM/IWRAM and worst-case frame timing. Current RC33D: 16 MiB ROM, 248620/262144 EWRAM bytes, 13524 free, IWRAM code 18480, BSS 2104; these are baseline manifest values, not future guarantees.
 - Native mGBA boot/input/audio, frame-rate/performance, cold flash save/load, original v0.9.0 migration and current-schema migration, redundant/disposable-save interruption/recovery. Human fresh-campaign economy, established-network and multi-night balance, combat fairness, onboarding, exploration and progression. No final v1.0.0 release until critical gates pass.
 - Complete artwork integration and collision/readability review; source repository standalone import, durable binary and editable-master backup. Current GitHub release deltas require exact baseline ZIPs.
+
+### RC38 — Ascendancy: Industrialized strategic supremacy (planned expansion)
+
+- RC38A / ASC-01: industrial sovereignty, resilient generation/storage, regional grids, production surplus and reserves.
+- RC38B / ASC-02: military-industrial complex, repeat manufacture, regional arsenals, servicing, replacement and readiness.
+- RC38C / ASC-03: theater command and sustained remote operations from actual regional bases, concurrent missions, accountable movement and recovery.
+- RC38D / ASC-04: integrated defense, standing orders, automated response, repair/rearm and earned deterrence; routine raids become manageable without direct Operator intervention.
+- RC38E / ASC-05: cross-region campaign readiness, earned victory/continued sandbox, natural endgame scenario, supply disruption/recovery, save/load and native performance acceptance.
+
+See [full requirements and proposed scenario targets](docs/roadmaps/ASCENDANCY_AND_EXPERIENCE.md). Depends on RC35D/F, RC36 regional command and RC37 profiling; no free resources, teleportation, invulnerability or forced escalation. Existing release acceptance remains independent.
 
 ## Parallel art programme
 
@@ -116,4 +137,4 @@ See [live queue](ARTWORK_DEPENDENCIES.md), [3D production roadmap](docs/art/3D_P
 - [RC33D release](releases/rc33d/RELEASE.md) and [validation](releases/rc33d/validation.json)
 - [Artwork dependencies](ARTWORK_DEPENDENCIES.md)
 
-Next: RC35D Combined Arms; carry forward outstanding RC35C approachability scope. Preserve outstanding territorial, industrial, logistics and combat scope in RC35D–F and RC36–37. Independent playtesting continues; native acceptance remains pending. This roadmap reconciliation does not modify gameplay, create models or establish acceptance.
+Next: RC35D Combined Arms; carry forward outstanding RC35C approachability scope. Parallel RC35C.2 cinematic remaster; dedicated RC35D.1 clarity pass and continuing UX-11–15; additive RC38 Ascendancy expansion. Preserve outstanding territorial, industrial, logistics and combat scope in RC35D–F and RC36–37. Independent playtesting continues; native acceptance remains pending. This roadmap reconciliation does not modify gameplay, create models or establish acceptance.
