@@ -1,6 +1,6 @@
 # CUSTODIAN: Outpost — Master development roadmap
 
-Baseline: RC35C — Industrial Approachability (2026-12-07). Exact RC35B parent verified, ARM build and focused host tests passed; v38 unchanged. Native, clean rebuild and beginner campaign acceptance pending. Original RE1–RE5 and CE1–CE5 remain authoritative.
+Baseline: RC35C.1 — The Fracture (2026-12-08). Exact RC35C parent verified; native ARM packed build, cinematic asset/timing checks and RC35C approachability host regression passed. Save v38 unchanged; native playback/audio, clean rebuild and beginner campaign acceptance pending. RC35D Combined Arms remains next; original RE1–RE5 and CE1–CE5 remain authoritative.
 
 ## Vision and working rules
 
