@@ -1,0 +1,30 @@
+{
+  "release": "RC35D",
+  "parent_sha256": "ca36c082bcf7a793166611d3f82251944ad09ebc61d89463c1d246a9307bd78a",
+  "source_sha256": "9e9b7becd7d0ef1ece8f9f7c5f591d6464c6518e8ec46f24ae96f469c9306ad8",
+  "rom_sha256": "168a77da5b4ef2a5dec965e54eb7748aa65b84dbaa7d6a58435d9b6e94640711",
+  "rom_bytes": 16777216,
+  "save_version": 38,
+  "ewram_bytes": 250668,
+  "iwram_code_bytes": 21112,
+  "iwram_bss_bytes": 2316,
+  "passed": [
+    "ARM7 packed build",
+    "ROM header",
+    "RC35D mixed siege and screen, ammo and charge, line of sight, retreat",
+    "moving convoy escort slots",
+    "stock-aware service, material and surplus accounting",
+    "actual UI keys and save v38 roundtrip",
+    "Fracture timing/assets/skip",
+    "RC35C approachability",
+    "ZIP integrity and exact textual delta reconstruction"
+  ],
+  "pending": [
+    "RC34C.1 inherited suite timed out",
+    "RC35B suite not reached",
+    "native emulator boot, playback, audio, controls and save",
+    "full natural campaign and regressions",
+    "clean rebuild"
+  ],
+  "delta_sha256": "9b98f9da8906a439768bb1e6ee226e5939e8c3043b98742bce630cd82ba959eb"
+}
