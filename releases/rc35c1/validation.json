@@ -1,0 +1,28 @@
+{
+  "release": "RC35C.1",
+  "parent_sha256": "8d9457c3b24ba2e78c0aeaac90b5d9a807a14d1b989552dc8448e4833a172883",
+  "source_sha256": "ca36c082bcf7a793166611d3f82251944ad09ebc61d89463c1d246a9307bd78a",
+  "rom_sha256": "6e41b500a2376c7a1581db863c25c736f2bf5ca0268d5d77d863292c7357747a",
+  "rom_bytes": 16777216,
+  "save_version": 38,
+  "ewram_bytes": 250668,
+  "iwram_code_bytes": 21112,
+  "iwram_bss_bytes": 2316,
+  "passed": [
+    "ARM7 packed build",
+    "ROM header checksum",
+    "108 frame ROM inclusion and palette",
+    "540 refresh timing and skip predicate",
+    "before/after motion and whiteout",
+    "RC35C approachability host regression",
+    "complete ZIP integrity"
+  ],
+  "pending": [
+    "native emulator boot and playback",
+    "native audio",
+    "native save migration",
+    "clean archive rebuild",
+    "full regression"
+  ],
+  "art": "provisional procedural original pixel art"
+}
