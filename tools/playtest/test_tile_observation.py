@@ -1,4 +1,5 @@
 """Fixed tile telemetry offline contract tests."""
+import csv
 import json
 from pathlib import Path
 import tempfile
@@ -40,6 +41,33 @@ class TileTests(unittest.TestCase):
                 self.assertIn(f"emu:read8(0x{address:08x})",s)
                 if a["encoding"]=="packed2":
                     self.assertIn(f"math.floor(emu:read8(0x{address:08x})/{4**(i%4)})%4",s)
+
+    def write_fixture_trace(self):
+        rows,scalar,steps=self.fixture()
+        self.m["steps"]=steps
+        with (self.run/"tiles.csv").open("w",newline="") as f:
+            writer=csv.DictWriter(f,fieldnames=t.columns())
+            writer.writeheader();writer.writerows(rows)
+        return {"status":"TELEMETRY_VALID","observations":scalar}
+
+    def test_default_schema_resolved_for_install_and_inspect(self):
+        self.assertEqual(t.schema_for(self.m,self.scenario)[1],pt1.sha(t.SCHEMA.read_bytes()))
+        t.install(self.run,self.m,self.scenario)
+        observation=self.write_fixture_trace()
+        self.assertEqual(t.inspect(self.run,self.m,self.scenario,observation)["status"],"TRANSFER_SEMANTICS_VALID")
+        self.scenario.write_text("[1]")
+        self.assertEqual(t.inspect(self.run,self.m,self.scenario,observation)["status"],"TRANSFER_SEMANTICS_INVALID")
+
+    def test_explicit_schema_takes_precedence_and_remains_pinned(self):
+        alternate=self.run/"alternate.json"
+        alternate.write_text(json.dumps({**self.schema,"scope":"explicit schema test"}))
+        t.install(self.run,self.m,self.scenario,alternate)
+        self.assertEqual(self.m["tile_schema_sha256"],pt1.sha(alternate.read_bytes()))
+        observation=self.write_fixture_trace()
+        self.assertEqual(t.inspect(self.run,self.m,self.scenario,observation,alternate)["status"],"TRANSFER_SEMANTICS_VALID")
+        self.assertEqual(t.inspect(self.run,self.m,self.scenario,observation)["status"],"TRANSFER_SEMANTICS_INVALID")
+        self.scenario.write_text("[1]")
+        self.assertEqual(t.inspect(self.run,self.m,self.scenario,observation,alternate)["status"],"TRANSFER_SEMANTICS_INVALID")
 
     def test_wrong_profile_and_scenario_refused(self):
         with self.assertRaises(ValueError):
