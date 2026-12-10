@@ -1,0 +1,133 @@
+{
+  "milestone": "PT3A.4",
+  "disposition": "ACCEPTED_CONTINUOUS_WORLD_ENTRY_PRODUCTION",
+  "local_commit": "86864dceafcc3a5ee26209cf3363c0ca66433b10",
+  "archive_sha256": "07dfe4a2dfe9880ec6cf3cbcb2f15ca2dd662715bbd7b8f59319167b398c3485",
+  "archive_bytes": 1996034,
+  "entries": 290,
+  "zip_crc": "pass",
+  "tests": {
+    "passed": 161,
+    "seconds": 7.453,
+    "source": "archived corrected transcript"
+  },
+  "initial_failure": {
+    "head": "16b3c70d00a6e4298c9d5e389db14a754241b24b",
+    "passed": 158,
+    "errors": 1,
+    "record": "PT3A4_CORRECTION_1.json"
+  },
+  "fixture_sha256": "5211c9d67ba8cb441bd6e2d6cf65b4d96752a08ec5d4c03fffb589f69ff396eb",
+  "independent_review": {
+    "verifier": "corrected blob-matched verify_joined.verify on staged native A/B and pinned parent/transfer archives; JOINED_PAIR_MATCHED; result equal archived pair",
+    "inputs": 7284,
+    "scalar_rows": 7286,
+    "tile_rows": 7286,
+    "decoded_hashed_pngs": 170,
+    "markers": 82,
+    "protocol_transcripts": "both independently checked by verifier",
+    "recomputed_scalar_event_tile_reports": true,
+    "all_decisions_recomputed": true,
+    "exact_parent_prefix_frames": 984,
+    "pair_exact": true,
+    "archive_path_scan": true,
+    "binary_identity": "owner-recorded pins, binaries excluded"
+  },
+  "runs": [
+    {
+      "lane": "A",
+      "seconds": 3.108,
+      "frames": 3642,
+      "scalar": 3643,
+      "tiles": 3643,
+      "pngs": 85,
+      "heartbeats": 146,
+      "markers": 41,
+      "cleanup": true,
+      "reaped": true
+    },
+    {
+      "lane": "B",
+      "seconds": 3.25,
+      "frames": 3642,
+      "scalar": 3643,
+      "tiles": 3643,
+      "pngs": 85,
+      "heartbeats": 146,
+      "markers": 41,
+      "cleanup": true,
+      "reaped": true
+    }
+  ],
+  "construction": [
+    [
+      "solar",
+      585,
+      617
+    ],
+    [
+      "extractor",
+      890,
+      922
+    ],
+    [
+      "storage",
+      1179,
+      1212
+    ],
+    [
+      "west",
+      2311,
+      2343
+    ],
+    [
+      "south",
+      2588,
+      2621
+    ]
+  ],
+  "anchors": {
+    "solar": [
+      34,
+      94
+    ],
+    "extractor": [
+      32,
+      94
+    ],
+    "storage": [
+      30,
+      94
+    ],
+    "west": [
+      32,
+      93
+    ],
+    "south": [
+      31,
+      93
+    ]
+  },
+  "delivery": {
+    "start": 2,
+    "end": 6,
+    "neutral_frames": 900,
+    "west_raw_samples": 365,
+    "south_raw_samples": 82,
+    "first_west_frame": 2349,
+    "first_south_frame": 2621,
+    "final_carry": [
+      2,
+      1
+    ],
+    "active_count": 5,
+    "power_gen": 4,
+    "power_used": 2,
+    "power_demand": 2
+  },
+  "decisions_sha256": "3eaebb1fb92cc947a5cdd742f56e283004230b48098a71bf22057adbdb66045a",
+  "report_sha256": "68a1d503739ef75b40ee51e87ed0ca4735d1131dc40f2e965b82f4973c278b2f",
+  "final_png_sha256": "b4a25883b285e7ef78af51b63815fecc65fdc442dd0d8f9cd8e090ade31d126c",
+  "scope": "Fixed visually gated route from scripted world-entry seed, native retained calibrated cells and positive automatic delivery. No general planner, held-out layout, exact conservation/atomicity, OS policy isolation or broad autonomy.",
+  "next": "PT3A.5 bounded adaptive solar settling across varied observation schedules"
+}
