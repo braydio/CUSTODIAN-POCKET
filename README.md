@@ -2,7 +2,9 @@
 
 ## Development handoff
 
-- **[RC35D.1 — Clarity and Flow (latest candidate)](releases/rc35d1/RELEASE.md)** — categorized construction and directed belt-path guidance, v38 retained.
+- **[RC35E — Equipment and Combat (latest candidate)](releases/rc35e/RELEASE.md)** — Servo Greaves, ranged targeting and armory, v39 with v38 migration.
+
+- [RC35D.1 — Clarity and Flow](releases/rc35d1/RELEASE.md) — categorized construction and directed belt-path guidance, v38 retained.
 
 - [RC35D — Combined Arms](releases/rc35d/RELEASE.md) — first coordinated combat, escorts and resupply; v38 retained.
 
@@ -25,7 +27,7 @@
 **[Live 3D artwork dependency manifest](ARTWORK_DEPENDENCIES.md)** — start here for the parallel artwork development thread. Feature developers register new assets and changed runtime contracts; artwork developers record revisions, review and export readiness; integration is tracked separately.
 
 - **[Current master development roadmap](ROADMAP.md)**
-- [Cinematic remaster, Outpost Command clarity and Ascendancy expansion](docs/roadmaps/ASCENDANCY_AND_EXPERIENCE.md) — additive workstreams; RC35E Equipment and Combat next; ongoing clarity and Combined Arms follow-up retained.
+- [Cinematic remaster, Outpost Command clarity and Ascendancy expansion](docs/roadmaps/ASCENDANCY_AND_EXPERIENCE.md) — additive workstreams; RC35F Industrial Management next; ongoing clarity and Combined Arms follow-up retained.
 - [Integrated gameplay roadmap](docs/roadmaps/INTEGRATED_POST_RC32_ROADMAP.md)
 - [3D artwork roadmap](docs/art/3D_PRERENDERED_STRUCTURE_ROADMAP.md)
 - [ART-S01 detailed asset specifications](docs/art/ART-S01_MANIFEST.md)
