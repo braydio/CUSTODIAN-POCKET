@@ -1,0 +1,82 @@
+{
+  "milestone": "PT3A.2",
+  "disposition": "ACCEPTED_EARLY_CONTINUOUS_SOLAR_BOOTSTRAP",
+  "local_commit": "11507fd2a70b58822d6d603a50009bc114437fc8",
+  "archive_sha256": "86f3b6de9436c9dbbdae252556318027b147763b2a1f55dd340ced9aa4d14ce7",
+  "archive_bytes": 487602,
+  "entries": 94,
+  "zip_crc": "pass",
+  "tests": {
+    "passed": 147,
+    "seconds": 8.055,
+    "source": "archived transcript"
+  },
+  "fixture_sha256": "ecaca4e81839f803cbb7b7d4620b9b2e6a02eefce45df6c67e5ae71aa9e87dfd",
+  "parent_sha256": "0a7802e7f6d107f0968c39a55b370fbca159bbe3dd9df64fa3109cfb4a74f971",
+  "runner_sha256": "3f648602c0ca2b8f3867e4487a8b043dcc517734050f12c50029b8f8e8ccc29d",
+  "core_sha256": "816fba6b648c710b941035b784ce5fa7dd58016527538e29eba822d37d241a83",
+  "rom_sha256": "1c4a001cb522c4e29c2fd6d3e4c14b6b1eb135b1c142b7c0357ddb952f7958d1",
+  "independent_review": {
+    "input_rows": 1296,
+    "scalar_rows": 1298,
+    "pngs_decoded_and_hash_verified": 44,
+    "ready_markers": 18,
+    "reference_prefix_frames": 588,
+    "reference_prefix_exact": true,
+    "verifier": "actual verify_bootstrap.py on staged native pair and accepted PT2A2 parent; BOOTSTRAP_PAIR_MATCHED",
+    "protocol": "both complete transcripts independently validated by ingest_run.protocol",
+    "telemetry_and_events": "recomputed both via telemetry.inspect and observe_events.derive; exact JSON",
+    "decision_views_recomputed": true,
+    "pair_exact": true,
+    "binary_identity": "owner recorded fingerprints; binaries excluded",
+    "visual_review": "owner reviewed all nine A captures; orchestrator decoded/hash-verified all 44 and recomputed decision features"
+  },
+  "runs": [
+    {
+      "id": "A",
+      "seconds": 0.658,
+      "frames": 648,
+      "pngs": 22,
+      "observations": 649,
+      "heartbeats": 46,
+      "ready_markers": 9,
+      "returncode": 0,
+      "cleanup": true,
+      "reaped": true
+    },
+    {
+      "id": "B",
+      "seconds": 1.511,
+      "frames": 648,
+      "pngs": 22,
+      "observations": 649,
+      "heartbeats": 46,
+      "ready_markers": 9,
+      "returncode": 0,
+      "cleanup": true,
+      "reaped": true
+    }
+  ],
+  "outcome": {
+    "harvest_frame": 518,
+    "debit_frame": 585,
+    "first_later_tick_frame": 617,
+    "inventory": [
+      8,
+      6
+    ],
+    "mode": 2,
+    "settled": {
+      "active_count": 1,
+      "power_gen": 4,
+      "power_demand": 0,
+      "power_used": 0,
+      "store": 0
+    }
+  },
+  "final_screenshot_sha256": "16475bb4c80eb8428492e73ec7e63488c952595216157e86d3748e1b5c7b5a02",
+  "decisions_sha256": "049a390145cd29c5cb12b5e894f9f36b9b63460a2ea5e7a6c5356ba7a82b8",
+  "report_sha256": "f9c05f1e94ff386ea33baebd9ebea297e80fb83b8680d966cd78321fe1e56dee",
+  "scope": "Accepted world-entry seed and fixed-route harvest/solar construction with new 60-frame neutral suffix. No general planning, held-out layout, per-cell proof, general policy isolation, balance, FPS/audio or persistence.",
+  "next": "PT3A.3 paced powered extractor from accepted solar bootstrap"
+}
