@@ -1,5 +1,8 @@
 # PT1.2B.2B — disposable flash backing and native watchdog fault
 
+## Hotfix handoff (2026-12-10)
+Original handoff febf087 blocked before execute() due to argparse attribute mismatch. See [failure record](evidence/PT1_2B2B_INITIAL_FAILURE.json). Verified archive, 31 passing tests and recorded runner fingerprints; no native replay or ROM validation occurred. Fix forwards parsed arguments by explicit keyword and uses suspend_after_frames. Five added CLI tests exercise default, blank/cold-copy, suspension, cancellation/budget and actual subprocess refusal. Fetch corrected branch and run all 36 tests. The native build is unchanged: reuse the already compiled runner SHA-256 88c47c3e57e96caa8ef36455ffadfb1164c4961b1a10a93eda269bf8ab14a205 and libmgba SHA-256 816fba6b648c710b941035b784ce5fa7dd58016527538e29eba822d37d241a83 if they still match; no rebuild needed. Resume below at no-save smoke, then save, cold-load and hard-kill in the original order. Original acceptance gates unchanged. No native claims until actual evidence. Preserve the initial failure record.
+
 ## Parent and scope
 PT1.2B.2A accepted from independently verified attached evidence; see evidence/PT1_2B2A_ACCEPTANCE.json. Two identical 611-frame headless runs with 29 heartbeats, clean process exit, explicit 30-frame budget rejection and graceful cancellation at 61/12000. All four archived ROM copies hash to the exact historical control. Unlike its README, the archive included ROMs and personal paths; use an allowlist when packaging next evidence. No raw archive/binaries committed.
 
@@ -20,7 +23,7 @@ git merge --ff-only origin/playtesting
 git rev-parse HEAD
 python3 -m unittest discover -s tools/playtest -v
 ```
-Expected 31 tests (24 prior, six flash fixtures and one suspended-child test). New code not executed by orchestrator. Stop on error and report exact failure.
+Expected 36 tests (31 prior plus five launcher CLI tests). New CLI tests not executed by orchestrator. Stop on error and report exact failure.
 
 Rebuild the existing pinned source and build directories:
 ```sh
@@ -82,6 +85,6 @@ sha256sum "$ROM"
 Expected wrapper exit 1, STALL_TIMEOUT, SIGSTOP/SIGTERM/SIGKILL, child returncode -9, reaped true, cleanup marker false, no complete result; ready true and fixture still valid size; trace partial, actual stopped frame can exceed threshold. Inspect partial evidence, check blank fixture remains erased, prior source fixture unchanged, and original ROM before/after unchanged. No active save writes were intended; does not test write atomicity. Do not force acceptance if an unexpected outcome occurs.
 
 ## Evidence handoff
-Return HEAD, 31-test output/exit, rebuild output/version/executable and linked core fingerprints, reference ROM before/after hash. For each run: manifest.json, environment.json, inputs.csv, result.txt if present, report.json, runner-report.json, raw checkpoint PNGs; for cold-load include prior initial/final hash and before/after source hash. Report actual visual save message, Continue selection, loaded position/visible resources, watchdog outcome. No ROMs, .sav files, BIOS, executables, generated run.lua (contains local path) or .runtime. Use a staging folder and explicitly copy allowlisted filenames; redact paths in log copies. Check zip listing and SHA-256 before attaching. Do not modify originals. If any gate fails, stop at that gate and return evidence.
+Return HEAD, 36-test output/exit, rebuild output/version/executable and linked core fingerprints, reference ROM before/after hash. For each run: manifest.json, environment.json, inputs.csv, result.txt if present, report.json, runner-report.json, raw checkpoint PNGs; for cold-load include prior initial/final hash and before/after source hash. Report actual visual save message, Continue selection, loaded position/visible resources, watchdog outcome. No ROMs, .sav files, BIOS, executables, generated run.lua (contains local path) or .runtime. Use a staging folder and explicitly copy allowlisted filenames; redact paths in log copies. Check zip listing and SHA-256 before attaching. Do not modify originals. If any gate fails, stop at that gate and return evidence.
 
 After acceptance: close PT1.2B bounded runtime/fixture support, advance PT1.3 to current candidate intake and first version-bound telemetry contract. Persistence schema/CRC, migration, interrupted-write tests, audio/FPS and gameplay acceptance remain future gates. No gameplay development dependencies.
