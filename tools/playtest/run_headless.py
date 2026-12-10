@@ -65,8 +65,8 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
     version=capture([str(runner),"--version"],run,env)
     identity=version["output"].strip()
     fingerprint=pt1.sha(runner.read_bytes())
-    if version["status"]!="EXITED" or version["returncode"]!=0 or identity!="PT1 headless mGBA 0.10.5 source "+SOURCE_COMMIT:
-        result={"status":"RUNNER_REFUSED","version_probe":version,"native_replay":"NOT_RUN"}
+    if version["status"]!="EXITED" or version["returncode"]!=0 or identity!="PT1 headless mGBA 0.10.5 source "+SOURCE_COMMIT+" protocol 2":
+        result={"status":"RUNNER_REFUSED","version_probe":version,"native_replay":"NOT_RUN","expected_protocol_version":2}
     else:
         e={"emulator_version":"mGBA 0.10.5 (source build)","frontend":"PT1 headless",
            "runner_id":identity+"; binary sha256 "+fingerprint,
@@ -103,7 +103,7 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
                 "runner_sha256":fingerprint,"version":identity,
                 "command":[runner.name,*command[1:]],
                 "process":process,"report":report,"frame_budget":budget,
-                "limits":{"wall_seconds":wall,"stall_seconds":stall,"grace_seconds":2.0,"output_bytes":65536,"cancel_after_frames":cancel_after,"suspend_after_frames":suspend_after},
+                "limits":{"wall_seconds":wall,"stall_seconds":stall,"grace_seconds":2.0,"output_bytes":65536,"protocol_bytes":131072,"cancel_after_frames":cancel_after,"suspend_after_frames":suspend_after},
                 "gameplay_acceptance":"NOT_ASSESSED","state_determinism":"NOT_ASSESSED",
                 "native_cleanup":"MARKER_OBSERVED" if process["cleanup_marker"] else "NOT_OBSERVED"}
     (run/"runner-report.json").write_text(json.dumps(result,indent=2)+"\n")
