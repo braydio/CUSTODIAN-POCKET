@@ -9,7 +9,9 @@ META=["checkpoint","relative_frame","emulator_frame"]
 FIELDS=("building","machine_in","machine_out","machine_progress","belt_item","power")
 TILES=("solar","extractor","storage","west","south")
 
-def schema_for(m,scenario,schema_path=SCHEMA):
+def schema_for(m,scenario,schema_path=None):
+    # Resolve the legacy default at call time; explicit route schemas take precedence.
+    schema_path=SCHEMA if schema_path is None else schema_path
     raw=schema_path.read_bytes()
     s=json.loads(raw)
     if (s["schema"]!=1 or s["release"]!=m["release"] or s["rom_sha256"]!=m["rom_sha256"]
@@ -29,7 +31,7 @@ def schema_for(m,scenario,schema_path=SCHEMA):
 def columns():
     return META+[t+"_"+f for t in TILES for f in FIELDS]
 
-def install(run,m,scenario,schema_path=SCHEMA):
+def install(run,m,scenario,schema_path=None):
     s,h=schema_for(m,scenario,schema_path)
     script=(run/"run.lua").read_text()
     config,engine=script.split("\n",1)
@@ -108,7 +110,7 @@ def evaluate(rows,scalar,steps):
             "first_belt_raw_frames":{t:v[0] for t,v in payload.items()},
             "scope":"fixed legal-input two-belt route; asynchronous raw bytes; no exact conservation or general atomicity claim"}
 
-def inspect(run,m,scenario,observation,schema_path=SCHEMA):
+def inspect(run,m,scenario,observation,schema_path=None):
     try:
         _,h=schema_for(m,scenario,schema_path)
         if h!=m.get("tile_schema_sha256") or observation["status"]!="TELEMETRY_VALID":
