@@ -1,0 +1,77 @@
+{
+  "milestone": "PT2A.3",
+  "release": "RC35E",
+  "rom_sha256": "1c4a001cb522c4e29c2fd6d3e4c14b6b1eb135b1c142b7c0357ddb952f7958d1",
+  "source_sha256": "d10524754599d896e618ad85a40118bb1e01963b57a7711c85736c4a651fd51e",
+  "elf_sha256": "7e0d144d8415de6327d5bddd8697a2577d02dd40146462b7dc387caafff3fc5e",
+  "game_c_sha256": "eb3ea74c6ce1da53bd0619e49999b9fbaaf77490b4c66abcb41d98a83e6c1961",
+  "identity": "Rehashed exact recovered source archive/ROM and prior packed rebuild ELF; inspected game.c, controls_rc3.h and nm -S --defined-only. No new packed rebuild performed in this turn.",
+  "symbols": {
+    "building": [
+      33556480,
+      16384
+    ],
+    "machine_in": [
+      33654784,
+      16384
+    ],
+    "machine_out": [
+      33638400,
+      16384
+    ],
+    "machine_progress": [
+      33622016,
+      16384
+    ],
+    "belt_item": [
+      33605632,
+      16384
+    ],
+    "power_bits": [
+      33792264,
+      4096
+    ]
+  },
+  "scenario_sha256": "c2fe630b33ee90b3e231d9ed230c05e359390f0250c341ee36b25f9a2e774a0b",
+  "schema_sha256": "c4205573563d801ca7a3f3bc8398b3208f7c0668f91d2335d348c6ab565d3de6",
+  "host": {
+    "command": "gcc -DHOST -w -O0 -I <exact extracted source> host.c -o host; ./host",
+    "method": "Temporary separate wrapper #define main original_main, #include game.c, #undef main; reset then update(mask) once per pair of planned emulator frames. No gameplay source changes or state writes.",
+    "first_attempt": "cursor starts at 33,95 rather than 32,95; west belt placed one tile east of intended route; no delivery, assertion failed. Added one left cursor tap before west placement.",
+    "corrected_exit": 0,
+    "west": {
+      "x": 32,
+      "y": 93,
+      "kind": 26
+    },
+    "south": {
+      "x": 31,
+      "y": 93,
+      "kind": 25
+    },
+    "final": {
+      "scrap": 2,
+      "stone": 1,
+      "mode": 1,
+      "active_count": 5,
+      "power_used": 2,
+      "storage_raw_at_idle_start": 2,
+      "storage_raw_final": 7
+    },
+    "scope": "host legal control and transport mechanics only, not native timing or exact native production quantity"
+  },
+  "tests": {
+    "tile_tests": 6,
+    "seconds": 0.007,
+    "blob_verified": [
+      "62743ebaf46083f38901971b7b78e6692e947482",
+      "e8e6f76771c0621e5ce35688e72fc4cbbc243643",
+      "82080171b58276f13ca9261ab268e131577bba4d"
+    ],
+    "scope": "isolated exact module/test/schema with minimal pt1 HERE/sha shim",
+    "mock_lua": "Lua 5.4 actual interpreter, mock emulator APIs, combined generated infrastructure and tile engine; 4 synthetic replay frames, 5 aligned rows, 150 read8 and 160 read32 calls, 3 screenshots, packed byte 170 decoded as 2, completion and released keys",
+    "full_suite": "NOT_RUN",
+    "native": "NOT_RUN"
+  },
+  "scope": "Fixed five cells, six fields each; raw byte samples, not general coherent per-structure observations. Direct extraction-to-storage flow via two conveyors tested at host cadence. No active raids, research, batteries, dynamic topology or fairness."
+}
