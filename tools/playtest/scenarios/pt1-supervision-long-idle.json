@@ -1,0 +1,22 @@
+[
+  {
+    "label": "idle_1",
+    "frames": 3000,
+    "keys": []
+  },
+  {
+    "label": "idle_2",
+    "frames": 3000,
+    "keys": []
+  },
+  {
+    "label": "idle_3",
+    "frames": 3000,
+    "keys": []
+  },
+  {
+    "label": "idle_4",
+    "frames": 3000,
+    "keys": []
+  }
+]
