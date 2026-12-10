@@ -1,0 +1,158 @@
+{
+  "milestone": "PT2A.2",
+  "disposition": "ACCEPTED_NATIVE_POWERED_ECONOMY_AND_INFRASTRUCTURE_PROFILE_WITH_CORRECTED_SEMANTIC_GATE",
+  "local_commit": "d6dc45dc8f3f65acde791758a40868d234b8bac5",
+  "archive_sha256": "0a7802e7f6d107f0968c39a55b370fbca159bbe3dd9df64fa3109cfb4a74f971",
+  "entries": 203,
+  "zip_crc": "pass",
+  "offline_tests": {
+    "passed": 60,
+    "seconds": 7.218,
+    "exit": 0
+  },
+  "runner_sha256": "3f648602c0ca2b8f3867e4487a8b043dcc517734050f12c50029b8f8e8ccc29d",
+  "core_sha256": "816fba6b648c710b941035b784ce5fa7dd58016527538e29eba822d37d241a83",
+  "rom_sha256": "1c4a001cb522c4e29c2fd6d3e4c14b6b1eb135b1c142b7c0357ddb952f7958d1",
+  "elf_sha256": "7e0d144d8415de6327d5bddd8697a2577d02dd40146462b7dc387caafff3fc5e",
+  "scenario_sha256": "11b6170bb32e5eb7b3b1a78167863c27e44baef4e093e54e61bb552a2c3c6902",
+  "expanded_schema_sha256": "e1d32f1a65cc5841232434ca0c9608e084a731ece3dbc84483fcc29019f88ec4",
+  "native_binary_identity": "recorded owner fingerprints; binaries omitted",
+  "runs": [
+    {
+      "id": "C",
+      "frames": 1740,
+      "heartbeats": 82,
+      "pngs": 56,
+      "observations": 1741,
+      "actions": 55,
+      "raw_events": 19,
+      "seconds": 1.276
+    },
+    {
+      "id": "A",
+      "frames": 1740,
+      "heartbeats": 82,
+      "pngs": 56,
+      "observations": 1741,
+      "actions": 55,
+      "raw_events": 30,
+      "seconds": 1.293
+    },
+    {
+      "id": "B",
+      "frames": 1740,
+      "heartbeats": 82,
+      "pngs": 56,
+      "observations": 1741,
+      "actions": 55,
+      "raw_events": 30,
+      "seconds": 1.274
+    }
+  ],
+  "independent_review": {
+    "input_rows": 5220,
+    "observation_rows": 5223,
+    "pngs_decoded_and_hashed": 168,
+    "actions_recomputed": 165,
+    "events_recomputed": 79,
+    "all_schema_bounds_checked": true,
+    "expanded_A_B_csv_and_event_bytes_match": true,
+    "all_three_core_projection_input_and_png_hashes_match": true,
+    "visual_review": "harvest, solar/extractor rebuild captures, Factory catalogue, Storage highlighted/selected/placed, Outpost online, extractor output collection; construction confirmed after completion"
+  },
+  "original_semantic_verdict": {
+    "status": "FAIL",
+    "first_checkpoint": "place_solar_release",
+    "expected": {
+      "active_count": 1,
+      "power_gen": 4
+    },
+    "observed": {
+      "active_count": 0,
+      "power_gen": 0
+    },
+    "preserve": "Original gate-failure.json, raw captures, reports and events remain unmodified. Prior unpaced failure separately recorded."
+  },
+  "source_diagnosis": {
+    "game_c_sha256": "eb3ea74c6ce1da53bd0619e49999b9fbaaf77490b4c66abcb41d98a83e6c1961",
+    "verified_elf_sha256": "7e0d144d8415de6327d5bddd8697a2577d02dd40146462b7dc387caafff3fc5e",
+    "functions": "core_update increments tick before actions; placement subtracts inventory, place(), setnotice(4), synchronous status(); status clears active_count, power_demand, store and others then scans N cells, calls allocate_power(0) which separately resets and computes power_gen/power_used. Frame-end samples can interrupt CPU execution during these functions. Next observed greater tick implies prior synchronous call returned in this bounded scenario; not proof of general snapshot atomicity.",
+    "rule_change": "Retrospective correction of invalid boundary assumption, not changed economic targets. Require exact debit in original press/release window and first subsequent tick before next construction, correct aggregate cache there and unchanged through next construction; final cache retained, collection, mode and all inactive fields checked. No searching for a favorable later row; no timing/offset edit or native rerun."
+  },
+  "settled": [
+    {
+      "action": "solar",
+      "debit_frame": 585,
+      "debit_tick": 134,
+      "release_frame": 594,
+      "first_rebuilt_count_frame": 610,
+      "first_later_tick_frame": 617,
+      "later_tick": 135,
+      "values": [
+        1,
+        4,
+        0,
+        0,
+        0
+      ],
+      "through": 666
+    },
+    {
+      "action": "extractor",
+      "debit_frame": 669,
+      "debit_tick": 166,
+      "release_frame": 678,
+      "first_rebuilt_count_frame": 694,
+      "first_later_tick_frame": 701,
+      "later_tick": 167,
+      "values": [
+        2,
+        4,
+        2,
+        2,
+        0
+      ],
+      "through": 960
+    },
+    {
+      "action": "storage",
+      "debit_frame": 964,
+      "debit_tick": 255,
+      "release_frame": 1068,
+      "first_rebuilt_count_frame": 990,
+      "first_later_tick_frame": 997,
+      "later_tick": 256,
+      "values": [
+        3,
+        4,
+        2,
+        2,
+        1
+      ],
+      "through": 1740
+    }
+  ],
+  "value_order": [
+    "active_count",
+    "power_gen",
+    "power_demand",
+    "power_used",
+    "store"
+  ],
+  "final_inventory": {
+    "scrap": 4,
+    "stone": 1
+  },
+  "inactive_fields": "battery_count/capacity/charge/draw/energy_stored, research_ticks, tech_level, raid_number/active all zero; research_at/raid_target -1 across both expanded runs",
+  "corrected_verifier": {
+    "file": "check_first_power.py",
+    "blob": "2a4b446644d821995fb5c2e8679016a381958787",
+    "test_blob": "041ee49dd486f7d8d0a9f65e5fb516e815e11962",
+    "isolated_tests": 5,
+    "seconds": 0.001,
+    "actual_archive_exit": 0,
+    "status": "PACED_ECONOMY_VALID",
+    "full_65_test_suite": "NOT_RUN"
+  },
+  "scope": "Accepted real native legal-input harvest, solar/extractor/storage placement, powered extraction and direct collection; expanded global aggregate observations and repeatability, no observed noninterference failure. Not conveyor transfer, active raid/research/battery behavior, per-network or individual buffer telemetry, general coherent observations, full state, fairness, release, performance/audio or persistence. Raw cache-reset transitions must not be interpreted as loss/destruction."
+}
