@@ -1,0 +1,278 @@
+{
+  "schema": 1,
+  "release": "RC35E",
+  "rom_sha256": "1c4a001cb522c4e29c2fd6d3e4c14b6b1eb135b1c142b7c0357ddb952f7958d1",
+  "rom_crc32": "f808a8a4",
+  "source_sha256": "d10524754599d896e618ad85a40118bb1e01963b57a7711c85736c4a651fd51e",
+  "elf_sha256": "7e0d144d8415de6327d5bddd8697a2577d02dd40146462b7dc387caafff3fc5e",
+  "release_manifest_commit": "ad7fb7b4767e94faec060bb9b536b27fc261941b",
+  "provenance": {
+    "rebuild": "python build.py --packed from exact verified standalone source; ROM byte-identical to recovered reference",
+    "compiler": "clang 17.0.0, swiftlang llvm-project 10999b6d034fe318f3d56c83bddb6572593a8bb0",
+    "linker": "LLD 17.0.0",
+    "symbol_command": "nm -S --defined-only custodian.elf",
+    "game_c_sha256": "eb3ea74c6ce1da53bd0619e49999b9fbaaf77490b4c66abcb41d98a83e6c1961",
+    "persistence_h_sha256": "2e7e6188a21c62127eeca0a0c570468d2a13c63a43ba43f1f855ffa927d3fce2",
+    "hostile_h_sha256": "cf6e8339050832e3424692f8d392539f295a8a5c5e489e0d9d0bd4535af428d7"
+  },
+  "scope": "Privileged global aggregate and scalar diagnostics; active_count is active-list length, not total structures; battery energy is raw watt-ticks, not watt-seconds; charge/draw are latest allocation rates, not cumulative transfers; raid_target/research_at are tile indices or -1. No individual production buffers or hidden-state policy access.",
+  "fields": [
+    {
+      "name": "mode",
+      "address": 50353396,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 3
+    },
+    {
+      "name": "menu_confirm",
+      "address": 50354376,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "px",
+      "address": 50353324,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 2047
+    },
+    {
+      "name": "py",
+      "address": 50353328,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 2047
+    },
+    {
+      "name": "dir",
+      "address": 50353332,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 7
+    },
+    {
+      "name": "tick",
+      "address": 50353384,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 2147483647
+    },
+    {
+      "name": "world_clock",
+      "address": 50353428,
+      "bytes": 4,
+      "encoding": "u32le",
+      "min": 0,
+      "max": 8099
+    },
+    {
+      "name": "hp",
+      "address": 50354072,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 100
+    },
+    {
+      "name": "stamina",
+      "address": 50353680,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 100
+    },
+    {
+      "name": "scrap",
+      "address": 50353400,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 99
+    },
+    {
+      "name": "stone",
+      "address": 50353404,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 99
+    },
+    {
+      "name": "metal",
+      "address": 50353412,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 99
+    },
+    {
+      "name": "components",
+      "address": 50353408,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 99
+    },
+    {
+      "name": "attack_kind",
+      "address": 50353676,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 4
+    },
+    {
+      "name": "locomotion",
+      "address": 50353352,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 3
+    },
+    {
+      "name": "raid_active",
+      "address": 50354096,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 1
+    },
+    {
+      "name": "active_count",
+      "address": 50353824,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 16384
+    },
+    {
+      "name": "power_gen",
+      "address": 50353852,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 196608
+    },
+    {
+      "name": "power_used",
+      "address": 50353848,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 1000000
+    },
+    {
+      "name": "power_demand",
+      "address": 50353820,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 81920
+    },
+    {
+      "name": "battery_count",
+      "address": 50353816,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 16384
+    },
+    {
+      "name": "battery_capacity",
+      "address": 50353812,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 353894400
+    },
+    {
+      "name": "battery_charge",
+      "address": 50353840,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 131072
+    },
+    {
+      "name": "battery_draw",
+      "address": 50353844,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 131072
+    },
+    {
+      "name": "energy_stored",
+      "address": 50353836,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 353894400
+    },
+    {
+      "name": "store",
+      "address": 50353828,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 16384
+    },
+    {
+      "name": "solar_watts",
+      "address": 50353856,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 4
+    },
+    {
+      "name": "tech_level",
+      "address": 50353316,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "research_at",
+      "address": 50353320,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": -1,
+      "max": 16383
+    },
+    {
+      "name": "research_ticks",
+      "address": 50353312,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 150
+    },
+    {
+      "name": "raid_target",
+      "address": 50354108,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": -1,
+      "max": 16383
+    },
+    {
+      "name": "raid_number",
+      "address": 50354084,
+      "bytes": 4,
+      "encoding": "i32le",
+      "min": 0,
+      "max": 2147483647
+    }
+  ],
+  "profile": "infrastructure"
+}
