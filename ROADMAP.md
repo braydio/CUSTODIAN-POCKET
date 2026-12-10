@@ -1,6 +1,6 @@
 # CUSTODIAN: Outpost — Master development roadmap
 
-Baseline: RC35F — Industrial Management (2026-12-10). Exact RC35E parent verified; ARM packed build, standing orders/stock target fixture, v40 roundtrip/v39 migration and Fracture host checks passed; native acceptance, full inherited regression, clean rebuild and natural campaign pending. Next RC35F.1 Quest Book; original RE1–RE5 and CE1–CE5 remain authoritative.
+Baseline: RC35F.1 — The Operator's Quest Book (2026-12-10). Exact RC35F parent verified; final ARM packed build and Fracture checks passed; focused quest host fixture passed before minor heading/spacing refinement; v41 with v40 migration tested. Final host rerun timed out, native acceptance, advanced quest coverage, full regression, clean rebuild and natural campaign pending. RC36A next; original RE1–RE5 and CE1–CE5 authoritative.
 
 ## Vision and working rules
 
@@ -44,7 +44,7 @@ RC35C.1: The Fracture opening cinematic, provisional authored procedural art, na
 
 ## Additive owner roadmap expansion (2026-12-09)
 
-[Detailed requirements and acceptance gates: Experience and Ascendancy](docs/roadmaps/ASCENDANCY_AND_EXPERIENCE.md). RC35D Combined Arms and RC35D.1 clarity first slices delivered; RC35E and RC35F first slices delivered; RC35F.1 Quest Book is next gameplay milestone; existing RC35E/F, RC36 and RC37 scope stays intact. Cinematic remaster is parallel, not a gameplay dependency. RC35D.1 adds a dedicated clarity/flow pass; UX-11–15 become continuing acceptance requirements. RC38A–E are proposed endgame expansion labels, not a reason to delay existing acceptance gates.
+[Detailed requirements and acceptance gates: Experience and Ascendancy](docs/roadmaps/ASCENDANCY_AND_EXPERIENCE.md). RC35D Combined Arms and RC35D.1 clarity first slices delivered; RC35E and RC35F first slices delivered; RC35F.1 Quest Book first slice delivered; RC36A is next gameplay milestone; existing RC35E/F, RC36 and RC37 scope stays intact. Cinematic remaster is parallel, not a gameplay dependency. RC35D.1 adds a dedicated clarity/flow pass; UX-11–15 become continuing acceptance requirements. RC38A–E are proposed endgame expansion labels, not a reason to delay existing acceptance gates.
 
 - RC35C.2 / CIN-001 — The Fracture: Cinematic Remaster; camera-matched authored 3D city, actual Lattice, physical destruction, original soundscape, ~12 seconds, 240×160 export and native review.
 - RC35D.1 / UX-11–15 — Outpost Command: Clarity and Flow; exhaustive screen audit, task-oriented architecture, terminology, consistent native layouts, progressive disclosure, real chain diagnostics, beginner task tests and documentation.
@@ -94,9 +94,9 @@ Preserve difficulty while making defense and attack decisions matter. Prioritize
 - RC35E — Equipment and combat ([first slice delivered](releases/rc35e/RELEASE.md); remaining scope): Servo Greaves, read-only ranged aim bracket and equipment clarity delivered; v39 with v38 migration host-verified. Outstanding: refine UX-05 ranged targeting; melee/ranged manufacture, armor and slots; actuators, servos, plating, sensors, emitters and relic cores with actual economic use. Validate four-stage combo, heavy attack, dodge, stamina, poise/stagger, impact timing and input conflicts against CE1. Preserve all six CE2 archetypes: Sentinel, Stalker, Bastion, Watcher, Lancer, Warden; distinct counterplay, bounded navigation/telegraphs and exactly-once salvage.
 - RC35F — Industrial management and remaining logistics ([first slice delivered](releases/rc35f/RELEASE.md); remaining scope): standing class-based repeat orders at dedicated factories, sector-wide depot stock targets and factory shortage event history, v40/v39 migration host-verified. Outstanding: independent repeat orders, regional stock targets beyond RC35B per-route targets, dispatch priorities, persistent shortage/breach/underpowered alerts, supply throughput and reserves. Retain cargo upgrades, crossings, fluid branching, safe reassignment, recovery, traffic acceptance, exact service telemetry and fleet profiling. No global demand registry or dynamic sourcing is assumed delivered.
 
-RC35D, RC35D.1, RC35E and RC35F first slices delivered; RC35F.1 remains planned. RC35B parent was recovered and verified for RC35C. Preserve the exact standalone source archive (SHA256 7f2bdc5ad8a21feea90e425a0e94d4e3642efbfc375052b7dfed2f1c66f059bd), verify it and back up source bytes or a verified delta. Expected ROM SHA256 4ba15349469d3a5b0f1fa39ee6de159eed70a007d7c84251d158885e66cca4bb.
+RC35D, RC35D.1, RC35E and RC35F first slices delivered; RC35F.1 first slice delivered. RC35B parent was recovered and verified for RC35C. Preserve the exact standalone source archive (SHA256 7f2bdc5ad8a21feea90e425a0e94d4e3642efbfc375052b7dfed2f1c66f059bd), verify it and back up source bytes or a verified delta. Expected ROM SHA256 4ba15349469d3a5b0f1fa39ee6de159eed70a007d7c84251d158885e66cca4bb.
 
-- RC35F.1 — The Operator's Field Journal: Quest Book (owner request 2026-12-10; additive). Chapter-based guided goals, progress, achievements, optional once-only rewards, actual completion predicates, save migration, native beginner acceptance. See [detailed scope](docs/roadmaps/QUEST_BOOK.md). Do not replace RC36–38 or outstanding RC35F scope.
+- RC35F.1 — The Operator's Field Journal: Quest Book ([first slice delivered](releases/rc35f1/RELEASE.md); additive). 16 goals in four chapters, actual achievement predicates, once-only rewards, pin and v41/v40 migration; military/frontier/Ascendancy chapters and richer dependency graph remain open. Chapter-based guided goals, progress, achievements, optional once-only rewards, actual completion predicates, save migration, native beginner acceptance. See [detailed scope](docs/roadmaps/QUEST_BOOK.md). Do not replace RC36–38 or outstanding RC35F scope.
 
 ### RC36 — Living civilization, exploration and regional progression
 
@@ -139,4 +139,4 @@ See [live queue](ARTWORK_DEPENDENCIES.md), [3D production roadmap](docs/art/3D_P
 - [RC33D release](releases/rc33d/RELEASE.md) and [validation](releases/rc33d/validation.json)
 - [Artwork dependencies](ARTWORK_DEPENDENCIES.md)
 
-Next: RC35F.1 Quest Book; preserve outstanding industrial, logistics, equipment, combined-arms and UX-11–15 scope; RC36–38, parallel cinematic remaster and independent playtesting retained. Native acceptance remains pending.
+Next: RC36A Living Civilization; extend Quest Book alongside regional, military and Ascendancy features, preserve outstanding industrial, logistics, equipment, combined-arms and UX-11–15 scope, RC36–38, parallel cinematic remaster and independent playtesting. Native acceptance remains pending.
