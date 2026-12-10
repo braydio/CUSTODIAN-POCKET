@@ -76,7 +76,8 @@ class FixtureTests(unittest.TestCase):
             read_fixture(p)
     def test_missing_marker_and_modified_source_detected(self):
         prior,src=self.saved()
-        path,source,initial=prepare_fixture(self.run_dir(),self.manifest(self.run_dir()),prior)
+        run=self.run_dir()
+        path,source,initial=prepare_fixture(run,self.manifest(run),prior)
         src.write_bytes(BLANK)
         r=inspect_fixture(path,source,initial,{"output":"no marker"})
         self.assertFalse(r["ready"])
