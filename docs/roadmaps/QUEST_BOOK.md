@@ -1,6 +1,10 @@
 # RC35F.1 — The Operator's Field Journal: Quest Book
 Owner request, 2026-12-10. Planned next dedicated approachability candidate after RC35F, before RC36A; additive to all existing UX-11–15, RE/CE, RC36–38 and CIN-001 work. Inspired by the guided quest-book experience in modded sandbox games, not a copy of external assets or text.
 
+## Initial implementation (RC35F.1)
+
+[Release and evidence](../../releases/rc35f1/RELEASE.md). Four chapters, 16 goals, actual event/state completion, once-only modest material rewards, pin, v41 migration; no hard gating. Military/frontier/Ascendancy chapters, richer dependency presentation, full-night survival, advanced goal coverage and native beginner acceptance remain open. The proposed targets below remain authoritative for later slices.
+
 ## Player experience
 Open Start > Journal > Quest book; retain Next objective as direct shortcut or link to active quest. Organize by chapters with prerequisites, visible progress, a short explanation of why each goal matters, how to complete it, and optional achievements. Show locked, available, in progress, completed and reward claimed states distinctly. Allow several available goals, choose/pin one; optional hints and concise notifications, no forced linear tutorial, modal interruption, or artificial lock on existing sandbox building.
 
