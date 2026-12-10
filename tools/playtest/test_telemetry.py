@@ -40,6 +40,15 @@ class TelemetryTests(unittest.TestCase):
         self.assertEqual(self.m["base_engine_sha256"],old)
         self.assertNotEqual(self.m["engine_sha256"],old)
         self.assertEqual(self.m["telemetry_elf_sha256"],self.schema["elf_sha256"])
+    def test_generated_lua_preserves_integer_format(self):
+        telemetry.install(self.run,self.m)
+        lines=(self.run/"run.lua").read_text().splitlines()
+        actual=[line.strip() for line in lines if line.strip().startswith("row[#row+1]=")]
+        expected=[f'row[#row+1]=string.format("%d",v{i})'
+                  for i in range(len(self.schema["fields"]))]
+        self.assertEqual(actual,expected)
+        for i,field in enumerate(self.schema["fields"]):
+            self.assertIn(f'    local v{i}=emu:read32(0x{field["address"]:08x})',lines)
     def test_unknown_rom_refused(self):
         self.m["rom_sha256"]="0"*64
         with self.assertRaises(ValueError): telemetry.install(self.run,self.m)
