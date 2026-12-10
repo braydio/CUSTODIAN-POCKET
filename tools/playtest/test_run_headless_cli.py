@@ -28,7 +28,7 @@ class LauncherCLITests(unittest.TestCase):
         self.assertEqual(rc,0)
         self.assertEqual(kw,dict(boot=180,budget=None,wall=180,stall=10,
                                  cancel_after=None,flash=False,resume_from=None,
-                                 suspend_after=None,observe=False,per_frame=False,infrastructure=False))
+                                 suspend_after=None,observe=False,per_frame=False,infrastructure=False,tiles=False))
 
     def test_blank_and_cold_copy(self):
         rc,kw=self.invoke(["--flash-fixture"])
@@ -71,6 +71,10 @@ class LauncherCLITests(unittest.TestCase):
         rc,kw=self.invoke(["--telemetry","--frame-telemetry","--infrastructure-telemetry"])
         self.assertEqual(rc,0)
         self.assertTrue(kw["observe"] and kw["per_frame"] and kw["infrastructure"])
+    def test_tile_forwarding(self):
+        rc,kw=self.invoke(["--telemetry","--frame-telemetry","--infrastructure-telemetry","--tile-telemetry"])
+        self.assertEqual(rc,0)
+        self.assertTrue(kw["observe"] and kw["per_frame"] and kw["infrastructure"] and kw["tiles"])
     def test_subprocess_refuses_missing_runner_cleanly(self):
         # Execute the actual script (not a mocked main); no emulator or ROM needed.
         with tempfile.TemporaryDirectory() as d:
