@@ -1,0 +1,85 @@
+{
+  "milestone": "PT2B.2",
+  "scope": "offline validation of trusted local completed run evidence; not cryptographic attestation",
+  "new_blobs": {
+    "ingest_run": "273068eb7eeb8d45138ca273ce643ac6f1c94392",
+    "test_ingest_run": "17c340657c6349f0d35302a32dbebfdc07edb096",
+    "verify_ingestion": "6665665b82b22182a6024559a9c3835d477d400e"
+  },
+  "dependency_blobs": {
+    "observation_contract": "717f3a0c67a59c030c5b44c5f73887a6b23b4529",
+    "telemetry": "1a071bde2381a59c86f43041305d0c4c4f3488ff",
+    "observe_events": "26c79dc6591e6921c4e89a411cdb4fcec56823cc",
+    "tile_observation": "62743ebaf46083f38901971b7b78e6692e947482",
+    "patrol_observation": "ec950119fe961b08f7eaf8c98b3696f277b3f07d",
+    "transfer_scenario": "1d55b3efe7c9ced0c01b3c48ddce13dfb9fdf994"
+  },
+  "tests": {
+    "passed": 7,
+    "seconds": 0.004,
+    "scope": "isolated exact blob-matched modules and schemas with pt1 HERE/sha shim; all new tests executed; full suite not run"
+  },
+  "integration": {
+    "status": "INGESTION_FIXTURES_VALID",
+    "source": "actual four independently accepted archived packets staged into scratch directories; exact selected artifact hashes, recomputed scalar report, events/action summaries and extension verdicts; actual CLI twice per lane, output compared byte-for-byte; no changes to source packets",
+    "cases": [
+      {
+        "case": "movement",
+        "counts": [
+          612,
+          16,
+          0,
+          12
+        ],
+        "output_sha256": "4398c67f7544beae0d56e733b107d0060f128301fc39d72fd4dc340e4494d8af",
+        "run_id": "a8c71255fa8e43c30b9daa285db757b89698e5babff3d8658e61262e99f6884c"
+      },
+      {
+        "case": "economy",
+        "counts": [
+          1741,
+          30,
+          0,
+          55
+        ],
+        "output_sha256": "fa7d33239d162fcfa5f16b635497bda81cd45e56b27e1700134b27c68821c033",
+        "run_id": "994d3edde15fc224b889a85c21f9745c122957ecb6ed45c0ef88928a90ec0d9f"
+      },
+      {
+        "case": "transfer",
+        "counts": [
+          3427,
+          48,
+          626,
+          85
+        ],
+        "output_sha256": "2a030ed7b5dbb0d57842bc0fbe9a92c536418c032a9ad818f3be87258c098887",
+        "run_id": "a76497ee4be7a2d361620d78272fdd3de4ba7f00a676b029a339a1f47317f08e"
+      },
+      {
+        "case": "patrol",
+        "counts": [
+          911,
+          12,
+          200,
+          11
+        ],
+        "output_sha256": "e9dfc1928861bdd149fd045c1fe340b0805f577f390b96111fa6b047eb27ad32",
+        "run_id": "0bccd144260f5b803ee1e7806372861537518ab687ac01cc73efba141e1c7a4e"
+      }
+    ],
+    "count_order": [
+      "observations",
+      "scalar_events",
+      "extension_events",
+      "action_summaries"
+    ],
+    "additional_control": "transfer-control-C",
+    "corruption_refusals": 9,
+    "exclusive_output_refusal": true,
+    "golden_projection_match": true
+  },
+  "limits": "same accepted RC35E/Protocol2 runner and dense schema/engine identities, no-save, legal normalized schedules up to 4096 frames. Tile and patrol extensions restricted to existing pinned schedules. No claim of support for all releases or actor/map enumeration. No ROM/executable bytes read or rehashed; no arbitrary memory reads, no general atomic snapshots, policy eligibility false.",
+  "full_suite": "NOT_RUN",
+  "native": "NOT_RUN; not required for this offline milestone"
+}
