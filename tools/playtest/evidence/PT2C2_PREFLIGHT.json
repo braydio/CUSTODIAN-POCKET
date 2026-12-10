@@ -1,0 +1,72 @@
+{
+  "milestone": "PT2C.2",
+  "scope": "Offline visual selection recommendations, no controller execution",
+  "module_blobs": {
+    "menu_perception": "172d6625a5b114e3345e8ec41b8990ceda3ebbce",
+    "storage_policy": "b89f1b08d8ce61e2a9b2a355611b3cd544dd83c1",
+    "test_storage_policy": "9c9afd540c7ee92ca22078041f68faac2826320c",
+    "verify_menu_policy": "3e1bf7643ea2fa7051eb245105a57a493bef19a2"
+  },
+  "dependency_blobs": {
+    "player_perception": "3e3bb1dcb2ee47ce2da787cebb4eb7eb300b301b",
+    "verify_perception": "82710df9a46ec9b12dcccb1ea032621a6566dad9"
+  },
+  "pillow": "12.3.0",
+  "tests": {
+    "passed": 6,
+    "seconds": 0.013,
+    "scope": "actual isolated tests on exact committed blobs; full 108-test suite not run"
+  },
+  "integration": {
+    "status": "MENU_POLICY_FIXTURES_VALID",
+    "images_processed": 501,
+    "metadata_isolation_cases": 167,
+    "matched_lane_projections": true,
+    "successful_selection_lanes": [
+      "economy",
+      "transfer"
+    ],
+    "unaffordable_refusal": true,
+    "negative_archive_sha256": "385449949596cb78870a4fe0e3ec99ae079641664666155cc32667875e0fc498",
+    "negative_checkpoint_waits": 4,
+    "negative_first_three_tools": "extractor",
+    "negative_final_tool": "unknown",
+    "result_sha256": "06064a34d002f44933a781cadebe880c88105b8bfc99f1bfc60925b03de4882d",
+    "repeated_result_byte_identical": true,
+    "cases": [
+      {
+        "case": "movement",
+        "contexts": {
+          "unknown": 13
+        },
+        "projection_sha256": "df6f052f136ea1db13e1a7d6925a9a01497e83aaf155ebed004787aa6b75aaef"
+      },
+      {
+        "case": "economy",
+        "contexts": {
+          "catalogue": 7,
+          "placement_tool": 18,
+          "unknown": 31
+        },
+        "projection_sha256": "0289c2dcf15ed6ea9ee1a7c3d5450eaa8b4335754fa73de55b290720cd5e71a2"
+      },
+      {
+        "case": "transfer",
+        "contexts": {
+          "catalogue": 17,
+          "placement_tool": 18,
+          "unknown": 51
+        },
+        "projection_sha256": "98f40c3a5ef1d807abf8801f16ace4b320f44f95857d83a4621333a7627ed756"
+      },
+      {
+        "case": "patrol",
+        "contexts": {
+          "unknown": 12
+        },
+        "projection_sha256": "a196d049c373596834f412306474f4aef3ad543a55f68ec6177ca84e3f0ff826"
+      }
+    ]
+  },
+  "limits": "Small UI region hashes calibrated from accepted native images; no held-out recognition guarantee. Policy accepts only current menu features and bounded issued command history; assumes genuine fresh observations and truthful history. Never places a structure or executes input; selection confirmation is not construction success. No general policy sandbox, full catalogue, autonomous runtime, gameplay or main changes."
+}
