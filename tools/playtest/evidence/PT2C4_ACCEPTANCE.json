@@ -1,0 +1,74 @@
+{
+  "milestone": "PT2C.4",
+  "disposition": "ACCEPTED_BOUNDED_PERSISTENT_NATIVE_SCREEN_DRIVEN_SELECTION",
+  "local_commit": "8ae34229f3caf977ac97854eb7be343f9efa7223",
+  "archive_sha256": "1aa5a6099d60407ac2686c24a564d0ee0514205a684065b42e19cc0f4bf4c963",
+  "archive_bytes": 960051,
+  "entries": 120,
+  "zip_crc": "pass",
+  "tests": {
+    "passed": 125,
+    "seconds": 7.388,
+    "source": "archived transcript"
+  },
+  "independent_review": {
+    "input_rows": 1824,
+    "scalar_rows": 1826,
+    "pngs_decoded_and_hashed": 86,
+    "ready_markers": 6,
+    "parent_and_prior_archive_hashes_verified": true,
+    "protocol_validated_both": true,
+    "reference": "exact CSV, equivalent JSON, exact screenshot hashes and decisions",
+    "pair": "byte-identical input/scalar/report/events/decisions/selection/final scenario; both screenshot sets match prior",
+    "decision_views_recomputed_from_pixels": true,
+    "post_seed_outcome_checked": true
+  },
+  "runs": [
+    {
+      "id": "A",
+      "seconds": 0.781,
+      "frames": 912,
+      "observations": 913,
+      "pngs": 43,
+      "heartbeats": 55,
+      "action_windows": 42,
+      "cleanup": true,
+      "reaped": true
+    },
+    {
+      "id": "B",
+      "seconds": 0.793,
+      "frames": 912,
+      "observations": 913,
+      "pngs": 43,
+      "heartbeats": 55,
+      "action_windows": 42,
+      "cleanup": true,
+      "reaped": true
+    }
+  ],
+  "decision_frames": [
+    816,
+    864,
+    912
+  ],
+  "commands": [
+    "RIGHT",
+    "A",
+    "STOP"
+  ],
+  "waits": 0,
+  "selection_report_sha256": "f01f48854030b4ccb740fde28f3268cae57b9c2fcfb8acb0bdabfc86c024339e",
+  "final": {
+    "mode": 2,
+    "scrap": 3,
+    "stone": 3,
+    "active_count": 2,
+    "store": 0,
+    "power_gen": 4,
+    "power_used": 2,
+    "power_demand": 2
+  },
+  "scope": "Actual bounded one-session screen-driven selection; no observed additional placement. Native binary fingerprints owner-recorded (binaries excluded). No generalized perception, adversarial isolation, campaign autonomy, balance or persistence claim.",
+  "next": "PT2C.5 fixed Storage placement and native withheld-command watchdog"
+}
