@@ -39,8 +39,8 @@
       "checkpoints": 60,
       "heartbeats": 66,
       "prefix_frames": 990,
-      "scenario_sha256": null,
-      "scenario_hash_status": "Owner supplied incomplete prefix; exact value pending",
+      "scenario_sha256": "70a705f850f800e10bed623dec2e041820e650ca18e9d0f3e08cbf9c6316f66a",
+      "scenario_hash_status": "Owner supplied complete digest; pending independent archive check",
       "reviewed_views": 8,
       "visible_entries": [
         {
@@ -69,7 +69,9 @@
         }
       ],
       "video_sha256": "bb5a77adf64d70bfd1dcd599fb8486b56a88d95ebe9065b2c84d8bd1717291b0",
-      "construction_attempted": false
+      "construction_attempted": false,
+      "metal_fabricator_demand_w": 3,
+      "projected_single_solar_deficit_w": 1
     },
     "rom_unchanged": true,
     "checkout_clean": true,
@@ -78,7 +80,6 @@
   },
   "limitations": [
     "Evidence archive and videos not independently accessible.",
-    "Factory scenario hash incomplete; no full digest recorded until supplied.",
     "Reported catalogue observations do not establish whether all quantities are construction prices or production inputs; preserve literal labels and verify against exact RC35E source or screenshots before scripting fabrication.",
     "Upstream cargo sampled, not exact conservation or causal backpressure.",
     "No manufacturing execution or new release acceptance."
