@@ -1,0 +1,78 @@
+{
+  "milestone": "PT3A.2",
+  "method": "world-entry seeded fixed solar bootstrap; new neutral settling suffix",
+  "module_blobs": {
+    "bootstrap_policy": "98ac1b5626382c2799f9fcf4f1145e41c50d339c",
+    "bootstrap_session": "8611da6ffeecec8e0e3cfba9707f23181214a544",
+    "verify_bootstrap": "7083e527a31a9f1eb756f5cb118ba22eb4ebc949",
+    "test_bootstrap": "f60d85ce301edcb87248fbfba5e9864829ff44ae"
+  },
+  "tests": {
+    "passed": 6,
+    "seconds": 0.004,
+    "scope": "actual isolated unit test execution on exact Git blob-matched files with minimal pt1 HERE/sha shim; full suite not run"
+  },
+  "fixture": {
+    "status": "BOOTSTRAP_FIXTURE_VALID",
+    "native_executed": false,
+    "stdout_sha256": "ecaca4e81839f803cbb7b7d4620b9b2e6a02eefce45df6c67e5ae71aa9e87dfd",
+    "repeat_byte_identical": true,
+    "parent_sha256": "0a7802e7f6d107f0968c39a55b370fbca159bbe3dd9df64fa3109cfb4a74f971",
+    "decision_frames": [
+      490,
+      510,
+      522,
+      534,
+      546,
+      558,
+      570,
+      582,
+      648
+    ],
+    "terminal_example": "026_category_factory.png at actual reference frame 624; not native new-frame-648 capture",
+    "commands": [
+      "APPROACH",
+      "HARVEST",
+      "OPEN",
+      "POWER",
+      "SELECT_SOLAR",
+      "UP",
+      "UP",
+      "PLACE",
+      "STOP"
+    ],
+    "reference_outcome": {
+      "harvest_frame": 518,
+      "debit_frame": 585,
+      "first_later_tick_frame": 617,
+      "settled": {
+        "active_count": 1,
+        "power_gen": 4,
+        "power_used": 0,
+        "power_demand": 0,
+        "store": 0
+      },
+      "inventory": [
+        8,
+        6
+      ]
+    },
+    "reference_outcome_scope": "actual accepted scalar rows through 626 only"
+  },
+  "mock": "Actual Lua 5.4 generated dense engine, mock emulator callbacks, real local FIFO/Python controller. 648 mock frames, 649 aligned scalar rows, 22 screenshot exemplars (final earlier example), expected input masks/decision log, STOP and neutral keys. Mock scalar reads zero; not new native measurements.",
+  "expected": {
+    "frames": 648,
+    "observations": 649,
+    "pngs": 22,
+    "action_windows": 21,
+    "decisions": 9,
+    "heartbeats": 46,
+    "seed_frames": 490,
+    "reference_prefix_frames": 588,
+    "new_neutral_release": 60
+  },
+  "reason": "Early accepted route used short solar release and subsequent B/R inputs while status() reconstruction was underway. Do not authorize those blind inputs. Isolate first harvest/solar objective, reduce scripted seed from 816 to 490 frames, stop after first placement settles with new 60-frame neutral release. Actual final frame/screen not previously captured; compare prefix only, evaluate new suffix independently, then exact A/B parity.",
+  "full_suite": "NOT_RUN",
+  "native": "NOT_RUN",
+  "limitations": "Fixed approach and two-up placement route; UI region signatures calibrated from accepted captures. No general resource detection, site search, extraction-line completion from earlier seed, per-cell claims, adversarial process isolation or held-out layout robustness. No gameplay/native adapter modifications."
+}
