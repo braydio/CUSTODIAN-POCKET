@@ -1,0 +1,17 @@
+[
+  {
+    "label": "fracture_early",
+    "frames": 120,
+    "keys": []
+  },
+  {
+    "label": "fracture_later",
+    "frames": 120,
+    "keys": []
+  },
+  {
+    "label": "title_after_intro",
+    "frames": 240,
+    "keys": []
+  }
+]
