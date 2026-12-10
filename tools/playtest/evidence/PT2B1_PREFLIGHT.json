@@ -1,0 +1,46 @@
+{
+  "milestone": "PT2B.1",
+  "scope": "offline normalization of four immutable previously accepted archives; no native run or live policy",
+  "module_blob": "717f3a0c67a59c030c5b44c5f73887a6b23b4529",
+  "tests_blob": "fc16b3e4b3dc1a4518f8b96084883154ec7e0f45",
+  "local_tests": {
+    "passed": 7,
+    "seconds": 0.001,
+    "full_suite": "NOT_RUN"
+  },
+  "exports": [
+    {
+      "case": "movement",
+      "observations": 612,
+      "sampled_events": 16,
+      "retrospective_facts": 0,
+      "sha256": "7640407e9000fe580aed0e0ae2af92fa374985c815eaebf94d0370f1731decda",
+      "repeat_byte_identical": true
+    },
+    {
+      "case": "economy",
+      "observations": 1741,
+      "sampled_events": 30,
+      "retrospective_facts": 3,
+      "sha256": "df4d2d5ebc3926816fc62199584c447e5f50ec3ebb473dbd34bf42a0822de85c",
+      "repeat_byte_identical": true
+    },
+    {
+      "case": "transfer",
+      "observations": 3427,
+      "sampled_events": 48,
+      "retrospective_facts": 4,
+      "sha256": "497407f449da336afe2d26067119616b1b578de8da71025ea497833d43a86805",
+      "repeat_byte_identical": true
+    },
+    {
+      "case": "patrol",
+      "observations": 911,
+      "sampled_events": 12,
+      "retrospective_facts": 2,
+      "sha256": "68279ddb92cbd0cb66ea53e225864bced77711f87eeb9cbffe9afe205fc336d2",
+      "repeat_byte_identical": true
+    }
+  ],
+  "note": "All four exports executed twice via actual CLI against exact mounted archives; code and test blobs match local executed files after fixing a copied ROM hash discrepancy in GitHub module before delivery. No normalized artifacts committed. Full 87-test local suite and independent owner reproduction pending."
+}
