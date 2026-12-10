@@ -1,0 +1,74 @@
+{
+  "milestone": "PT2C.1",
+  "disposition": "ACCEPTED_FIXED_SCREEN_ONLY_PERCEPTION",
+  "local_commit": "90bd8b8e5fa4d785c65210ce112ca49e28f87fe1",
+  "worktree": "clean (owner report)",
+  "tests": {
+    "passed": 102,
+    "seconds": 7.248,
+    "source": "owner report"
+  },
+  "pillow": {
+    "preflight": "12.3.0",
+    "owner": "13.0.0",
+    "dependency_changes": false
+  },
+  "integration": {
+    "status": "SCREEN_PERCEPTION_FIXTURES_VALID",
+    "images_processed": 501,
+    "matched_lane_projections": true,
+    "metadata_isolation_cases": 167,
+    "cases": [
+      {
+        "case": "movement",
+        "checkpoints": 13,
+        "contexts": {
+          "title_header": 2,
+          "confirmation_header": 3,
+          "hud_visible": 8
+        },
+        "projection_sha256": "84aa58142559f7915951f67de632f1d8e0b76c735f6b3a82d6ad0bb1af182d49"
+      },
+      {
+        "case": "economy",
+        "checkpoints": 56,
+        "contexts": {
+          "title_header": 2,
+          "confirmation_header": 3,
+          "hud_visible": 44,
+          "unknown": 7
+        },
+        "projection_sha256": "c8328a95797114bc1a75ba06a25831b7ecac42519c740499545dd81b6161e7d6"
+      },
+      {
+        "case": "transfer",
+        "checkpoints": 86,
+        "contexts": {
+          "title_header": 2,
+          "confirmation_header": 3,
+          "hud_visible": 64,
+          "unknown": 17
+        },
+        "projection_sha256": "0ac802006e107f37eab8cc63b6839a7f6f55c45f5c42afdf5d659860b444b027"
+      },
+      {
+        "case": "patrol",
+        "checkpoints": 12,
+        "contexts": {
+          "title_header": 2,
+          "confirmation_header": 3,
+          "hud_visible": 7
+        },
+        "projection_sha256": "b99460f2a6cda672962b6b6b32754adc71ee18e5d3cedbd0ebb55041ddfb5947"
+      }
+    ],
+    "visual_checks": {
+      "full_health_fill_px": 42,
+      "heavy_stamina_fill_px": 25,
+      "final_patrol_health_fill_px": 33
+    }
+  },
+  "owner_matches_independent_preflight": true,
+  "scope": "Fixed native RGB screen features and metadata invariance; not general recognition, sandbox or live policy isolation. No fresh native run or new archive.",
+  "next": "PT2C.2 bounded Factory/Storage perception and offline policy recommendations"
+}
