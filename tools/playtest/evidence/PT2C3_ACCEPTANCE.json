@@ -1,0 +1,69 @@
+{
+  "milestone": "PT2C.3",
+  "disposition": "ACCEPTED_NATIVE_SCREEN_DRIVEN_SELECTION_BY_VERIFIED_PREFIX_REPLAY",
+  "local_commit": "896dac6eeabdcd58a7f8f378dc7b4fb361ce5d64",
+  "archive_sha256": "53edcc379575b1104fe619d0a6b08c1805f8d3131d88f73d9d47376f9574314f",
+  "archive_bytes": 2746523,
+  "entries": 313,
+  "zip_crc": "pass",
+  "tests": {
+    "passed": 118,
+    "transcript_seconds": 7.291,
+    "owner_report_seconds": 7.295
+  },
+  "fixture_sha256": "3496a0fc06baae73e6c874d34dcc78af0b798fe71b7fc1f1eb2c4b1a0bec9edd",
+  "parent_archive_sha256": "0a7802e7f6d107f0968c39a55b370fbca159bbe3dd9df64fa3109cfb4a74f971",
+  "runner_sha256": "3f648602c0ca2b8f3867e4487a8b043dcc517734050f12c50029b8f8e8ccc29d",
+  "core_sha256": "816fba6b648c710b941035b784ce5fa7dd58016527538e29eba822d37d241a83",
+  "rom_sha256": "1c4a001cb522c4e29c2fd6d3e4c14b6b1eb135b1c142b7c0357ddb952f7958d1",
+  "independent_review": {
+    "input_rows": 5184,
+    "scalar_rows": 5190,
+    "pngs_decoded_hashed": 246,
+    "all_six_native_completion_cleanup_reaping_verified": true,
+    "original_parent_hash_verified": true,
+    "original_seed_and_subsequent_prefixes_exact": true,
+    "paired_inputs_telemetry_reports_events_and_screenshot_hashes_exact": true,
+    "decision_and_selection_reports_byte_identical": true,
+    "fixture_selection_exact": true,
+    "all_sampled_post_seed_outcome_fields_verified": true,
+    "visual_review": "owner inspected all six decision screenshots; orchestrator decoded and hashed all 246 PNGs",
+    "binary_identity": "owner fingerprints, binaries omitted"
+  },
+  "stages": [
+    {
+      "frames": 816,
+      "observations": 817,
+      "pngs": 39,
+      "heartbeats": 52,
+      "decision": "RIGHT"
+    },
+    {
+      "frames": 864,
+      "observations": 865,
+      "pngs": 41,
+      "heartbeats": 53,
+      "decision": "A"
+    },
+    {
+      "frames": 912,
+      "observations": 913,
+      "pngs": 43,
+      "heartbeats": 55,
+      "decision": "SELECTED"
+    }
+  ],
+  "pair_decisions_sha256": "9056800cfb16ef9569e9c7c25469a7cd9787914bc36cd710719b10c76551a665",
+  "pair_report_sha256": "64fdcb70b3e5b2b232247907778b59a4b6669a306942056b5e3cd618402023dc",
+  "retrospective_outcome": {
+    "mode": 2,
+    "scrap": 3,
+    "stone": 3,
+    "active_count": 2,
+    "store": 0,
+    "power_gen": 4,
+    "power_used": 2,
+    "power_demand": 2
+  },
+  "scope": "Accepted fresh native prefix replay feedback loop; no additional observed construction/material debit. Not persistent live session, adversarial process isolation, generic recognition, autonomous gameplay, full-state determinism, balance, audio/FPS or persistence."
+}
