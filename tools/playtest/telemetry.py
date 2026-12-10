@@ -9,6 +9,8 @@ import pt1
 SCHEMA=pt1.HERE/"telemetry"/"rc35e.schema.json"
 HOOK="local function screenshot(name)\n"
 META=["checkpoint","relative_frame","emulator_frame"]
+FRAME_CAP=4096
+FRAME_HOOK="        if offset==s.frames then\n"
 
 def schema_for(manifest):
     raw=SCHEMA.read_bytes()
@@ -29,12 +31,14 @@ def schema_for(manifest):
         raise ValueError("telemetry field budget exceeded")
     return s,pt1.sha(raw)
 
-def install(run,manifest):
+def install(run,manifest,per_frame=False):
     s,hash_=schema_for(manifest)
     base=(pt1.HERE/"replay.lua").read_text()
     script=(run/"run.lua").read_text()
     if base.count(HOOK)!=1 or not script.endswith(base) or pt1.sha(base.encode())!=manifest["engine_sha256"]:
         raise ValueError("unrecognized replay engine for telemetry hook")
+    if per_frame and sum(step["frames"] for step in manifest["steps"])>FRAME_CAP:
+        raise ValueError("per-frame telemetry exceeds 4096-frame pilot budget")
     fields=s["fields"]
     header=",".join(META+[f["name"] for f in fields])
     lines=['local function observe_checkpoint(name)',
@@ -51,6 +55,13 @@ def install(run,manifest):
     lines.extend(['    assert(f:write(table.concat(row,",").."\\n"))',
                   '    assert(f:close())','end',HOOK.rstrip(),'    observe_checkpoint(name)'])
     engine=base.replace(HOOK,"\n".join(lines)+"\n",1)
+    if per_frame:
+        if engine.count(FRAME_HOOK)!=1:
+            raise ValueError("unrecognized replay frame hook")
+        # Boundary screenshots already sample; sample all other frames once.
+        engine=engine.replace(FRAME_HOOK,
+            '        if offset~=s.frames then observe_checkpoint(string.format("frame_%05d",total)) end\n'+FRAME_HOOK,1)
+        manifest["telemetry_sampling"]="every_frame"
     (run/"run.lua").write_text(script[:-len(base)]+engine)
     manifest["base_engine_sha256"]=manifest["engine_sha256"]
     manifest["engine_sha256"]=pt1.sha(engine.encode())
@@ -70,10 +81,18 @@ def inspect(run,manifest):
         fields=schema["fields"]
         with (run/"inputs.csv").open(newline="") as f:
             trace=list(csv.DictReader(f))
+        sampling=manifest.get("telemetry_sampling","checkpoint")
+        if sampling not in ("checkpoint","every_frame"):
+            raise ValueError("unknown sampling mode")
         expected=[("000_initial",0)]
         total=0
         for i,step in enumerate(manifest["steps"],1):
-            total+=step["frames"]
+            end=total+step["frames"]
+            if sampling=="every_frame":
+                if end>FRAME_CAP:
+                    raise ValueError("per-frame telemetry exceeds pilot budget")
+                expected.extend(("frame_%05d"%j,j) for j in range(total+1,end))
+            total=end
             expected.append(("%03d_%s"%(i,step["label"]),total))
         with (run/"telemetry.csv").open(newline="") as f:
             reader=csv.DictReader(f)
@@ -98,7 +117,8 @@ def inspect(run,manifest):
     except (OSError,ValueError,KeyError,TypeError,IndexError) as exc:
         errors.append(str(exc))
     return {"status":"TELEMETRY_VALID" if not errors else "TELEMETRY_INVALID",
-            "scope":"read-only privileged scalar observations at replay screenshot boundaries",
+            "scope":"read-only privileged scalar observations; no player-visible fairness claim",
+            "sampling":manifest.get("telemetry_sampling","checkpoint"),
             "errors":errors,"observations":observed,
             "gameplay_acceptance":"NOT_ASSESSED","state_determinism":"NOT_ASSESSED"}
 
