@@ -1,0 +1,106 @@
+/* PT1.2B.1: local, bounded mGBA 0.10.5 core adapter.
+ * Uses only the generated PT1 replay Lua; invoke via run_headless.py.
+ * No memory writes, cheats, savestates, network or external BIOS.
+ */
+#include <mgba/core/core.h>
+#include <mgba/core/scripting.h>
+#include <mgba/internal/script/lua.h>
+#include <mgba/script/context.h>
+#include <mgba/core/log.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <signal.h>
+#include <unistd.h>
+
+static volatile sig_atomic_t stopped;
+static void interrupt(int sig) { (void)sig; stopped=1; }
+struct Runner { struct mScriptContext *script; int crashed; };
+static void frame_end(void *p) {
+    struct Runner *r=p;
+    mScriptContextTriggerCallback(r->script,"frame");
+}
+static void keys_read(void *p) {
+    struct Runner *r=p;
+    mScriptContextTriggerCallback(r->script,"keysRead");
+}
+static void crash(void *p) {
+    struct Runner *r=p;
+    r->crashed=1;
+    mScriptContextTriggerCallback(r->script,"crashed");
+}
+static int exists(const char *p) { return access(p,F_OK)==0; }
+static int number(const char *s,int lo,int hi) {
+    char *end=NULL; long n=strtol(s,&end,10);
+    return *s && end && !*end && n>=lo && n<=hi ? (int)n : -1;
+}
+int main(int argc,char **argv) {
+    if(argc==2 && !strcmp(argv[1],"--version")) {
+        printf("PT1 headless mGBA 0.10.5 source %s\n",PT1_MGBA_COMMIT); return 0;
+    }
+    if(argc!=4) {
+        fprintf(stderr,"usage: pt1-headless disposable-basename.gba boot-frames replay-frame-budget\n");return 2;
+    }
+    int boot=number(argv[2],0,1200), budget=number(argv[3],1,36000);
+    if(boot<0 || budget<0 || strncmp(argv[1],"pt1-",4) || strlen(argv[1])!=40 ||
+       strchr(argv[1],'/') || strcmp(argv[1]+36,".gba") ||
+       !exists("run.lua") || exists("inputs.csv") || exists("result.txt")) {
+        fprintf(stderr,"invalid or already used prepared run\n");return 2;
+    }
+    signal(SIGINT,interrupt);signal(SIGTERM,interrupt);
+    int rc=3, initialized=0, configured=0, attached=0, scripting=0, engine_initialized=0;
+    struct mCore *core=mCoreCreate(mPLATFORM_GBA);
+    struct mScriptContext ctx;
+    struct Runner r={&ctx,0};
+    static color_t pixels[240*160];
+    if(!core || !core->init(core)) goto done;
+    initialized=1;
+    mCoreInitConfig(core,"custodian-pt1");
+    configured=1;
+    core->setVideoBuffer(core,pixels,240);
+    if(!mCoreLoadFile(core,argv[1])) { fprintf(stderr,"ROM load failed\n");goto done; }
+    /* No persistent save backing for this first adapter slice. */
+    core->reset(core);
+    for(int i=0;i<boot && !stopped;i++) core->runFrame(core);
+    if(stopped) {rc=5;goto done;}
+    if(mSCRIPT_ENGINE_LUA->init) mSCRIPT_ENGINE_LUA->init(mSCRIPT_ENGINE_LUA);
+    engine_initialized=1;
+    mScriptContextInit(&ctx); scripting=1;
+    struct mScriptEngineContext *lua=mScriptContextRegisterEngine(&ctx,mSCRIPT_ENGINE_LUA);
+    if(!lua) {fprintf(stderr,"Lua engine unavailable\n");goto done;}
+    mScriptContextAttachStdlib(&ctx);
+    mScriptContextAttachLogger(&ctx,NULL);
+    mScriptContextAttachCore(&ctx,core);attached=1;
+    struct mCoreCallbacks cb={0};
+    cb.context=&r;cb.videoFrameEnded=frame_end;cb.keysRead=keys_read;cb.coreCrashed=crash;
+    core->addCoreCallbacks(core,&cb);
+    if(!mScriptContextLoadFile(&ctx,"run.lua") || !lua->run(lua)) {
+        fprintf(stderr,"Lua load/run failed: %s\n",lua->getError(lua)?lua->getError(lua):"unknown");goto done;
+    }
+    if(!exists("inputs.csv")) {fprintf(stderr,"Lua refused replay\n");goto done;}
+    for(int i=0;i<budget && !stopped && !r.crashed && !exists("result.txt");i++) {
+        core->runFrame(core);
+    }
+    if(stopped || !exists("result.txt")) {
+        fprintf(stderr,"interrupted or exhausted frame budget\n");rc=5;goto done;
+    }
+    FILE *f=fopen("result.txt","r");
+    char line[64]={0};
+    if(f) {fgets(line,sizeof line,f);fclose(f);}
+    rc=(!r.crashed && !strcmp(line,"REPLAY_COMPLETE\n"))?0:4;
+done:
+    if(initialized) {
+        core->setKeys(core,0);
+        if(attached) {
+            mScriptContextTriggerCallback(&ctx,"stop");
+            core->clearCoreCallbacks(core);
+            mScriptContextDetachCore(&ctx);
+        }
+    }
+    if(scripting) mScriptContextDeinit(&ctx);
+    if(engine_initialized && mSCRIPT_ENGINE_LUA->deinit) mSCRIPT_ENGINE_LUA->deinit(mSCRIPT_ENGINE_LUA);
+    if(configured) mCoreConfigDeinit(&core->config);
+    if(initialized) core->deinit(core);
+    fprintf(stderr,"PT1 headless exit %d\n",rc);
+    return rc;
+}
