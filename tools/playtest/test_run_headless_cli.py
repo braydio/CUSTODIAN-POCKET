@@ -28,7 +28,7 @@ class LauncherCLITests(unittest.TestCase):
         self.assertEqual(rc,0)
         self.assertEqual(kw,dict(boot=180,budget=None,wall=180,stall=10,
                                  cancel_after=None,flash=False,resume_from=None,
-                                 suspend_after=None))
+                                 suspend_after=None,observe=False))
 
     def test_blank_and_cold_copy(self):
         rc,kw=self.invoke(["--flash-fixture"])
@@ -56,6 +56,12 @@ class LauncherCLITests(unittest.TestCase):
         self.assertEqual(rc,1)
         self.assertEqual((kw["boot"],kw["budget"],kw["wall"],kw["cancel_after"]),(90,90,20,30))
         self.assertIsNone(kw["suspend_after"])
+
+    def test_telemetry_forwarding(self):
+        rc,kw=self.invoke(["--telemetry"])
+        self.assertEqual(rc,0)
+        self.assertTrue(kw["observe"])
+        self.assertFalse(kw["flash"])
 
     def test_subprocess_refuses_missing_runner_cleanly(self):
         # Execute the actual script (not a mocked main); no emulator or ROM needed.
