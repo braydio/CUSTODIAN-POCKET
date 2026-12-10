@@ -46,7 +46,8 @@ def install(run,manifest):
         lines.append("    local v%d=emu:read32(0x%08x)"%(i,f["address"]))
         if f["encoding"]=="i32le":
             lines.append("    if v%d>=2147483648 then v%d=v%d-4294967296 end"%(i,i,i))
-        lines.append("    row[#row+1]=string.format(\"%d\",v%d)"%i)
+        # Python expands only the variable index; Lua owns its %d placeholder.
+        lines.append(f'    row[#row+1]=string.format("%d",v{i})')
     lines.extend(['    assert(f:write(table.concat(row,",").."\\n"))',
                   '    assert(f:close())','end',HOOK.rstrip(),'    observe_checkpoint(name)'])
     engine=base.replace(HOOK,"\n".join(lines)+"\n",1)
