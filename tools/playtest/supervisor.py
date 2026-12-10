@@ -17,7 +17,7 @@ import time
 PROGRESS = re.compile(rb"PT1_PROGRESS (boot|replay) ([0-9]{1,6})")
 
 def supervise(argv, cwd, env, *, boot, budget, wall=180.0, stall=10.0,
-              grace=2.0, cap=65536, cancel_after=None):
+              grace=2.0, cap=65536, cancel_after=None, suspend_after=None):
     if os.name!="posix":
         raise ValueError("POSIX process groups required")
     if not all(math.isfinite(v) and v>0 for v in (wall,stall,grace)) or cap<1:
@@ -35,6 +35,7 @@ def supervise(argv, cwd, env, *, boot, budget, wall=180.0, stall=10.0,
     stop_at=None
     kill_at=None
     cancelled=False
+    suspended=False
     old={}
     def request_cancel(signum, unused):
         nonlocal cancelled
@@ -57,7 +58,7 @@ def supervise(argv, cwd, env, *, boot, budget, wall=180.0, stall=10.0,
             stop_at=time.monotonic()
             send(signal.SIGTERM)
     def line(raw):
-        nonlocal phase,frame,count,last,cleanup
+        nonlocal phase,frame,count,last,cleanup,suspended
         raw=raw.rstrip(b"\r")
         if raw==b"PT1_CLEANUP complete":
             cleanup=True
@@ -83,6 +84,9 @@ def supervise(argv, cwd, env, *, boot, budget, wall=180.0, stall=10.0,
         last=time.monotonic()
         if cancel_after is not None and q=="replay" and n>=cancel_after:
             stop("CANCEL_REQUESTED")
+        if suspend_after is not None and q=="replay" and n>=suspend_after and not suspended and reason is None:
+            suspended=True
+            send(signal.SIGSTOP)
     try:
         try:
             p=subprocess.Popen(argv,cwd=cwd,env=env,stdin=subprocess.DEVNULL,
