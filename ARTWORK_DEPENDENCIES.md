@@ -1,6 +1,6 @@
 # Artwork dependencies — CUSTODIAN: Outpost
 
-**Canonical cross-thread handoff | Gameplay baseline: RC35F | Updated 2026-12-10**
+**Canonical cross-thread handoff | Gameplay baseline: RC35F.1 | Updated 2026-12-10**
 
 This is the live artwork request queue for the gameplay and artwork development threads. Feature development proceeds independently of artwork production; provisional sprites are permitted until approved replacements are integrated. The previous alternating-turn cadence is superseded by the two parallel threads. The detailed art-series specifications remain in force.
 
@@ -21,6 +21,8 @@ RC35D.1 clarity pass is UI/read-only diagnostics only; no new model, sprite, por
 RC35E adds Servo Greaves using the existing Operator appearance and an independent ranged target UI bracket. No new model or sprite required to test the equipment effect; distinct wearable greaves and weapon-bearing poses remain future art follow-up, subject to native scale/anchor and pose review. No changes to existing approval statuses, CIN-001 or building contracts. [Release](releases/rc35e/RELEASE.md).
 
 RC35F standing manufacturing and sector stock target reuse current structures and UI; no new model contracts. [Release](releases/rc35f/RELEASE.md). RC35F.1 Quest Book planned UI/achievement icons only as needed; preserve all artwork approvals and cinematic scope.
+
+RC35F.1 Quest Book uses existing UI typography and no new model or sprite contracts. [Release](releases/rc35f1/RELEASE.md). Preserve existing artwork approvals and CIN-001.
 
 ## Active asset requests
 
