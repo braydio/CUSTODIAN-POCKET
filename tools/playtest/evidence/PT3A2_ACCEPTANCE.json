@@ -75,7 +75,7 @@
     }
   },
   "final_screenshot_sha256": "16475bb4c80eb8428492e73ec7e63488c952595216157e86d3748e1b5c7b5a02",
-  "decisions_sha256": "049a390145cd29c5cb12b5e894f9f36b9b63460a2ea5e7a6c5356ba7a82b8",
+  "decisions_sha256": "049a390145cd29c5cb12b5e894f9f36b9b63460a2ea5e7a6ab6c5356ba7a82b8",
   "report_sha256": "f9c05f1e94ff386ea33baebd9ebea297e80fb83b8680d966cd78321fe1e56dee",
   "scope": "Accepted world-entry seed and fixed-route harvest/solar construction with new 60-frame neutral suffix. No general planning, held-out layout, per-cell proof, general policy isolation, balance, FPS/audio or persistence.",
   "next": "PT3A.3 paced powered extractor from accepted solar bootstrap"
