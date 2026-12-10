@@ -1,5 +1,40 @@
 # PT1.3 — RC35E intake and PT2A read-only telemetry pilot
 
+## Protocol-2 transport correction (2026-12-10; supersedes previous runner-reuse instruction)
+Owner reports the 44-test gate passed, both exact RC35E artifacts verified, but cinematic run stopped at 211/480 frames with PROTOCOL_ERROR, SIGTERM, native exit 6, cleanup marker and reaped child. The reported attachment PT1_3-intro-failure.zip was not accessible to the orchestrator; reattach it for independent review. See [failure record](evidence/PT1_3_INTRO_PROTOCOL_FAILURE.json). Confirmed source design merged native stderr heartbeat records with mGBA stdout/stderr diagnostics; mixed DMA logging is a plausible explanation, not a verified exact line. Fix is a separate inherited POSIX pipe (PT1_PROTOCOL_FD), one bounded native write per record, independent strict validation and evidence field process.protocol_output. Diagnostic stdout/stderr remain captured in process.output and retain 64KiB cap; protocol capture capped at 128KiB. No relaxed frame checks, log suppression, timeout increase or gameplay changes. Protocol version 2 required by launcher; v1 rejected. Three added tests cover interleaved diagnostics/fake heartbeat, log-only fake completion, truncated records; synthetic timeouts widened only to avoid startup false negatives and now assert intended fault heartbeat. All 12 affected supervisor tests passed (12.700s) in isolated Git-blob-matched harness with launcher disposition extracted; not full suite/native validation. Expected full local tests: 47. The accepted upstream commit and ROM remain unchanged; native adapter must be rebuilt.
+
+From isolated checkout, fast-forward and run the full 47-test suite. Preserve accepted v1 runner and build using a new unused directory:
+```sh
+git status --short
+git fetch origin playtesting
+git merge --ff-only origin/playtesting
+git rev-parse HEAD
+python3 -m unittest discover -s tools/playtest -v
+SRC="$HOME/Projects/mgba-pt1-0.10.5"
+BUILD="$HOME/Projects/mgba-pt1-protocol2-build"
+git -C "$SRC" rev-parse HEAD
+git -C "$SRC" status --short
+cmake -S tools/playtest/headless -B "$BUILD" -DMGBA_SOURCE="$SRC" -DCMAKE_BUILD_TYPE=Release -DCMAKE_POLICY_VERSION_MINIMUM=3.5
+cmake --build "$BUILD" --target pt1-headless -j2
+RUNNER="$BUILD/pt1-headless"
+"$RUNNER" --version
+sha256sum "$RUNNER"
+ldd "$RUNNER"
+find "$BUILD" -type f -name 'libmgba.so*' -exec sha256sum {} +
+```
+Version must be `PT1 headless mGBA 0.10.5 source 26b7884bc25a5933960f3cdcd98bac1ae14d42e2 protocol 2`. Record new runner/core hashes; do not require previous binary fingerprints. Stop on build/test failure. Revalidate the existing historical control before resuming the cinematic gate:
+```sh
+ROM34="$HOME/Downloads/CUSTODIAN-GBA-v1.0.0-rc34c3.gba"
+VAL34=tools/playtest/baselines/rc34c3.validation.json
+SMOKE34=tools/playtest/scenarios/rc34c3-gameplay-smoke.json
+python3 tools/playtest/run_headless.py --runner "$RUNNER" --rom "$ROM34" --validation "$VAL34" --scenario "$SMOKE34"
+echo "control exit=$?"
+python3 tools/playtest/run_headless.py --runner "$RUNNER" --rom "$ROM34" --validation "$VAL34" --scenario "$SMOKE34" --budget 30
+echo "budget exit=$?"
+```
+Expect historical control COMPLETED, 611 frames/13 PNGs/29 heartbeats, no signals, cleanup/reaped, matching all 13 prior no-save hashes; short budget FRAME_BUDGET_EXHAUSTED, child exit 5/wrapper 1, 30 frames, cleanup/reaped. Both protocol_version=2; all progress and cleanup records in protocol_output, not interpreted from output. If either gate fails, preserve logs. Then resume original RC35E cinematic with the new RUNNER (180 boot/480 replay frames, 24 heartbeats, 4 PNGs; final title screen). Original control/A/B and semantic/noninterference gates unchanged. No native RC35E acceptance until evidence. Return historical transport regression evidence as well as original PT1.3 packet; include raw process.protocol_output and output in runner reports. If the original mixed-stream failure ZIP becomes available, attach it alongside new packet. Do not rerun failed gate with altered evidence or weakened checks.
+
+
 ## Generator hotfix (2026-12-10)
 Original handoff d841887 failed at the offline gate: 39/43 passed, four errors from Python consuming Lua's integer format placeholder. See [verified failure record](evidence/PT1_3_INITIAL_FAILURE.json). Fix uses an f-string only for the variable index and adds a seventh telemetry test checking every emitted format expression and memory-read address. Orchestrator ran all seven telemetry tests using exact Git-blob-matched sources and schema with a minimal pt1 HERE/sha shim; also executed generated replay via Lua 5.4 mock emulator API (32 scalar reads, two aligned rows, normal completion). Not a full-suite or native mGBA result. Fetch corrected branch, run all 44 tests, then resume original RC35E intake gates below. Native runner, core, ROM, memory map, scenario and acceptance criteria unchanged.
 
@@ -23,20 +58,20 @@ git merge --ff-only origin/playtesting
 git rev-parse HEAD
 python3 -m unittest discover -s tools/playtest -v
 ```
-Expected 44 tests (36 prior + 1 CLI + 7 telemetry). The seven telemetry tests passed in an isolated shim-backed harness; the full suite remains to be run locally. Stop on failure. No native rebuild required if runner/core match accepted hashes:
+Expected 47 tests (44 prior + 3 protocol regression tests). Follow protocol-2 rebuild and historical control instructions above before current-release runs. Stop on failure. Set the new runner path:
 ```sh
-RUNNER="$HOME/Projects/mgba-pt1-build/pt1-headless"
+RUNNER="$HOME/Projects/mgba-pt1-protocol2-build/pt1-headless"
 "$RUNNER" --version
 sha256sum "$RUNNER"
 ldd "$RUNNER"
-find "$HOME/Projects/mgba-pt1-build" -type f -name 'libmgba.so*' -exec sha256sum {} +
+find "$HOME/Projects/mgba-pt1-protocol2-build" -type f -name 'libmgba.so*' -exec sha256sum {} +
 ROM="$HOME/Downloads/CUSTODIAN-GBA-v1.0.0-rc35e.gba"
 VAL=tools/playtest/baselines/rc35e.validation.json
 SMOKE=tools/playtest/scenarios/rc35e-gameplay-smoke.json
 INTRO=tools/playtest/scenarios/rc35e-fracture-observe.json
 sha256sum "$ROM"
 ```
-Runner expected 88c47c3e57e96caa8ef36455ffadfb1164c4961b1a10a93eda269bf8ab14a205, core expected 816fba6b648c710b941035b784ce5fa7dd58016527538e29eba822d37d241a83. ROM exact hash above. If missing, use verified artifact download from orchestration chat. Stop on mismatch; no silent substitute. Keep independent no-save runtime.
+Runner must report protocol 2 with the exact pinned upstream source commit; record its new binary and linked-core fingerprints. ROM exact hash above. If missing, use verified artifact download from orchestration chat. Stop on mismatch; no silent substitute. Keep independent no-save runtime.
 
 1. Cinematic sample (no telemetry; no changes to gameplay):
 ```sh
@@ -86,4 +121,4 @@ sha256sum "$ROM"
 Strict comparator expected MATCHED_BOUNDARIES only for A vs B. C vs A/B intentionally differ in engine hash; compare screenshots/inputs separately as instrumentation noninterference check. Exact byte equality of sampled scalars is expected between A/B with fixed boot, not proof of whole-state equality. Source reset predicts title mode=0, px=504, py=1544, hp=100, stamina=100, inventory 8 scrap/8 stone/0 metal/0 components, tick=0, world_clock=0. At confirmation expect mode=0/menu_confirm=1; after wait_for_world expect mode=1, tick and world_clock advancing during play. Check x/y movement, dir, attack_kind, locomotion, stamina against captures and preceding actions (collision can limit displacement; held-B checkpoint may be in recovery depending cadence). Report actual values; no invented speed thresholds. If out-of-range, mismatch, or absent observations stop and preserve evidence; don't edit addresses or logs to pass.
 
 ## Return and next step
-Return HEAD, 44-test transcript, runner/core/ROM hashes, intro/control/A/B manifests/environment/inputs/result/reports/runner-reports/raw PNGs; A/B telemetry.csv and telemetry-report.json; strict comparison and scalar trace comparison output/exit; cross-engine screenshot/input comparison; visual title/intro/world assessment and source-vs-observed reset/movement/attack findings. Use allowlist; no ROM, save, ELF, generated Lua, BIOS, executable or runtime directories in evidence; redact local paths. Include archive SHA. If a gate fails, stop and return first failure. PT1.3 accepted only after current ROM actually reaches gameplay, historical control remains preserved, repeatability and instrumentation noninterference established. PT2A pilot acceptance limited to version-bound checkpoint scalars validated against source and observations. Next PT2A/B: expand observation contract to periodic sampling, events, inventory/power/target/raid information and fair perception separation; live state-driven control still deferred until semantic validation. Keep current gameplay development nonblocking.
+Return HEAD, 47-test transcript, runner/core/ROM hashes, intro/control/A/B manifests/environment/inputs/result/reports/runner-reports/raw PNGs; A/B telemetry.csv and telemetry-report.json; strict comparison and scalar trace comparison output/exit; cross-engine screenshot/input comparison; visual title/intro/world assessment and source-vs-observed reset/movement/attack findings. Use allowlist; no ROM, save, ELF, generated Lua, BIOS, executable or runtime directories in evidence; redact local paths. Include archive SHA. If a gate fails, stop and return first failure. PT1.3 accepted only after current ROM actually reaches gameplay, historical control remains preserved, repeatability and instrumentation noninterference established. PT2A pilot acceptance limited to version-bound checkpoint scalars validated against source and observations. Next PT2A/B: expand observation contract to periodic sampling, events, inventory/power/target/raid information and fair perception separation; live state-driven control still deferred until semantic validation. Keep current gameplay development nonblocking.
