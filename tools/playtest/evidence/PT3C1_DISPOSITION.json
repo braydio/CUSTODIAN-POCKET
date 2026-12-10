@@ -1,0 +1,87 @@
+{
+  "milestone": "PT3C.1",
+  "status": "OWNER_REPORTED_PASS_INDEPENDENT_ARCHIVE_AUDIT_PENDING",
+  "execution_head": "9b63c98fdb5947009f112af4cfb6ad50ee8ff3d7",
+  "source_blobs": {
+    "implementation": "c95186b5c16753d001306e5ef763e4178c101ae6",
+    "tests": "02a74d50e0423dc6482203dec3176bdf88e3a82a",
+    "handoff": "323acb9b5ffb87b366833e28bc344cf494b9196a"
+  },
+  "archive_sha256": "6ca0ec9d59997e66b49898bd386aa7e183b223a0d815c883f617f0dc26b2f0f7",
+  "archive_members": 204,
+  "reported": {
+    "tests": "216/216",
+    "preflight": "INDUSTRIAL_PROBE_PREFLIGHT_VALID",
+    "lineage": "PT3A8_LINEAGE_VERIFIED",
+    "combined": "INDUSTRIAL_PROBE_EVIDENCE_MATCHED",
+    "capacity": {
+      "status": "INDUSTRIAL_PROBE_EVIDENCE_VALID",
+      "finding": "CAPACITY_STABLE_600_PLUS_FRAMES",
+      "frames": 7800,
+      "observations": 7801,
+      "checkpoints": 95,
+      "heartbeats": 284,
+      "prefix_frames": 3600,
+      "scenario_sha256": "fb30135c5961f68ef8d2ef4903f2f8d3dc403a51edb4cae03e4781e0c1b976cb",
+      "start_stock": 6,
+      "max_stock": 20,
+      "first_full_frame": 6218,
+      "stable_full_observations": 1583,
+      "decrease": false,
+      "disruption": false,
+      "overflow": false,
+      "video_sha256": "9f830a8e37d8617dc02370098a078cd25142377413fa9dccb68ed79960c6190c"
+    },
+    "factory": {
+      "status": "INDUSTRIAL_PROBE_EVIDENCE_VALID",
+      "frames": 1242,
+      "observations": 1243,
+      "checkpoints": 60,
+      "heartbeats": 66,
+      "prefix_frames": 990,
+      "scenario_sha256": null,
+      "scenario_hash_status": "Owner supplied incomplete prefix; exact value pending",
+      "reviewed_views": 8,
+      "visible_entries": [
+        {
+          "name": "Storage",
+          "display": "20 items; Ready; 3 scrap/2 stone"
+        },
+        {
+          "name": "Metal Fabricator",
+          "display": "2 scrap/1 metal; 3 W; Need materials"
+        },
+        {
+          "name": "Electronics Fab",
+          "display": "1 scrap+2 metal; makes 1 elec; Need materials"
+        },
+        {
+          "name": "Refinery",
+          "display": "3 scrap to 2 metal; 4 W; Research tier 2"
+        },
+        {
+          "name": "Heavy Factory",
+          "display": "2 scrap+3 metal; uses 2 electronics/5 W; Research tier 2"
+        },
+        {
+          "name": "Regional Depot",
+          "display": "60 shared items; Regional storage; Research tier 2"
+        }
+      ],
+      "video_sha256": "bb5a77adf64d70bfd1dcd599fb8486b56a88d95ebe9065b2c84d8bd1717291b0",
+      "construction_attempted": false
+    },
+    "rom_unchanged": true,
+    "checkout_clean": true,
+    "display_variables_unset": true,
+    "full_video_decode": true
+  },
+  "limitations": [
+    "Evidence archive and videos not independently accessible.",
+    "Factory scenario hash incomplete; no full digest recorded until supplied.",
+    "Reported catalogue observations do not establish whether all quantities are construction prices or production inputs; preserve literal labels and verify against exact RC35E source or screenshots before scripting fabrication.",
+    "Upstream cargo sampled, not exact conservation or causal backpressure.",
+    "No manufacturing execution or new release acceptance."
+  ],
+  "next": "PT3C.2 natural metal manufacturing; resolve bootstrap metal source, exact menu placement sequence, and power budget before committing a manufacturing success oracle."
+}
