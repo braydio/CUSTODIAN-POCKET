@@ -72,7 +72,9 @@ class TileTests(unittest.TestCase):
             if tile=="south":r["south_belt_item"]=1
             step(label+"_release",0)
         c.update(stone=1,mode=1,power_gen=4,power_used=2,power_demand=2,active_count=5)
-        r["extractor_power"]=2;r["storage_machine_in"]=3
+        r["extractor_power"]=2
+        step("leave_belt_build_release",0)
+        r["storage_machine_in"]=3
         step("observe_transfer",0)
         return rows,scalar,steps
 
@@ -88,6 +90,16 @@ class TileTests(unittest.TestCase):
         r,c,s=self.fixture()
         r[-1]["west_building"]=0
         with self.assertRaisesRegex(ValueError,"anchor not retained"):
+            t.evaluate(r,c,s)
+
+    def test_idle_stock_and_inventory_invariants(self):
+        r,c,s=self.fixture()
+        r[-2]["storage_machine_in"]=r[-1]["storage_machine_in"]
+        with self.assertRaisesRegex(ValueError,"no additional delivery"):
+            t.evaluate(r,c,s)
+        r,c,s=self.fixture()
+        c[-2]["scrap"]=3
+        with self.assertRaisesRegex(ValueError,"inventory/mode changed during idle"):
             t.evaluate(r,c,s)
 
     def test_alignment_and_no_delivery_refused(self):
