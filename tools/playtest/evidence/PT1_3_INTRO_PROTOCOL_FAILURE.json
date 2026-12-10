@@ -25,9 +25,24 @@
     "archive_name": "PT1_3-intro-failure.zip",
     "archive_sha256": "8055e6c21dd514be00537ca312a86c1c7e7f8260d5d949b2d9a07139cf2655b4"
   },
-  "archive_review": "NOT_ACCESSIBLE; archive not mounted or found in conversation/library search. Exact line and hash not independently verified. Reattach for review.",
+  "archive_review": {
+    "status": "INDEPENDENTLY_VERIFIED",
+    "sha256": "8055e6c21dd514be00537ca312a86c1c7e7f8260d5d949b2d9a07139cf2655b4",
+    "zip_crc": "pass",
+    "entries": 10,
+    "trace_rows": 211,
+    "first_emulator_frame": 180,
+    "last_emulator_frame": 390,
+    "all_rows_match_manifest": true,
+    "pngs_decoded_and_hash_verified": 2,
+    "diagnostic_bytes": 5223,
+    "last_accepted_heartbeat": 150,
+    "accepted_heartbeat_count": 13,
+    "exact_corruption": "GBA DMA: Starting DMA 3 0x08CC941C -> 0x06000000 (8400:25PT1_PROGRESS replay 180\nPT1_PROGRESS replay 210\nPT1_PROGRESS replay 211\ninterrupted\nPT1_CLEANUP complete\nPT1 headless exit 6\n80)",
+    "result": "ERROR / 211 / emulator stopped"
+  },
   "confirmed_source_issue": "v1 native records go to stderr while supervisor merges stdout/stderr, allowing ordinary diagnostic bytes to corrupt line framing or masquerade as control records",
-  "diagnosis": "transport contamination is consistent with owner report; exact incident not proven without archive",
+  "diagnosis": "Confirmed from raw bounded output: merged diagnostic line swallowed replay heartbeat 180; next standalone heartbeat 210 exceeded the maximum 30-frame advance from last accepted heartbeat 150, causing PROTOCOL_ERROR and supervisor SIGTERM. No observed native crash. Protocol 2 directly isolates these streams; native retest pending.",
   "correction": "Protocol 2 dedicated inherited POSIX pipe; single native write per record, strict validation independent of bounded merged stdout/stderr, separate protocol_output field; reject v1 binary; production limits unchanged.",
   "orchestrator_test": {
     "scope": "isolated exact Git-blob-matched supervisor.py and test_supervisor.py with copied disposition function from launcher",
@@ -41,5 +56,5 @@
     "full_suite": "NOT_RUN"
   },
   "control_and_telemetry": "NOT_RUN",
-  "next": "Fetch protocol-2 correction; run 47 offline tests; rebuild pinned native adapter (preserve previous binary/build); execute historical no-save smoke and short-budget regression, then RC35E cinematic and original PT1.3 gates if successful."
+  "next": "Existing protocol-2 handoff 17f8e9b9a0fea1e0646669829059ec25cb014a2d remains valid; no additional code changes or test requirements. Follow 47-test, rebuild, historical no-save/budget and RC35E cinematic gates."
 }
