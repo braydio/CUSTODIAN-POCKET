@@ -1,0 +1,44 @@
+{
+  "release": "RC35F",
+  "parent_sha256": "d10524754599d896e618ad85a40118bb1e01963b57a7711c85736c4a651fd51e",
+  "source_sha256": "f9cece97cbbc5916804a6e80421489aa59406ecdd43bac181bf708ecc2726707",
+  "rom_sha256": "faefa33fcb1a9738376253706aaf786d78212c141653bcec97169c0308274780",
+  "rom_bytes": 16777216,
+  "save_version": 40,
+  "ewram_bytes": 250668,
+  "iwram_code_bytes": 21624,
+  "iwram_bss_bytes": 2332,
+  "passed": [
+    "ARM packed build/header",
+    "RC35F focused repeat orders, resource conservation, sector target admission and v40/v39 save fixture",
+    "Fracture asset/timing/skip",
+    "ZIP CRC and exact delta reconstruction"
+  ],
+  "pending": [
+    "native emulator boot/audio/controls and save",
+    "full inherited regression",
+    "natural campaign balance",
+    "clean archive rebuild",
+    "broader industrial alerts, logistics and fleet scope"
+  ],
+  "delta_sha256": "16e02d8a5745edecca760ac340d63ec55a7c48392396fdd0a2c94c0398002228",
+  "changed_files": [
+    "build.py",
+    "courier.h",
+    "game.c",
+    "test_rc35c.py",
+    "ui_rc4.h",
+    "test_fracture.py",
+    "military_rc22.h",
+    "military_ui_rc22.h",
+    "persistence.h",
+    "release_version.h",
+    "test_rc34c.py",
+    "test_rc35d.py",
+    "FIELD_MANUAL.md",
+    "test_rc35d1.py",
+    "test_rc35e.py",
+    "test_rc35f.py",
+    "RC35F_RELEASE.md"
+  ]
+}
