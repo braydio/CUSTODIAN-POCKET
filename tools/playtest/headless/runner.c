@@ -1,4 +1,4 @@
-/* PT1.2B.2A: local, bounded mGBA 0.10.5 core adapter.
+/* PT1.2B.2B: local, bounded mGBA 0.10.5 core adapter.
  * Uses only the generated PT1 replay Lua; invoke via run_headless.py.
  * No memory writes, cheats, savestates, network or external BIOS.
  */
@@ -7,6 +7,9 @@
 #include <mgba/internal/script/lua.h>
 #include <mgba/script/context.h>
 #include <mgba/core/log.h>
+#include <mgba/internal/gba/gba.h>
+#include <mgba/internal/gba/savedata.h>
+#include <sys/stat.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -42,14 +45,20 @@ int main(int argc,char **argv) {
     if(argc==2 && !strcmp(argv[1],"--version")) {
         printf("PT1 headless mGBA 0.10.5 source %s\n",PT1_MGBA_COMMIT); return 0;
     }
-    if(argc!=4) {
-        fprintf(stderr,"usage: pt1-headless disposable-basename.gba boot-frames replay-frame-budget\n");return 2;
+    int flash=argc==5 && !strcmp(argv[4],"--flash-fixture");
+    if(argc!=4 && !flash) {
+        fprintf(stderr,"usage: pt1-headless disposable-basename.gba boot-frames replay-frame-budget [--flash-fixture]\n");return 2;
     }
     int boot=number(argv[2],0,1200), budget=number(argv[3],1,36000);
     if(boot<0 || budget<0 || strncmp(argv[1],"pt1-",4) || strlen(argv[1])!=40 ||
        strchr(argv[1],'/') || strcmp(argv[1]+36,".gba") ||
        !exists("run.lua") || exists("inputs.csv") || exists("result.txt")) {
         fprintf(stderr,"invalid or already used prepared run\n");return 2;
+    }
+    struct stat sb;
+    if(flash && (lstat("fixture.sav",&sb) || !S_ISREG(sb.st_mode) ||
+                 sb.st_nlink!=1 || sb.st_size!=131072)) {
+        fprintf(stderr,"invalid isolated flash fixture\n");return 2;
     }
     signal(SIGINT,interrupt);signal(SIGTERM,interrupt);
     int rc=3, initialized=0, configured=0, attached=0, scripting=0, engine_initialized=0;
@@ -63,8 +72,22 @@ int main(int argc,char **argv) {
     configured=1;
     core->setVideoBuffer(core,pixels,240);
     if(!mCoreLoadFile(core,argv[1])) { fprintf(stderr,"ROM load failed\n");goto done; }
-    /* No persistent save backing for this first adapter slice. */
+    /* Explicit cartridge hardware configuration; no gameplay memory writes.
+     * Only the fixed run-local file is accepted. Default path unchanged. */
+    if(flash && !mCoreLoadSaveFile(core,"fixture.sav",false)) {
+        fprintf(stderr,"flash backing load failed\n");goto done;
+    }
     core->reset(core);
+    if(flash) {
+        struct GBA *gba=core->board;
+        GBASavedataForceType(&gba->memory.savedata,SAVEDATA_FLASH1M);
+        if(gba->memory.savedata.type!=SAVEDATA_FLASH1M ||
+           !gba->memory.savedata.data || !gba->memory.savedata.vf ||
+           GBASavedataSize(&gba->memory.savedata)!=131072) {
+            fprintf(stderr,"flash geometry initialization failed\n");goto done;
+        }
+        fprintf(stderr,"PT1_FLASH1M ready\n");fflush(stderr);
+    }
     progress("boot",0);
     for(int i=0;i<boot && !stopped;i++) {
         core->runFrame(core);
