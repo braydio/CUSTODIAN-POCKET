@@ -30,7 +30,7 @@ def disposition(process,report,frames,source_unchanged):
     return "COMPLETED"
 
 def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
-            wall=180.0, stall=10.0, cancel_after=None, flash=False, resume_from=None, suspend_after=None, observe=False, per_frame=False):
+            wall=180.0, stall=10.0, cancel_after=None, flash=False, resume_from=None, suspend_after=None, observe=False, per_frame=False, infrastructure=False):
     runner=runner.resolve(strict=True)
     if not runner.is_file() or not os.access(runner,os.X_OK):
         raise ValueError("runner must be an executable built from headless/CMakeLists.txt")
@@ -40,6 +40,8 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
         raise ValueError("invalid wall/stall time limit")
     if suspend_after is not None and cancel_after is not None:
         raise ValueError("choose one fault diagnostic")
+    if infrastructure and not (observe and per_frame):
+        raise ValueError("--infrastructure-telemetry requires --telemetry --frame-telemetry")
     if per_frame and not observe:
         raise ValueError("--frame-telemetry requires --telemetry")
     if observe and flash:
@@ -57,7 +59,7 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
         raise ValueError("suspension threshold must precede replay completion and be within budget")
     fixture=prepare_fixture(run,manifest,resume_from) if flash else None
     if observe:
-        telemetry.install(run,manifest,per_frame=per_frame)
+        telemetry.install(run,manifest,per_frame=per_frame,infrastructure=infrastructure)
     # Never use inherited home/config or graphical session. This is isolation,
     # not an OS security sandbox. Only use the trusted adapter built locally.
     dirs={k:run/".runtime"/v for k,v in {"HOME":"home","XDG_CONFIG_HOME":"config",
@@ -138,13 +140,14 @@ def main():
     p.add_argument("--suspend-after-frames",type=int,help="diagnostic: SIGSTOP own runner at qualifying replay heartbeat; watchdog must terminate")
     p.add_argument("--telemetry",action="store_true",help="read-only RC35E diagnostic checkpoint scalars")
     p.add_argument("--frame-telemetry",action="store_true",help="sample every replay frame, up to 4096 frames; requires --telemetry")
+    p.add_argument("--infrastructure-telemetry",action="store_true",help="opt-in exact RC35E infrastructure scalars; requires dense telemetry")
     a=p.parse_args()
     try:
         r=execute(a.runner,a.rom,a.validation,a.scenario,a.output,
                   boot=a.boot_frames,budget=a.budget,wall=a.wall_seconds,
                   stall=a.stall_seconds,cancel_after=a.cancel_after_frames,
                   flash=a.flash_fixture,resume_from=a.resume_from,
-                  suspend_after=a.suspend_after_frames,observe=a.telemetry,per_frame=a.frame_telemetry)
+                  suspend_after=a.suspend_after_frames,observe=a.telemetry,per_frame=a.frame_telemetry,infrastructure=a.infrastructure_telemetry)
     except (OSError,ValueError,KeyError) as exc:
         print("REFUSED: "+str(exc),file=sys.stderr);return 2
     print(json.dumps(r,indent=2))
