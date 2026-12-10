@@ -1,0 +1,45 @@
+{
+  "release": "RC35E",
+  "parent_sha256": "895fe05665d649b73fc041fc5c653360e873604a6cbf368d0a57a69ec9729e35",
+  "source_sha256": "d10524754599d896e618ad85a40118bb1e01963b57a7711c85736c4a651fd51e",
+  "rom_sha256": "1c4a001cb522c4e29c2fd6d3e4c14b6b1eb135b1c142b7c0357ddb952f7958d1",
+  "rom_bytes": 16777216,
+  "save_version": 39,
+  "ewram_bytes": 250668,
+  "iwram_code_bytes": 21624,
+  "iwram_bss_bytes": 2316,
+  "passed": [
+    "ARM packed build/header",
+    "RC35E focused gear, aim, ammo, salvage, v39 and v38 migration",
+    "RC35D combined arms",
+    "RC35D.1 catalogue/menu/directed path",
+    "Fracture assets/timing/skip",
+    "ZIP CRC and exact delta reconstruction"
+  ],
+  "pending": [
+    "native emulator boot, audio, combat controls, aim frame cost and save acceptance",
+    "full inherited suite",
+    "natural campaign",
+    "clean rebuild"
+  ],
+  "delta_sha256": "8d40f37a055b1a77e27dd723558f229fc81fc26e8dc3402230a4f837a947944f",
+  "changed_files": [
+    "build.py",
+    "combo_runtime.h",
+    "courier.h",
+    "game.c",
+    "hostile.h",
+    "hostile_render.h",
+    "test_rc35c.py",
+    "ui_rc4.h",
+    "test_fracture.py",
+    "persistence.h",
+    "release_version.h",
+    "test_rc34c.py",
+    "test_rc35d.py",
+    "FIELD_MANUAL.md",
+    "test_rc35d1.py",
+    "RC35E_RELEASE.md",
+    "test_rc35e.py"
+  ]
+}
