@@ -1,0 +1,49 @@
+{
+  "milestone": "PT2C.4",
+  "method": "single supervised native session with generated Lua decision rendezvous",
+  "new_blobs": {
+    "interactive_hook": "76317a4a8619d50dee4f747574d1c66e2a3efbbb",
+    "continuous_selection": "1a246fd115410f87d49b943db7d856b16c91fd3d",
+    "test_continuous_selection": "a08cd282159d14eb38f3e7d5ce69a724805c3762"
+  },
+  "tests": {
+    "passed": 7,
+    "seconds": 0.104,
+    "scope": "Actual isolated unittest execution; exact new Git blobs verified, existing pt1 dependency shim. Real POSIX FIFO delivery, no reader/request, incorrect boundary and bounded command choices. Full suite pending."
+  },
+  "lua_mock": {
+    "interpreter": "Lua 5.4 shared library via ctypes",
+    "scope": "Actual generated dense Lua executed with mock emulator callbacks and archive screenshots; real FIFO and real Python controller thread. Mock read32 returns zero; no native semantic acceptance. 912 frames, 913 aligned scalar labels, 43 archived PNG captures, exact accepted input CSV and decisions, STOP, neutral keys and callbacks removed."
+  },
+  "watchdog": {
+    "blob": "9e33d981430d6dc8d211f2e7d98fed5df068ad70",
+    "scope": "Actual supervisor with synthetic child blocked opening private FIFO; first short-stall test timed out before initial heartbeat; repeated with 1.5s stall and verified two initial heartbeats before STALL_TIMEOUT, SIGTERM, rc -15, reaped. Not native embedded Lua timeout validation."
+  },
+  "bounds": {
+    "boot": 660,
+    "max_frames": 972,
+    "wall": 30,
+    "stall": 10,
+    "send_deadline": 5,
+    "max_decisions": 5,
+    "max_waits": 2
+  },
+  "expected": {
+    "native_sessions_per_trial": 1,
+    "frames": 912,
+    "pngs": 43,
+    "observations": 913,
+    "heartbeats": 55,
+    "decision_frames": [
+      816,
+      864,
+      912
+    ],
+    "issued": [
+      "RIGHT",
+      "A"
+    ],
+    "waits": 0
+  },
+  "limitations": "Uses unchanged trusted runner, generated Lua, worker thread and FIFO in disposable run directory. Native embedded Lua io/os availability and production execute path untested. Parent-prefix and no-placement scalar checks are retrospective after process exit, not inputs to policy. This separate transport-specific engine is not accepted by general ingest_run; uses exact generated engine and existing pt1.report, telemetry.inspect, observe_events, protocol and selection checks directly. No OS isolation claim or autonomous campaign."
+}
