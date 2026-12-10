@@ -135,6 +135,8 @@ def check_outcome(rows,tiles):
     s.require(inv(rows[882])==(8,6) and changes==[887] and inv(rows[-1])==(3,3),"extractor debit")
     tick=next(i for i in range(888,len(rows)) if rows[i]["tick"]>rows[887]["tick"])
     s.require(tick==919,"extractor first later tick")
+    s.require(all(t["solar_building"]==11 for t in tiles[617:]),"solar anchor not retained")
+    s.require(all(t["extractor_building"]==0 for t in tiles[:887]) and all(t["extractor_building"]==12 for t in tiles[887:]),"extractor anchor transition")
     for r,t in zip(rows[tick:],tiles[tick:]):
         s.require(tuple(r[k] for k in STATS)==(2,4,2,2,0) and r["mode"]==2,"settled extractor aggregate")
         s.require((t["solar_building"],t["extractor_building"],t["extractor_power"],t["storage_building"],t["west_building"],t["south_building"])==(11,12,2,0,0,0),"calibrated anchor/power")
@@ -227,6 +229,8 @@ def raw_review(run,p,ref):
     from ingest_run import protocol
     m=json.loads((run/"manifest.json").read_text())
     f=check_plan(p,ref)
+    s.require(m["rom_sha256"]==s.ROM_SHA and m["initial_save_sha256"] is None,"ROM/save identity")
+    s.require((run/"result.txt").read_text().splitlines()==["REPLAY_COMPLETE",str(f),"adaptive extractor confirmed"],"native result")
     s.require(m["interactive_transport"]==9 and m["settle_timing"]=="short" and m["extractor_settle_timing"]==p.timing and m["tile_route_template_sha256"]==c.j.SCENARIO_SHA and m["steps"]==s.normalized(p.steps),"manifest schedule identity")
     s.require(s.sha(c.j.TILE_SCHEMA.read_bytes())==c.j.TILE_SHA,"tile schema identity")
     _,h=tile.schema_for(m,c.j.SCENARIO,c.j.TILE_SCHEMA)
@@ -324,6 +328,8 @@ def verify(parent,root,case=None):
         s.require(cmd=="STOP","missing terminal stop")
         tr,ev,im,outcome=raw_review(run,p,ref)
         obj=lambda n:json.loads((run/n).read_text())
+        rep=obj("report.json")
+        s.require(rep["status"]=="REPLAY_EVIDENCE_COMPLETE" and rep["expected_frames"]==rep["recorded_frames"]==frames(p.steps) and not rep["errors"] and rep["rom_sha256"]==s.ROM_SHA,"replay report identity")
         s.require(obj("final-scenario.json")==p.steps and obj("decisions.json")==p.log and obj("telemetry-report.json")==tr and obj("events.json")==ev and obj("report.json")["screenshots"]==im,"reconstructed reports differ")
         verdict=dict(status="ADAPTIVE_EXTRACTOR_VALID",native_session_continuous=True,timing=timing,final_frame=frames(p.steps),decisions=p.log,retrospective_outcome=outcome)
         s.require(verdict==obj("adaptive-extractor-report.json"),"native verdict differs")
