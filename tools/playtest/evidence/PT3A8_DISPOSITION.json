@@ -1,0 +1,131 @@
+{
+  "milestone": "PT3A.8",
+  "status": "NATIVE_BEHAVIOR_VERIFIED_LINEAGE_CLOSURE_PENDING",
+  "execution_head": "b05e02d274b9a516e78d73406dde151233cdc854",
+  "archive_sha256": "a56d951173639d5c299db8fd495db4ad27a7f1d251732aeae17e08d6361a81f5",
+  "archive_members": 632,
+  "indexed_payloads_verified": 631,
+  "source_blobs": {
+    "implementation": "3d305c430129d0b3b4460a7323e38a769b7d2ce5",
+    "tests": "b5ad09999bfc1532837c0e7f95f7343b46abec9a",
+    "iteration": "69e390519a33f1d2e3e33a6fe7be35298a2df4ab"
+  },
+  "archived_tests": {
+    "passed": 186,
+    "total": 186,
+    "seconds": 7.509
+  },
+  "fixture_sha256": "0a185d5f0b3bfd813c0d73c831c610766b2900b8f187a02df9a643c735b3bb5d",
+  "fixture_repeat_byte_identical": true,
+  "independent_checks": [
+    "archive integrity and all indexed SHA256 payloads",
+    "Git blob hashes",
+    "186 archived successful test lines",
+    "fixture byte equality and hash",
+    "native input schedules and masks",
+    "scalar/tile frame alignment and exact scalar report observations",
+    "366 decoded PNGs and screenshot hashes",
+    "190 ready marker/screenshot hashes",
+    "within-timing A/B evidence equality",
+    "raw debit and first subsequent tick frames",
+    "final storage monotonic 2 to 6, cargo on both belts",
+    "final extractor-online capture visually inspected"
+  ],
+  "lanes": [
+    {
+      "timing": "short",
+      "runs": 2,
+      "frames": 3600,
+      "observations": 3601,
+      "pngs": 93,
+      "markers": 49,
+      "handoff": 942,
+      "heartbeats": 144,
+      "storage": [
+        2,
+        6
+      ],
+      "belt_samples": {
+        "west": 360,
+        "south": 85
+      },
+      "debit_tick_pairs": [
+        [
+          585,
+          617
+        ],
+        [
+          887,
+          919
+        ],
+        [
+          1135,
+          1168
+        ],
+        [
+          2269,
+          2301
+        ],
+        [
+          2545,
+          2578
+        ]
+      ]
+    },
+    {
+      "timing": "late",
+      "runs": 2,
+      "frames": 3648,
+      "observations": 3649,
+      "pngs": 90,
+      "markers": 46,
+      "handoff": 990,
+      "heartbeats": 146,
+      "storage": [
+        2,
+        6
+      ],
+      "belt_samples": {
+        "west": 361,
+        "south": 91
+      },
+      "debit_tick_pairs": [
+        [
+          585,
+          617
+        ],
+        [
+          887,
+          919
+        ],
+        [
+          1183,
+          1216
+        ],
+        [
+          2319,
+          2352
+        ],
+        [
+          2596,
+          2628
+        ]
+      ]
+    }
+  ],
+  "totals": {
+    "inputs": 14496,
+    "scalar_rows": 14500,
+    "tile_rows": 14500,
+    "pngs": 366,
+    "markers": 190
+  },
+  "reported_combined_verifier": "ADAPTIVE_EXTRACTOR_INDUSTRY_VARIATION_MATCHED",
+  "limitations": [
+    "Prior PT3A.7 and PT3A.6 ZIP bytes unavailable to independent reviewer; exact parent prefix and full canonical verifier not rerun here.",
+    "Separate seed.json files omitted from packet; preserve originals and return them, not reconstructed substitutes.",
+    "Runtime hash and headless execution claims are archived host receipts, not a fresh independent measurement.",
+    "No native rerun required for evidence closure; no broader autonomy, FPS, audio, newer ROM or release acceptance claim."
+  ],
+  "next": "PT3B.1 fixed-schedule headless frame recording; independent infrastructure slice; require local offline lineage closure before new native recording."
+}
