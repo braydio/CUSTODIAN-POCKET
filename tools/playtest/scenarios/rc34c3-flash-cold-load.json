@@ -1,0 +1,19 @@
+[
+  {
+    "label": "settle_title",
+    "frames": 120,
+    "keys": []
+  },
+  {
+    "label": "continue_selected",
+    "frames": 20,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "wait_for_load",
+    "frames": 240,
+    "keys": []
+  }
+]
