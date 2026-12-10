@@ -1,4 +1,4 @@
-"""PT1.2B.2A: supervised, disposable headless replay."""
+"""PT1.2B.2B: supervised, disposable headless replay."""
 import argparse
 import json
 import math
@@ -8,6 +8,7 @@ import sys
 import pt1
 from probe_runtime import capture
 from supervisor import supervise
+from flash_fixture import prepare_fixture, inspect_fixture
 
 SOURCE_COMMIT="26b7884bc25a5933960f3cdcd98bac1ae14d42e2"
 
@@ -27,7 +28,7 @@ def disposition(process,report,frames,source_unchanged):
     return "COMPLETED"
 
 def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
-            wall=180.0, stall=10.0, cancel_after=None):
+            wall=180.0, stall=10.0, cancel_after=None, flash=False, resume_from=None):
     runner=runner.resolve(strict=True)
     if not runner.is_file() or not os.access(runner,os.X_OK):
         raise ValueError("runner must be an executable built from headless/CMakeLists.txt")
@@ -35,6 +36,8 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
         raise ValueError("invalid boot or replay frame budget")
     if not math.isfinite(wall) or not 0.1<=wall<=180 or not math.isfinite(stall) or not 0.1<=stall<=60:
         raise ValueError("invalid wall/stall time limit")
+    if resume_from is not None and not flash:
+        raise ValueError("cold copy requires --flash-fixture")
     run=pt1.prepare(rom,validation,scenario,output)
     print(run,flush=True)
     manifest=json.loads((run/"manifest.json").read_text())
@@ -42,6 +45,7 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
     budget=frames if budget is None else budget
     if cancel_after is not None and not 1<=cancel_after<=min(budget,frames-1):
         raise ValueError("cancel threshold must precede replay completion and be within budget")
+    fixture=prepare_fixture(run,manifest,resume_from) if flash else None
     # Never use inherited home/config or graphical session. This is isolation,
     # not an OS security sandbox. Only use the trusted adapter built locally.
     dirs={k:run/".runtime"/v for k,v in {"HOME":"home","XDG_CONFIG_HOME":"config",
@@ -58,11 +62,12 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
         e={"emulator_version":"mGBA 0.10.5 (source build)","frontend":"PT1 headless",
            "runner_id":identity+"; binary sha256 "+fingerprint,
            "bios":"default mGBA BIOS emulation; no external BIOS",
-           "settings_id":"fresh HOME/XDG; no persistent save backing; adapter defaults",
+           "settings_id":"fresh HOME/XDG; FLASH1M run-local fixture" if flash else "fresh HOME/XDG; no persistent save backing; adapter defaults",
            "start_screen":"unverified until screenshot review",
            "start_trigger":f"core reset; {boot} boot frames; load generated Lua; runFrame"}
         (run/"environment.json").write_text(json.dumps(e,indent=2)+"\n")
         command=[str(runner),manifest["rom"],str(boot),str(budget)]
+        if flash: command.append("--flash-fixture")
         process=supervise(command,run,env,boot=boot,budget=budget,wall=wall,stall=stall,cancel_after=cancel_after)
         try:
             report=pt1.report(run)
@@ -74,10 +79,14 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
         except OSError:
             source_unchanged=False
         termination=disposition(process,report,frames,source_unchanged)
+        flash_report=inspect_fixture(*fixture,process) if fixture is not None else None
+        if flash_report is not None and termination=="COMPLETED" and not all(flash_report[k] for k in ("ready","valid_size","source_unchanged")):
+            termination="FLASH_FIXTURE_INVALID"
         result={"status":"REPLAY_EVIDENCE_COMPLETE" if termination=="COMPLETED" else "INCOMPLETE_OR_FAILED",
+                "flash_fixture":flash_report,"persistence_acceptance":"NOT_ASSESSED",
                 "termination":termination,"source_rom_unchanged":source_unchanged,
                 "runner_sha256":fingerprint,"version":identity,
-                "command":[runner.name,manifest["rom"],str(boot),str(budget)],
+                "command":[runner.name,*command[1:]],
                 "process":process,"report":report,"frame_budget":budget,
                 "limits":{"wall_seconds":wall,"stall_seconds":stall,"grace_seconds":2.0,"output_bytes":65536,"cancel_after_frames":cancel_after},
                 "gameplay_acceptance":"NOT_ASSESSED","state_determinism":"NOT_ASSESSED",
@@ -95,9 +104,11 @@ def main():
     p.add_argument("--wall-seconds",type=float,default=180)
     p.add_argument("--stall-seconds",type=float,default=10)
     p.add_argument("--cancel-after-frames",type=int,help="diagnostic: request SIGTERM on first qualifying replay heartbeat")
+    p.add_argument("--flash-fixture",action="store_true",help="enable isolated 128 KiB flash fixture for exact RC34C.3")
+    p.add_argument("--resume-from",type=Path,help="completed managed flash run directory, never a personal .sav")
     a=p.parse_args()
     try:
-        r=execute(a.runner,a.rom,a.validation,a.scenario,a.output,a.boot_frames,a.budget,a.wall_seconds,a.stall_seconds,a.cancel_after_frames)
+        r=execute(a.runner,a.rom,a.validation,a.scenario,a.output,a.boot_frames,a.budget,a.wall_seconds,a.stall_seconds,a.cancel_after_frames,a.flash_fixture,a.resume_from)
     except (OSError,ValueError,KeyError) as exc:
         print("REFUSED: "+str(exc),file=sys.stderr);return 2
     print(json.dumps(r,indent=2))
