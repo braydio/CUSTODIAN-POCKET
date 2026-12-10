@@ -1,0 +1,99 @@
+[
+  {
+    "label": "settle",
+    "frames": 120,
+    "keys": []
+  },
+  {
+    "label": "confirm",
+    "frames": 20,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "release",
+    "frames": 120,
+    "keys": []
+  },
+  {
+    "label": "confirm_new_world",
+    "frames": 20,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "wait_for_world",
+    "frames": 210,
+    "keys": []
+  },
+  {
+    "label": "walk_right",
+    "frames": 12,
+    "keys": [
+      "RIGHT"
+    ]
+  },
+  {
+    "label": "stop",
+    "frames": 8,
+    "keys": []
+  },
+  {
+    "label": "walk_left",
+    "frames": 12,
+    "keys": [
+      "LEFT"
+    ]
+  },
+  {
+    "label": "sprint_right",
+    "frames": 12,
+    "keys": [
+      "A",
+      "RIGHT"
+    ]
+  },
+  {
+    "label": "release_sprint",
+    "frames": 12,
+    "keys": []
+  },
+  {
+    "label": "punch",
+    "frames": 20,
+    "keys": [
+      "B"
+    ]
+  },
+  {
+    "label": "recovery",
+    "frames": 45,
+    "keys": []
+  },
+  {
+    "label": "open_command",
+    "frames": 20,
+    "keys": [
+      "START"
+    ]
+  },
+  {
+    "label": "release_start",
+    "frames": 20,
+    "keys": []
+  },
+  {
+    "label": "save_shortcut",
+    "frames": 20,
+    "keys": [
+      "L"
+    ]
+  },
+  {
+    "label": "wait_for_save",
+    "frames": 300,
+    "keys": []
+  }
+]
