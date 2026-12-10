@@ -28,7 +28,7 @@ def disposition(process,report,frames,source_unchanged):
     return "COMPLETED"
 
 def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
-            wall=180.0, stall=10.0, cancel_after=None, flash=False, resume_from=None):
+            wall=180.0, stall=10.0, cancel_after=None, flash=False, resume_from=None, suspend_after=None):
     runner=runner.resolve(strict=True)
     if not runner.is_file() or not os.access(runner,os.X_OK):
         raise ValueError("runner must be an executable built from headless/CMakeLists.txt")
@@ -36,6 +36,8 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
         raise ValueError("invalid boot or replay frame budget")
     if not math.isfinite(wall) or not 0.1<=wall<=180 or not math.isfinite(stall) or not 0.1<=stall<=60:
         raise ValueError("invalid wall/stall time limit")
+    if suspend_after is not None and cancel_after is not None:
+        raise ValueError("choose one fault diagnostic")
     if resume_from is not None and not flash:
         raise ValueError("cold copy requires --flash-fixture")
     run=pt1.prepare(rom,validation,scenario,output)
@@ -45,6 +47,8 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
     budget=frames if budget is None else budget
     if cancel_after is not None and not 1<=cancel_after<=min(budget,frames-1):
         raise ValueError("cancel threshold must precede replay completion and be within budget")
+    if suspend_after is not None and not 1<=suspend_after<=min(budget,frames-1):
+        raise ValueError("suspension threshold must precede replay completion and be within budget")
     fixture=prepare_fixture(run,manifest,resume_from) if flash else None
     # Never use inherited home/config or graphical session. This is isolation,
     # not an OS security sandbox. Only use the trusted adapter built locally.
@@ -68,7 +72,7 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
         (run/"environment.json").write_text(json.dumps(e,indent=2)+"\n")
         command=[str(runner),manifest["rom"],str(boot),str(budget)]
         if flash: command.append("--flash-fixture")
-        process=supervise(command,run,env,boot=boot,budget=budget,wall=wall,stall=stall,cancel_after=cancel_after)
+        process=supervise(command,run,env,boot=boot,budget=budget,wall=wall,stall=stall,cancel_after=cancel_after,suspend_after=suspend_after)
         try:
             report=pt1.report(run)
         except (OSError,ValueError,KeyError,TypeError) as exc:
@@ -88,7 +92,7 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
                 "runner_sha256":fingerprint,"version":identity,
                 "command":[runner.name,*command[1:]],
                 "process":process,"report":report,"frame_budget":budget,
-                "limits":{"wall_seconds":wall,"stall_seconds":stall,"grace_seconds":2.0,"output_bytes":65536,"cancel_after_frames":cancel_after},
+                "limits":{"wall_seconds":wall,"stall_seconds":stall,"grace_seconds":2.0,"output_bytes":65536,"cancel_after_frames":cancel_after,"suspend_after_frames":suspend_after},
                 "gameplay_acceptance":"NOT_ASSESSED","state_determinism":"NOT_ASSESSED",
                 "native_cleanup":"MARKER_OBSERVED" if process["cleanup_marker"] else "NOT_OBSERVED"}
     (run/"runner-report.json").write_text(json.dumps(result,indent=2)+"\n")
@@ -106,9 +110,10 @@ def main():
     p.add_argument("--cancel-after-frames",type=int,help="diagnostic: request SIGTERM on first qualifying replay heartbeat")
     p.add_argument("--flash-fixture",action="store_true",help="enable isolated 128 KiB flash fixture for exact RC34C.3")
     p.add_argument("--resume-from",type=Path,help="completed managed flash run directory, never a personal .sav")
+    p.add_argument("--suspend-after-frames",type=int,help="diagnostic: SIGSTOP own runner at qualifying replay heartbeat; watchdog must terminate")
     a=p.parse_args()
     try:
-        r=execute(a.runner,a.rom,a.validation,a.scenario,a.output,a.boot_frames,a.budget,a.wall_seconds,a.stall_seconds,a.cancel_after_frames,a.flash_fixture,a.resume_from)
+        r=execute(a.runner,a.rom,a.validation,a.scenario,a.output,a.boot_frames,a.budget,a.wall_seconds,a.stall_seconds,a.cancel_after_frames,a.flash_fixture,a.resume_from,a.suspend_after)
     except (OSError,ValueError,KeyError) as exc:
         print("REFUSED: "+str(exc),file=sys.stderr);return 2
     print(json.dumps(r,indent=2))
