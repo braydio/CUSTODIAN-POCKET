@@ -37,6 +37,8 @@ local function on_frame()
         local s=Cfg.steps[step]
         total=total+1;offset=offset+1
         file:write(string.format("%d,%d,%d,%d,%s\n",total,now,s.mask,emu:getKeys(),s.label))
+        -- Retain more of the trace on a watchdog kill; not a durability guarantee.
+        if total%30==0 then file:flush() end
         if offset==s.frames then
             screenshot(string.format("%03d_%s",step,s.label))
             file:flush()
