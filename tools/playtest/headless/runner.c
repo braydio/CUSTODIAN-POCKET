@@ -1,4 +1,4 @@
-/* PT1.2B.1: local, bounded mGBA 0.10.5 core adapter.
+/* PT1.2B.2A: local, bounded mGBA 0.10.5 core adapter.
  * Uses only the generated PT1 replay Lua; invoke via run_headless.py.
  * No memory writes, cheats, savestates, network or external BIOS.
  */
@@ -28,6 +28,10 @@ static void crash(void *p) {
     struct Runner *r=p;
     r->crashed=1;
     mScriptContextTriggerCallback(r->script,"crashed");
+}
+static void progress(const char *phase,int frames) {
+    fprintf(stderr,"PT1_PROGRESS %s %d\n",phase,frames);
+    fflush(stderr);
 }
 static int exists(const char *p) { return access(p,F_OK)==0; }
 static int number(const char *s,int lo,int hi) {
@@ -61,8 +65,12 @@ int main(int argc,char **argv) {
     if(!mCoreLoadFile(core,argv[1])) { fprintf(stderr,"ROM load failed\n");goto done; }
     /* No persistent save backing for this first adapter slice. */
     core->reset(core);
-    for(int i=0;i<boot && !stopped;i++) core->runFrame(core);
-    if(stopped) {rc=5;goto done;}
+    progress("boot",0);
+    for(int i=0;i<boot && !stopped;i++) {
+        core->runFrame(core);
+        if((i+1)%30==0 || i+1==boot) progress("boot",i+1);
+    }
+    if(stopped) {rc=6;goto done;}
     if(mSCRIPT_ENGINE_LUA->init) mSCRIPT_ENGINE_LUA->init(mSCRIPT_ENGINE_LUA);
     engine_initialized=1;
     mScriptContextInit(&ctx); scripting=1;
@@ -78,11 +86,22 @@ int main(int argc,char **argv) {
         fprintf(stderr,"Lua load/run failed: %s\n",lua->getError(lua)?lua->getError(lua):"unknown");goto done;
     }
     if(!exists("inputs.csv")) {fprintf(stderr,"Lua refused replay\n");goto done;}
-    for(int i=0;i<budget && !stopped && !r.crashed && !exists("result.txt");i++) {
+    int replayed=0;
+    progress("replay",0);
+    while(replayed<budget && !stopped && !r.crashed && !exists("result.txt")) {
         core->runFrame(core);
+        ++replayed;
+        if(replayed%30==0) progress("replay",replayed);
     }
-    if(stopped || !exists("result.txt")) {
-        fprintf(stderr,"interrupted or exhausted frame budget\n");rc=5;goto done;
+    if(replayed%30) progress("replay",replayed);
+    if(stopped) {
+        fprintf(stderr,"interrupted\n");rc=6;goto done;
+    }
+    if(r.crashed) {
+        fprintf(stderr,"core crashed\n");rc=4;goto done;
+    }
+    if(!exists("result.txt")) {
+        fprintf(stderr,"exhausted frame budget\n");rc=5;goto done;
     }
     FILE *f=fopen("result.txt","r");
     char line[64]={0};
@@ -101,6 +120,10 @@ done:
     if(engine_initialized && mSCRIPT_ENGINE_LUA->deinit) mSCRIPT_ENGINE_LUA->deinit(mSCRIPT_ENGINE_LUA);
     if(configured) mCoreConfigDeinit(&core->config);
     if(initialized) core->deinit(core);
+    if(initialized) {
+        fprintf(stderr,"PT1_CLEANUP complete\n");
+        fflush(stderr);
+    }
     fprintf(stderr,"PT1 headless exit %d\n",rc);
     return rc;
 }
