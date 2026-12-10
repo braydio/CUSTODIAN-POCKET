@@ -2,7 +2,9 @@
 
 ## Development handoff
 
-- **[RC35F — Industrial Management (latest candidate)](releases/rc35f/RELEASE.md)** — standing unit orders, sector stock targets, v40 with v39 migration.
+- **[RC35F.1 — The Operator's Quest Book (latest candidate)](releases/rc35f1/RELEASE.md)** — 16 guided achievements, persistent rewards, v41 with v40 migration.
+
+- [RC35F — Industrial Management](releases/rc35f/RELEASE.md) — standing unit orders, sector stock targets, v40 with v39 migration.
 
 - [RC35E — Equipment and Combat](releases/rc35e/RELEASE.md) — Servo Greaves, ranged targeting and armory, v39 with v38 migration.
 
@@ -30,7 +32,7 @@
 
 - **[Current master development roadmap](ROADMAP.md)**
 - [RC35F.1 Quest Book — guided achievements and progression](docs/roadmaps/QUEST_BOOK.md)
-- [Cinematic remaster, Outpost Command clarity and Ascendancy expansion](docs/roadmaps/ASCENDANCY_AND_EXPERIENCE.md) — additive workstreams; RC35F.1 Quest Book next; ongoing clarity and Combined Arms follow-up retained.
+- [Cinematic remaster, Outpost Command clarity and Ascendancy expansion](docs/roadmaps/ASCENDANCY_AND_EXPERIENCE.md) — additive workstreams; RC36A Living Civilization next; ongoing clarity and Combined Arms follow-up retained.
 - [Integrated gameplay roadmap](docs/roadmaps/INTEGRATED_POST_RC32_ROADMAP.md)
 - [3D artwork roadmap](docs/art/3D_PRERENDERED_STRUCTURE_ROADMAP.md)
 - [ART-S01 detailed asset specifications](docs/art/ART-S01_MANIFEST.md)
