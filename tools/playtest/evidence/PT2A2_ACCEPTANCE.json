@@ -154,5 +154,17 @@
     "status": "PACED_ECONOMY_VALID",
     "full_65_test_suite": "NOT_RUN"
   },
-  "scope": "Accepted real native legal-input harvest, solar/extractor/storage placement, powered extraction and direct collection; expanded global aggregate observations and repeatability, no observed noninterference failure. Not conveyor transfer, active raid/research/battery behavior, per-network or individual buffer telemetry, general coherent observations, full state, fairness, release, performance/audio or persistence. Raw cache-reset transitions must not be interpreted as loss/destruction."
+  "scope": "Accepted real native legal-input harvest, solar/extractor/storage placement, powered extraction and direct collection; expanded global aggregate observations and repeatability, no observed noninterference failure. Not conveyor transfer, active raid/research/battery behavior, per-network or individual buffer telemetry, general coherent observations, full state, fairness, release, performance/audio or persistence. Raw cache-reset transitions must not be interpreted as loss/destruction.",
+  "owner_offline_confirmation": {
+    "checkout": "fa3b291f47f1598ee244d30ab48b289f8afb6075",
+    "worktree": "clean",
+    "tests": 65,
+    "seconds": 7.212,
+    "verifier_status": "PACED_ECONOMY_VALID",
+    "exit": 0,
+    "archive_sha256": "0a7802e7f6d107f0968c39a55b370fbca159bbe3dd9df64fa3109cfb4a74f971",
+    "native_replay_repeated": false,
+    "source": "owner report; no new archive required",
+    "disposition": "offline handoff complete"
+  }
 }
