@@ -14,7 +14,7 @@ REGION_SIGNATURES={
         "8aa6dab773b72f7fbeece5c6d3003c3b54376354f30e47cf40105bbe5e18b5ec":"3/1",
         "0010a52818baf6036e9610632817d0ce50fbafe559c50d24ca9c1405c96940d6":"2/1"}),
     "label":((0,138,110,148),{
-        "10b32bc5ccdce6f447395e08a5e2a7ba5a5d84e3b0e778671624f026a8c6fa":"output_full",
+        "10b32bc5ccdce6f447395e08a5e2a7ba5a5a5d84e3b0e778671624f026a8c6fa":"output_full",
         "2ea472af09a05019a93c2569cdba4fa9707467485d3ffb7d6f70120d39f3ae0e":"output_empty",
         "24c4fcb597068d0573f3b2c5dc04011ebf29d6c1c164e5a653756b7f64aaf8df":"output_one",
         "5cbeabf91fd91585324b827124d89d7f3f4c88fa72f9b4c60383b2823df5dc8c":"belt_west",
