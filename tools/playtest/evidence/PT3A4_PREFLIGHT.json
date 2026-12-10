@@ -1,0 +1,59 @@
+{
+  "milestone": "PT3A.4",
+  "scope": "Compose accepted early bootstrap with fixed-route production policy, one continuous session from world-entry seed; newly timed suffix with independent tile delivery evaluation",
+  "module_blobs": {
+    "joined_policy": "f266bc58e8354dca767c057c0cd79f49650439cc",
+    "joined_session": "20a1d10cc195db6b86619a2b94b9f15f1424ee5b",
+    "verify_joined": "b11b51c56bf49e93abca73a09aa09fd92532fcac",
+    "test_joined": "7fbecb5dafadd58b9fd0b387a3562142b366e26c",
+    "tile_observation": "e9a9b32fd01862296cd7d1bb9a29c6c9861c68a1",
+    "scenario": "d12f4a1ce620dd7e54fa8ad33a1d6d43a22fcf22",
+    "tile_schema": "16f5d092eb4bbba79df801ca19d436a347dca433"
+  },
+  "scenario_sha256": "335b158ea5b68b545cdc10711649c2fb61b1ad234e46067924d411a0082a3577",
+  "schema_sha256": "a1f55fac77055fceb27f8eb97ad8c1c02018336e39c0f6c5370d824a629cc0a7",
+  "tests": {
+    "new_passed": 6,
+    "new_seconds": 0.004,
+    "focused_total_passed": 18,
+    "focused_seconds": 0.017,
+    "scope": "Actual isolated unittest execution, minimal pt1 HERE/sha shim; original bootstrap and extractor suites also run; full 159-test suite pending"
+  },
+  "fixture": {
+    "status": "JOINED_FIXTURE_VALID",
+    "native_executed": false,
+    "stdout_sha256": "5211c9d67ba8cb441bd6e2d6cf65b4d96752a08ec5d4c03fffb589f69ff396eb",
+    "repeat_byte_identical": true,
+    "decisions": 41,
+    "scope": "Actual accepted extractor prefix screenshots and older accepted transfer suffix exemplars, old tile outcome independently recomputed; not new suffix native evidence"
+  },
+  "host": {
+    "game_sha256": "eb3ea74c6ce1da53bd0616e9e49999b9fbaaf77490b4c66abcb41d98a83e6c1961",
+    "ui_sha256": "f5d0a31457b9b1dd6d61a5dc743b0f12d906f7fda309bcc4f3bc2db271447a93",
+    "scope": "Temporary HOST wrapper legal inputs, nominal one sim update per two replay frames, camera snap and RGB rendering. Full joined route reaches active5, carried2/1, power4/2, stock2->6 in final wait. Host final extractor output empty instead of one, recognized both terminal possibilities; all 25 post-extractor host views passed in full mock. No native timing or new stock count prediction."
+  },
+  "lua_mock": "Actual generated Lua 5.4 scalar + fixed-cell replay, real FIFO/Python worker, accepted prefix screenshots and host-rendered suffix exemplars (intermediate frames reuse next boundary), 3642 frames, 3643 aligned scalar and tile samples, 85 screenshot exemplars, intended input masks and exact mock decision log, neutral STOP and callback removal. Mock read values zero, no native semantic verdict.",
+  "expected": {
+    "seed_frames": 490,
+    "reference_prefix_frames": 984,
+    "frames": 3642,
+    "observations": 3643,
+    "tile_rows": 3643,
+    "pngs": 85,
+    "action_windows": 84,
+    "heartbeats": 146,
+    "decisions": 41,
+    "command_groups": 40,
+    "neutral_transfer_frames": 900,
+    "final_inventory": [
+      2,
+      1
+    ],
+    "active_count": 5,
+    "power_gen": 4,
+    "power_used": 2,
+    "power_demand": 2,
+    "store": 1
+  },
+  "limitations": "Old exact frame counts/cargo counts and PNG hashes after frame984 not acceptance targets; require fixed anchors retained, raw cargo on both belts, positive monotonic capped storage gain during neutral window, settled debit checks and full A/B repeatability. Existing tile module gets optional explicit schema path, original default preserved; new pinned schema uses identical calibrated layout and new scenario identity. No general planning, route discovery, policy isolation, held-out layout, or native adapter/gameplay/main changes. Production launch and full suite pending."
+}
