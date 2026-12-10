@@ -1,6 +1,6 @@
 # Artwork dependencies — CUSTODIAN: Outpost
 
-**Canonical cross-thread handoff | Gameplay baseline: RC35D.1 | Updated 2026-12-09**
+**Canonical cross-thread handoff | Gameplay baseline: RC35E | Updated 2026-12-09**
 
 This is the live artwork request queue for the gameplay and artwork development threads. Feature development proceeds independently of artwork production; provisional sprites are permitted until approved replacements are integrated. The previous alternating-turn cadence is superseded by the two parallel threads. The detailed art-series specifications remain in force.
 
@@ -17,6 +17,8 @@ RC35C.1 introduces a provisional original procedural 240×160 opening cinematic;
 RC35D first Combined Arms slice reuses existing Vanguard, Siege and convoy visual families; no new model or footprint contract. Existing art approval statuses unchanged. [Release](releases/rc35d/RELEASE.md). Preserve CIN-001 and future Ascendancy requests.
 
 RC35D.1 clarity pass is UI/read-only diagnostics only; no new model, sprite, port or footprint contracts. [Release](releases/rc35d1/RELEASE.md). Prior artwork requests, CIN-001 and approval statuses unchanged.
+
+RC35E adds Servo Greaves using the existing Operator appearance and an independent ranged target UI bracket. No new model or sprite required to test the equipment effect; distinct wearable greaves and weapon-bearing poses remain future art follow-up, subject to native scale/anchor and pose review. No changes to existing approval statuses, CIN-001 or building contracts. [Release](releases/rc35e/RELEASE.md).
 
 ## Active asset requests
 
