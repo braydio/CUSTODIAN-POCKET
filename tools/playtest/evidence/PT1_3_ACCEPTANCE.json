@@ -1,0 +1,136 @@
+{
+  "milestone": "PT1.3",
+  "disposition": "ACCEPTED_CURRENT_RELEASE_INTAKE_AND_CHECKPOINT_TELEMETRY_PILOT",
+  "archive_sha256": "db7b0bed4767ec1f2b3a1af3a2c420232a11674c944b1cebf3a191442fa2ec8e",
+  "archive_entries": 121,
+  "zip_crc": "pass",
+  "reported_checkout": "f704220e9d7cbc59708a6d8c7b0751cd096d7495",
+  "build_fingerprint_checkout": "17f8e9b9a0fea1e0646669829059ec25cb014a2d",
+  "checkout_note": "f704220 is evidence-only update to original protocol failure record; no implementation change from 17f8e9b. Reported fast-forward consistent with packet.",
+  "offline_tests": {
+    "passed": 47,
+    "seconds": 7.346,
+    "exit": 0
+  },
+  "upstream": "26b7884bc25a5933960f3cdcd98bac1ae14d42e2",
+  "protocol": 2,
+  "runner_sha256": "3f648602c0ca2b8f3867e4487a8b043dcc517734050f12c50029b8f8e8ccc29d",
+  "core_sha256": "816fba6b648c710b941035b784ce5fa7dd58016527538e29eba822d37d241a83",
+  "rom_sha256": "1c4a001cb522c4e29c2fd6d3e4c14b6b1eb135b1c142b7c0357ddb952f7958d1",
+  "source_sha256": "d10524754599d896e618ad85a40118bb1e01963b57a7711c85736c4a651fd51e",
+  "binary_identity": "owner fingerprints, binaries excluded; before/after RC35E ROM and source recorded equal",
+  "schema_sha256": "b5fe739933d4d55d6e2783c892c8b3bc92a706a1a7085cd6612f57244200c43a",
+  "elf_sha256": "7e0d144d8415de6327d5bddd8697a2577d02dd40146462b7dc387caafff3fc5e",
+  "runs": [
+    {
+      "id": "RC34C.3 regression",
+      "frames": 611,
+      "first": 180,
+      "last": 790,
+      "pngs": 13,
+      "heartbeats": 29,
+      "elapsed": 0.757,
+      "termination": "COMPLETED",
+      "previous_hashes_matching": 13
+    },
+    {
+      "id": "RC34C.3 short budget",
+      "frames": 30,
+      "first": 180,
+      "last": 209,
+      "pngs": 1,
+      "heartbeats": 9,
+      "elapsed": 0.171,
+      "termination": "FRAME_BUDGET_EXHAUSTED",
+      "native_exit": 5
+    },
+    {
+      "id": "RC35E cinematic",
+      "frames": 480,
+      "first": 180,
+      "last": 659,
+      "pngs": 4,
+      "heartbeats": 24,
+      "elapsed": 0.503,
+      "termination": "COMPLETED"
+    },
+    {
+      "id": "RC35E control",
+      "frames": 611,
+      "first": 660,
+      "last": 1270,
+      "pngs": 13,
+      "heartbeats": 45,
+      "elapsed": 1.006,
+      "termination": "COMPLETED"
+    },
+    {
+      "id": "RC35E telemetry A",
+      "frames": 611,
+      "first": 660,
+      "last": 1270,
+      "pngs": 13,
+      "heartbeats": 45,
+      "elapsed": 0.617,
+      "observations": 13,
+      "termination": "COMPLETED"
+    },
+    {
+      "id": "RC35E telemetry B",
+      "frames": 611,
+      "first": 660,
+      "last": 1270,
+      "pngs": 13,
+      "heartbeats": 45,
+      "elapsed": 0.597,
+      "observations": 13,
+      "termination": "COMPLETED"
+    },
+    {
+      "id": "Original protocol 1 failure",
+      "frames": 211,
+      "first": 180,
+      "last": 390,
+      "pngs": 2,
+      "heartbeats": 13,
+      "elapsed": 0.153,
+      "termination": "PROTOCOL_ERROR",
+      "native_exit": 6
+    }
+  ],
+  "all_present_pngs_decoded_hash_verified": 59,
+  "all_input_traces_valid_for_recorded_prefix": true,
+  "protocol2_logs_separated": true,
+  "telemetry_schema_hash_and_ranges_verified": true,
+  "telemetry_csv_sha256": "19f22676d0491e9623acd94c4daa476e2bf88a05edee18b6acf0c454f45a414c",
+  "telemetry_rows_match_decoded_report": true,
+  "three_smoke_input_traces_and_png_hashes_identical": true,
+  "strict": "MATCHED_BOUNDARIES",
+  "semantic_observations": {
+    "reset": {
+      "mode": 0,
+      "px": 504,
+      "py": 1544,
+      "hp": 100,
+      "stamina": 100,
+      "scrap": 8,
+      "stone": 8,
+      "metal": 0,
+      "components": 0
+    },
+    "world": {
+      "mode": 1,
+      "tick": 98
+    },
+    "walk_right_delta_x": 27,
+    "walk_left_delta_x": -27,
+    "sprint_right_delta_x": 36,
+    "sprint_endpoint_locomotion": 0,
+    "heavy_attack_kind": 4,
+    "attack_stamina": 70,
+    "recovery_stamina": 84,
+    "final_tick": 159
+  },
+  "scope": "Native transport, sampled cinematic/title/gameplay smoke, exact-RC35E scalar checkpoint telemetry and noninterference at sampled boundaries. Not whole-state determinism, player-visible fairness, combat efficacy, balance, persistence, audio or FPS.",
+  "packaging_note": "Binaries excluded; input/output hash logs still include local absolute paths; redact future copies."
+}
