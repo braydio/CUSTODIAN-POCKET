@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 import zipfile
 
-ROM="1c4a001cb522c4e29c2fd6d3e4c14b6b1c142b7c0357ddb952f7958d1"
+ROM="1c4a001cb522c4e29c2fd6d3e4c14b6b1eb135b1c142b7c0357ddb952f7958d1"
 ELF="7e0d144d8415de6327d5bddd8697a2577d02dd40146462b7dc387caafff3fc5e"
 RUNNER="3f648602c0ca2b8f3867e4487a8b043dcc517734050f12c50029b8f8e8ccc29d"
 CASES={
