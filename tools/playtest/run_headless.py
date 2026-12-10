@@ -12,6 +12,7 @@ from flash_fixture import prepare_fixture, inspect_fixture
 import telemetry
 import observe_events
 import tile_observation
+import patrol_observation
 
 SOURCE_COMMIT="26b7884bc25a5933960f3cdcd98bac1ae14d42e2"
 
@@ -31,7 +32,7 @@ def disposition(process,report,frames,source_unchanged):
     return "COMPLETED"
 
 def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
-            wall=180.0, stall=10.0, cancel_after=None, flash=False, resume_from=None, suspend_after=None, observe=False, per_frame=False, infrastructure=False, tiles=False):
+            wall=180.0, stall=10.0, cancel_after=None, flash=False, resume_from=None, suspend_after=None, observe=False, per_frame=False, infrastructure=False, tiles=False, patrol=False):
     runner=runner.resolve(strict=True)
     if not runner.is_file() or not os.access(runner,os.X_OK):
         raise ValueError("runner must be an executable built from headless/CMakeLists.txt")
@@ -41,6 +42,8 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
         raise ValueError("invalid wall/stall time limit")
     if suspend_after is not None and cancel_after is not None:
         raise ValueError("choose one fault diagnostic")
+    if patrol and (not infrastructure or tiles):
+        raise ValueError("--patrol-telemetry requires infrastructure profile without tile telemetry")
     if tiles and not infrastructure:
         raise ValueError("--tile-telemetry requires --infrastructure-telemetry")
     if infrastructure and not (observe and per_frame):
@@ -65,6 +68,8 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
         telemetry.install(run,manifest,per_frame=per_frame,infrastructure=infrastructure)
     if tiles:
         tile_observation.install(run,manifest,scenario)
+    if patrol:
+        patrol_observation.install(run,manifest)
     # Never use inherited home/config or graphical session. This is isolation,
     # not an OS security sandbox. Only use the trusted adapter built locally.
     dirs={k:run/".runtime"/v for k,v in {"HOME":"home","XDG_CONFIG_HOME":"config",
@@ -123,7 +128,15 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
             tile_status=tile_report["status"]
             if tile_status!="TRANSFER_SEMANTICS_VALID":
                 termination="TILE_SEMANTICS_INVALID"
+        patrol_status=None
+        if patrol and termination=="COMPLETED":
+            patrol_report=patrol_observation.inspect(run,manifest,observation)
+            (run/"patrol-report.json").write_text(json.dumps(patrol_report,indent=2)+"\n")
+            patrol_status=patrol_report["status"]
+            if patrol_status!="PATROL_CONTACT_VALID":
+                termination="PATROL_SEMANTICS_INVALID"
         result={"status":"REPLAY_EVIDENCE_COMPLETE" if termination=="COMPLETED" else "INCOMPLETE_OR_FAILED",
+                "patrol_status":patrol_status,
                 "tile_status":tile_status,
                 "event_status":event_status,
                 "telemetry_status":None if observation is None else observation["status"],
@@ -155,13 +168,14 @@ def main():
     p.add_argument("--frame-telemetry",action="store_true",help="sample every replay frame, up to 4096 frames; requires --telemetry")
     p.add_argument("--infrastructure-telemetry",action="store_true",help="opt-in exact RC35E infrastructure scalars; requires dense telemetry")
     p.add_argument("--tile-telemetry",action="store_true",help="fixed RC35E transfer-route cell observations; requires infrastructure profile")
+    p.add_argument("--patrol-telemetry",action="store_true",help="fixed sentinel observation on exact RC35E patrol schedule")
     a=p.parse_args()
     try:
         r=execute(a.runner,a.rom,a.validation,a.scenario,a.output,
                   boot=a.boot_frames,budget=a.budget,wall=a.wall_seconds,
                   stall=a.stall_seconds,cancel_after=a.cancel_after_frames,
                   flash=a.flash_fixture,resume_from=a.resume_from,
-                  suspend_after=a.suspend_after_frames,observe=a.telemetry,per_frame=a.frame_telemetry,infrastructure=a.infrastructure_telemetry,tiles=a.tile_telemetry)
+                  suspend_after=a.suspend_after_frames,observe=a.telemetry,per_frame=a.frame_telemetry,infrastructure=a.infrastructure_telemetry,tiles=a.tile_telemetry,patrol=a.patrol_telemetry)
     except (OSError,ValueError,KeyError) as exc:
         print("REFUSED: "+str(exc),file=sys.stderr);return 2
     print(json.dumps(r,indent=2))
