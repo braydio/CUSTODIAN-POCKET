@@ -1,0 +1,84 @@
+{
+  "milestone": "PT2A.2",
+  "disposition": "BLOCKED_NATIVE_STORAGE_SELECTION",
+  "local_commit": "9c1688ee839bb876c85c41a4563ff2ecabd035c0",
+  "archive_sha256": "385449949596cb78870a4fe0e3ec99ae079641664666155cc32667875e0fc498",
+  "archive_entries": 68,
+  "zip_crc": "pass",
+  "offline_tests": {
+    "passed": 60,
+    "seconds": 7.218,
+    "exit": 0
+  },
+  "mechanical": {
+    "frames": 1386,
+    "observations": 1387,
+    "action_windows": 54,
+    "pngs": 55,
+    "heartbeats": 71,
+    "termination": "COMPLETED",
+    "elapsed_seconds": 1.112
+  },
+  "independent_review": "SHA and ZIP verified; all 1386 input rows matched manifest with consecutive absolute frames 660..2045; all 1387 observation frame alignments verified; all 55 PNGs decoded and matched report hashes; construction contact sheet visually reviewed",
+  "observed_inventory": {
+    "harvest": [
+      12,
+      8
+    ],
+    "solar": [
+      8,
+      6
+    ],
+    "extractor": [
+      3,
+      3
+    ],
+    "attempted_storage": [
+      3,
+      3
+    ],
+    "later_collection": [
+      6,
+      3
+    ]
+  },
+  "first_failed_gate": "place_storage_release; expected 0 scrap/1 stone, actual 3/3",
+  "selection_evidence": "034–039 captures show same extractor placement image; 040–047 show Extractor, not Storage. Construction complete is the retained earlier extractor notice; later Need materials is consistent with attempted second extractor. No storage debit.",
+  "timing_evidence": {
+    "extractor_inventory_debit_relative_frame": 669,
+    "last_tick_at_debit": 166,
+    "next_tick_change_relative_frame": 701,
+    "next_tick": 167,
+    "reopen_B_window": [
+      679,
+      684
+    ],
+    "catalogue_right_window": [
+      691,
+      696
+    ]
+  },
+  "diagnosis": "Native presentation/input timing is the leading explanation: both intended menu edges occur during tick plateau, and no catalogue is shown at the corresponding captures. Exact missed hardware sample is not directly traced. Source controls_rc3.h uses raw_old physical edges and factory group items 3 (extractor), 4 (storage); game.c samples buttons in presentation loop and latches edges at simulate() calls. Host fixed cadence cannot establish native input consumption. No gameplay defect or render-FPS claim.",
+  "expanded_trials": "NOT_RUN",
+  "later_collection_scope": "observed +3 scrap after prior failed gate, not accepted as completing planned economy",
+  "correction": {
+    "scenario": "scenarios/rc35e-first-power-paced.json",
+    "sha256": "11b6170bb32e5eb7b3b1a78167863c27e44baef4e093e54e61bb552a2c3c6902",
+    "original_preserved": true,
+    "prefix_through": "place_extractor_release",
+    "settle_frames": 90,
+    "edge_holds": 18,
+    "edge_releases": 30,
+    "cursor_holds": 6,
+    "cursor_releases": 18,
+    "storage_placement_release": 90,
+    "frames": 1740,
+    "steps": 55,
+    "pngs": 56,
+    "observations": 1741,
+    "heartbeats": 82,
+    "source_host_check": "Recompiled exact RC35E game.c with temporary separate HOST entrypoint, unchanged gameplay source functions, normal reset, each planned frame pair one update(mask), no game state injection. Initial host assertion mistakenly used footprint marker 22 at anchor; corrected to source depot_kind. All 9 semantic gates then passed, final scrap 4/stone 1, active_count 3, store 1, power 4/2/2; no native timing proof.",
+    "native": "NOT_RUN"
+  },
+  "next": "Run existing 60-test suite; fresh paced core control, verify visible catalogue selection and unchanged economic gates; then paced expanded A/B if successful. No rebuild or replacement ROM."
+}
