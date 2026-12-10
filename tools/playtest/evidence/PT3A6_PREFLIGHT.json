@@ -1,0 +1,54 @@
+{
+  "milestone": "PT3A.6",
+  "scope": "Integrate two-confirmation solar settling with existing guarded production route, preserving each accepted timing prefix; no new layout or generalized planning",
+  "module_blobs": {
+    "adaptive_industry": "78a12ea2e15dd749832841d1fea7a10a320471ef",
+    "verify_adaptive_industry": "b89475c9779b915bc914f0c50e6bddffc0aa164b",
+    "test_adaptive_industry": "c4d40541c5b730be832f9444d8de217bafb6c25d"
+  },
+  "tests": {
+    "new_passed": 6,
+    "focused_passed": 39,
+    "focused_seconds": 0.08,
+    "modules": [
+      "test_adaptive_industry",
+      "test_adaptive_solar",
+      "test_tile_observation",
+      "test_joined",
+      "test_extractor",
+      "test_bootstrap"
+    ],
+    "scope": "Actual isolated tests with minimal pt1 HERE/sha shim, not full 174-test suite."
+  },
+  "fixture": {
+    "status": "ADAPTIVE_INDUSTRY_FIXTURE_VALID",
+    "native_executed": false,
+    "stdout_sha256": "2b928b586864ce448e94ec53fb04671fe637371f4feabb682cb93d24b83636b7",
+    "repeat_byte_identical": true,
+    "short": {
+      "frames": 3636,
+      "decisions": 45,
+      "pngs": 89
+    },
+    "late": {
+      "frames": 3636,
+      "decisions": 42,
+      "pngs": 86
+    },
+    "scope": "Accepted actual PT3A.5 screenshots through 642 and prior PT3A.4 suffix screenshot exemplars, not native captures at shifted timing. Old tile outcome recomputed."
+  },
+  "mock": "Both actual generated Lua 5.4 runs with mock emulator, real FIFO and Python controller completed 3636 frames, 3637 aligned scalar/tile samples each, 89/86 captures, exact intended masks and fixture decisions, neutral STOP/callback removal. Mock scalar and tile values zero, not native semantic evidence.",
+  "native_gate": {
+    "prefix_frames": 642,
+    "press_end": 588,
+    "maximum_frames": 3696,
+    "maximum_decisions": 50,
+    "reference_frame_count": 3636,
+    "expected_heartbeats": 146,
+    "transfer_wait_frames": 900,
+    "first_new_action": 643,
+    "tile_route_template_sha256": "335b158ea5b68b545cdc10711649c2fb61b1ad234e46067924d411a0082a3577",
+    "tile_schema_sha256": "a1f55fac77055fceb27f8eb97ad8c1c02018336e39c0f6c5370d824a629cc0a7"
+  },
+  "limits": "The accepted solar prefixes must match exactly, so this is a two-timing regression, not arbitrary timing generalization. The pinned joined scenario is the layout/route template; actual dynamic schedule separately validated. New suffix outcome and hashes require native evaluation. No change to existing modules, gameplay, native adapter or main."
+}
