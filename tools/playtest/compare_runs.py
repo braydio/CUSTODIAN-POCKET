@@ -1,4 +1,4 @@
-"""PT1.1: compare two fresh, complete runs; no emulator or gameplay mutations."""
+"""PT1.1B: compare fresh replay boundaries using relative frame alignment."""
 import argparse
 import csv
 import json
@@ -35,9 +35,11 @@ def inspect(run):
         raise ValueError("; ".join(r["errors"]))
     with (run/"inputs.csv").open(newline="",encoding="utf-8") as f:
         first = int(next(csv.DictReader(f))["emulator_frame"])
+    if first < 0:
+        raise ValueError("negative emulator frame origin")
     return m,e,r,first
 
-def compare(a,b):
+def compare(a,b,strict_frame_origin=False):
     if a.resolve() == b.resolve():
         return {"status":"INVALID_EVIDENCE","reason":"two distinct runs required"}
     try:
@@ -48,25 +50,37 @@ def compare(a,b):
     n,g,s,h = y
     diff = [k for k in IDENTITY if m.get(k)!=n.get(k)]
     if e!=g: diff.append("environment")
-    if f!=h: diff.append("first_emulator_frame")
+    # Absolute frame counters measure emulator lifetime, not replay-relative time.
+    # Each report already proves that its own counter advances consecutively.
+    origin = {"a":f,"b":h,"b_minus_a":h-f}
+    initial_match = r["screenshots"]["000_initial.png"] == s["screenshots"]["000_initial.png"]
+    if not initial_match: diff.append("initial_checkpoint")
+    if strict_frame_origin and f!=h: diff.append("first_emulator_frame")
+    metadata = {"frame_alignment":"absolute" if strict_frame_origin else "relative",
+                "first_emulator_frames":origin,
+                "initial_checkpoint_matches":initial_match,
+                "gameplay_acceptance":"NOT_ASSESSED",
+                "state_determinism":"NOT_ASSESSED"}
     if diff:
-        return {"status":"INCOMPARABLE","differences":diff}
+        return {"status":"INCOMPARABLE","differences":diff,**metadata}
     names = list(r["screenshots"])
     changed = [k for k in names if r["screenshots"][k]!=s["screenshots"].get(k)]
     return {"status":"DIVERGED" if changed else "MATCHED_BOUNDARIES",
             "release":m["release"],"rom_sha256":m["rom_sha256"],
             "frames":r["recorded_frames"],"checkpoints":len(names),
-            "first_emulator_frame":f,"changed_checkpoints":changed,
+            "changed_checkpoints":changed,
             "first_changed_checkpoint":changed[0] if changed else None,
-            "scope":"PNG byte hashes at scripted boundaries; not whole-state determinism",
-            "gameplay_acceptance":"NOT_ASSESSED"}
+            "scope":"Relative input trace and PNG byte hashes at scripted boundaries; not whole-state determinism",
+            **metadata}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("run_a",type=Path)
     p.add_argument("run_b",type=Path)
+    p.add_argument("--strict-frame-origin",action="store_true",
+                   help="require equal absolute first emulator frames for clock-sensitive diagnostics")
     args=p.parse_args()
-    result=compare(args.run_a,args.run_b)
+    result=compare(args.run_a,args.run_b,args.strict_frame_origin)
     print(json.dumps(result,indent=2))
     return {"MATCHED_BOUNDARIES":0,"DIVERGED":1,"INCOMPARABLE":2,"INVALID_EVIDENCE":3}[result["status"]]
 
