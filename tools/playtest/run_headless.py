@@ -1,24 +1,47 @@
-"""PT1.2B.1: prepare and run a trusted local headless adapter in a fresh run."""
+"""PT1.2B.2A: supervised, disposable headless replay."""
 import argparse
 import json
+import math
 import os
 from pathlib import Path
-import re
 import sys
 import pt1
 from probe_runtime import capture
+from supervisor import supervise
 
-def execute(runner, rom, validation, scenario, output, boot=180, budget=None):
+SOURCE_COMMIT="26b7884bc25a5933960f3cdcd98bac1ae14d42e2"
+
+def disposition(process,report,frames,source_unchanged):
+    if process["status"]!="EXITED":
+        return process["status"]
+    rc=process["returncode"]
+    if rc==5: return "FRAME_BUDGET_EXHAUSTED"
+    if rc==6: return "CANCEL_REQUESTED"
+    if rc==3: return "NATIVE_START_ERROR"
+    if rc==4: return "NATIVE_REPLAY_ERROR"
+    if rc!=0: return "NATIVE_PROCESS_ERROR"
+    if not process["reaped"] or not process["cleanup_marker"] or process["last_progress"]!={"phase":"replay","frames":frames}:
+        return "PROTOCOL_INCOMPLETE"
+    if report["errors"] or not source_unchanged:
+        return "EVIDENCE_INVALID"
+    return "COMPLETED"
+
+def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
+            wall=180.0, stall=10.0, cancel_after=None):
     runner=runner.resolve(strict=True)
     if not runner.is_file() or not os.access(runner,os.X_OK):
         raise ValueError("runner must be an executable built from headless/CMakeLists.txt")
     if not 0<=boot<=1200 or budget is not None and not 1<=budget<=pt1.MAX_FRAMES:
         raise ValueError("invalid boot or replay frame budget")
+    if not math.isfinite(wall) or not 0.1<=wall<=180 or not math.isfinite(stall) or not 0.1<=stall<=60:
+        raise ValueError("invalid wall/stall time limit")
     run=pt1.prepare(rom,validation,scenario,output)
     print(run,flush=True)
     manifest=json.loads((run/"manifest.json").read_text())
     frames=sum(s["frames"] for s in manifest["steps"])
     budget=frames if budget is None else budget
+    if cancel_after is not None and not 1<=cancel_after<=min(budget,frames-1):
+        raise ValueError("cancel threshold must precede replay completion and be within budget")
     # Never use inherited home/config or graphical session. This is isolation,
     # not an OS security sandbox. Only use the trusted adapter built locally.
     dirs={k:run/".runtime"/v for k,v in {"HOME":"home","XDG_CONFIG_HOME":"config",
@@ -29,7 +52,7 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None):
     version=capture([str(runner),"--version"],run,env)
     identity=version["output"].strip()
     fingerprint=pt1.sha(runner.read_bytes())
-    if version["status"]!="EXITED" or version["returncode"]!=0 or not re.fullmatch(r"PT1 headless mGBA 0\.10\.5 source [0-9a-f]{40}",identity):
+    if version["status"]!="EXITED" or version["returncode"]!=0 or identity!="PT1 headless mGBA 0.10.5 source "+SOURCE_COMMIT:
         result={"status":"RUNNER_REFUSED","version_probe":version,"native_replay":"NOT_RUN"}
     else:
         e={"emulator_version":"mGBA 0.10.5 (source build)","frontend":"PT1 headless",
@@ -40,13 +63,25 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None):
            "start_trigger":f"core reset; {boot} boot frames; load generated Lua; runFrame"}
         (run/"environment.json").write_text(json.dumps(e,indent=2)+"\n")
         command=[str(runner),manifest["rom"],str(boot),str(budget)]
-        process=capture(command,run,env,timeout=180,cap=65536)
-        report=pt1.report(run)
-        result={"status":"REPLAY_EVIDENCE_COMPLETE" if process["status"]=="EXITED" and process["returncode"]==0 and not report["errors"] else "INCOMPLETE_OR_FAILED",
+        process=supervise(command,run,env,boot=boot,budget=budget,wall=wall,stall=stall,cancel_after=cancel_after)
+        try:
+            report=pt1.report(run)
+        except (OSError,ValueError,KeyError,TypeError) as exc:
+            report={"status":"INCOMPLETE_OR_FAILED","errors":["report validation error: "+str(exc)]}
+            (run/"report.json").write_text(json.dumps(report,indent=2)+"\n")
+        try:
+            source_unchanged=pt1.sha(rom.read_bytes())==manifest["rom_sha256"]
+        except OSError:
+            source_unchanged=False
+        termination=disposition(process,report,frames,source_unchanged)
+        result={"status":"REPLAY_EVIDENCE_COMPLETE" if termination=="COMPLETED" else "INCOMPLETE_OR_FAILED",
+                "termination":termination,"source_rom_unchanged":source_unchanged,
                 "runner_sha256":fingerprint,"version":identity,
                 "command":[runner.name,manifest["rom"],str(boot),str(budget)],
                 "process":process,"report":report,"frame_budget":budget,
-                "gameplay_acceptance":"NOT_ASSESSED","native_cleanup":"NOT_ASSESSED"}
+                "limits":{"wall_seconds":wall,"stall_seconds":stall,"grace_seconds":2.0,"output_bytes":65536,"cancel_after_frames":cancel_after},
+                "gameplay_acceptance":"NOT_ASSESSED","state_determinism":"NOT_ASSESSED",
+                "native_cleanup":"MARKER_OBSERVED" if process["cleanup_marker"] else "NOT_OBSERVED"}
     (run/"runner-report.json").write_text(json.dumps(result,indent=2)+"\n")
     return result
 
@@ -57,9 +92,12 @@ def main():
     p.add_argument("--output",type=Path,default=pt1.HERE/"runs")
     p.add_argument("--boot-frames",type=int,default=180)
     p.add_argument("--budget",type=int,help="optional lower budget for deliberate incomplete replay")
+    p.add_argument("--wall-seconds",type=float,default=180)
+    p.add_argument("--stall-seconds",type=float,default=10)
+    p.add_argument("--cancel-after-frames",type=int,help="diagnostic: request SIGTERM on first qualifying replay heartbeat")
     a=p.parse_args()
     try:
-        r=execute(a.runner,a.rom,a.validation,a.scenario,a.output,a.boot_frames,a.budget)
+        r=execute(a.runner,a.rom,a.validation,a.scenario,a.output,a.boot_frames,a.budget,a.wall_seconds,a.stall_seconds,a.cancel_after_frames)
     except (OSError,ValueError,KeyError) as exc:
         print("REFUSED: "+str(exc),file=sys.stderr);return 2
     print(json.dumps(r,indent=2))
