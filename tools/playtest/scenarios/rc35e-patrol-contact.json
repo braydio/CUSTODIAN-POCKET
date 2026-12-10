@@ -1,0 +1,67 @@
+[
+  {
+    "label": "settle",
+    "frames": 120,
+    "keys": []
+  },
+  {
+    "label": "confirm",
+    "frames": 20,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "release",
+    "frames": 120,
+    "keys": []
+  },
+  {
+    "label": "confirm_new_world",
+    "frames": 20,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "wait_for_world",
+    "frames": 210,
+    "keys": []
+  },
+  {
+    "label": "approach_east",
+    "frames": 120,
+    "keys": [
+      "RIGHT"
+    ]
+  },
+  {
+    "label": "approach_north",
+    "frames": 60,
+    "keys": [
+      "UP"
+    ]
+  },
+  {
+    "label": "approach_patrol",
+    "frames": 60,
+    "keys": [
+      "RIGHT"
+    ]
+  },
+  {
+    "label": "observe_patrol_1",
+    "frames": 60,
+    "keys": []
+  },
+  {
+    "label": "observe_patrol_2",
+    "frames": 60,
+    "keys": []
+  },
+  {
+    "label": "observe_patrol_3",
+    "frames": 60,
+    "keys": []
+  }
+]
