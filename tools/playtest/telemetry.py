@@ -7,15 +7,19 @@ import re
 import pt1
 
 SCHEMA=pt1.HERE/"telemetry"/"rc35e.schema.json"
+INFRA_SCHEMA=pt1.HERE/"telemetry"/"rc35e.infrastructure.schema.json"
 HOOK="local function screenshot(name)\n"
 META=["checkpoint","relative_frame","emulator_frame"]
 FRAME_CAP=4096
 FRAME_HOOK="        if offset==s.frames then\n"
 
 def schema_for(manifest):
-    raw=SCHEMA.read_bytes()
+    profile=manifest.get("telemetry_profile","core")
+    if profile not in ("core","infrastructure"):
+        raise ValueError("unknown telemetry profile")
+    raw=(INFRA_SCHEMA if profile=="infrastructure" else SCHEMA).read_bytes()
     s=json.loads(raw)
-    if (s["schema"]!=1 or s["release"]!=manifest["release"] or
+    if (s.get("profile","core")!=profile or s["schema"]!=1 or s["release"]!=manifest["release"] or
         s["rom_sha256"]!=manifest["rom_sha256"] or s["rom_crc32"]!=manifest["rom_crc32"]):
         raise ValueError("no approved telemetry schema for this ROM")
     seen=set()
@@ -31,7 +35,11 @@ def schema_for(manifest):
         raise ValueError("telemetry field budget exceeded")
     return s,pt1.sha(raw)
 
-def install(run,manifest,per_frame=False):
+def install(run,manifest,per_frame=False,infrastructure=False):
+    if infrastructure:
+        if not per_frame:
+            raise ValueError("infrastructure pilot requires per-frame sampling")
+        manifest["telemetry_profile"]="infrastructure"
     s,hash_=schema_for(manifest)
     base=(pt1.HERE/"replay.lua").read_text()
     script=(run/"run.lua").read_text()
@@ -119,6 +127,7 @@ def inspect(run,manifest):
     return {"status":"TELEMETRY_VALID" if not errors else "TELEMETRY_INVALID",
             "scope":"read-only privileged scalar observations; no player-visible fairness claim",
             "sampling":manifest.get("telemetry_sampling","checkpoint"),
+            **({"profile":"infrastructure"} if manifest.get("telemetry_profile")=="infrastructure" else {}),
             "errors":errors,"observations":observed,
             "gameplay_acceptance":"NOT_ASSESSED","state_determinism":"NOT_ASSESSED"}
 
