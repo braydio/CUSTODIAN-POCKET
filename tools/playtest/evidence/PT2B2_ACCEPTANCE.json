@@ -1,0 +1,80 @@
+{
+  "milestone": "PT2B.2",
+  "disposition": "ACCEPTED_REUSABLE_OFFLINE_DIAGNOSTIC_INGESTION",
+  "local_commit": "c457b3c590a8746bb30e4b386397d192d1f0d0d5",
+  "worktree": "clean (owner report)",
+  "tests": {
+    "passed": 94,
+    "seconds": 7.228,
+    "source": "owner report; local transcript not attached"
+  },
+  "integration": {
+    "status": "INGESTION_FIXTURES_VALID",
+    "source": "actual four independently accepted archived packets staged into scratch directories; exact selected artifact hashes, recomputed scalar report, events/action summaries and extension verdicts; actual CLI twice per lane, output compared byte-for-byte; no changes to source packets",
+    "cases": [
+      {
+        "case": "movement",
+        "counts": [
+          612,
+          16,
+          0,
+          12
+        ],
+        "output_sha256": "4398c67f7544beae0d56e733b107d0060f128301fc39d72fd4dc340e4494d8af",
+        "run_id": "a8c71255fa8e43c30b9daa285db757b89698e5babff3d8658e61262e99f6884c"
+      },
+      {
+        "case": "economy",
+        "counts": [
+          1741,
+          30,
+          0,
+          55
+        ],
+        "output_sha256": "fa7d33239d162fcfa5f16b635497bda81cd45e56b27e1700134b27c68821c033",
+        "run_id": "994d3edde15fc224b889a85c21f9745c122957ecb6ed45c0ef88928a90ec0d9f"
+      },
+      {
+        "case": "transfer",
+        "counts": [
+          3427,
+          48,
+          626,
+          85
+        ],
+        "output_sha256": "2a030ed7b5dbb0d57842bc0fbe9a92c536418c032a9ad818f3be87258c098887",
+        "run_id": "a76497ee4be7a2d361620d78272fdd3de4ba7f00a676b029a339a1f47317f08e"
+      },
+      {
+        "case": "patrol",
+        "counts": [
+          911,
+          12,
+          200,
+          11
+        ],
+        "output_sha256": "e9dfc1928861bdd149fd045c1fe340b0805f577f390b96111fa6b047eb27ad32",
+        "run_id": "0bccd144260f5b803ee1e7806372861537518ab687ac01cc73efba141e1c7a4e"
+      }
+    ],
+    "count_order": [
+      "observations",
+      "scalar_events",
+      "extension_events",
+      "action_summaries"
+    ],
+    "additional_control": "transfer-control-C",
+    "corruption_refusals": 9,
+    "exclusive_output_refusal": true,
+    "golden_projection_match": true
+  },
+  "owner_matches_independent_preflight": true,
+  "totals": {
+    "observations": 6691,
+    "scalar_events": 106,
+    "extension_events": 826,
+    "action_summaries": 163
+  },
+  "scope": "Owner-reproduced compatible RC35E no-save dense run evidence ingestion and sampled diagnostic events. Not authenticity, causal attribution, atomic state, fair perception, live policy, gameplay balance, persistence, FPS or audio. No native rerun.",
+  "next": "PT2C.1 screenshot-only perception"
+}
