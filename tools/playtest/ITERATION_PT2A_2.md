@@ -1,5 +1,24 @@
 # PT2A.2 — First powered economy and infrastructure observations
 
+## Final native disposition — semantic gate correction (2026-12-10)
+
+PT2A.2 native evidence ACCEPTED at the documented scope: [acceptance record](evidence/PT2A2_ACCEPTANCE.json). At d6dc45d, the 60-test suite passed; C/A/B completed 1740 frames, 1741 observations, 56 checkpoints and 55 actions each. Original expanded assertion failed at solar release (0 active, 0 generation), and the preserved report correctly stops there. Source and native evidence show that status() synchronously resets and rebuilds aggregates; emulator-frame sampling can observe partially executed status()/allocate_power(). Solar debit at 585, first later tick 617 (active 1/gen 4); extractor debit 669, first later tick 701 (active 2/gen 4/demand 2/used 2); storage debit 964, first later tick 997 (active 3/store 1/gen 4/demand 2/used 2). Values remain correct until next placement and through final collection. All original inventory/visual gates and inactive sentinels independently verified. No schema or gameplay edits; no general atomicity claim.
+
+**Supersedes the historical fixed-release cache assertions below.** The corrected gate is a specific, source-based first subsequent tick rule, not an arbitrary later sample search. Economic targets unchanged; record retains original failure. No new native run is required. Do not change the raw CSV, JSON events or original scenario. Orchestrator ran five new semantic tests and the exact committed verifier on the original archived packet; both passed. Full local 65-test suite remains pending. Owner next:
+```sh
+git status --short
+git fetch origin playtesting
+git merge --ff-only origin/playtesting
+git rev-parse HEAD
+python3 -m unittest discover -s tools/playtest -v
+EVIDENCE="$HOME/Downloads/PT2A2-paced-economy-evidence.zip"
+sha256sum "$EVIDENCE"
+python3 tools/playtest/check_first_power.py "$EVIDENCE"
+echo "offline semantic verifier exit=$?"
+```
+Set EVIDENCE to actual saved path if elsewhere. Expected 65 tests and PACED_ECONOMY_VALID, exit 0, archive SHA256 0a7802e7f6d107f0968c39a55b370fbca159bbe3dd9df64fa3109cfb4a74f971. Return HEAD, test count/exit and verifier JSON; no new ZIP or native runs needed. PT2A.3 is next: design per-structure/port/buffer observations and a real extractor-conveyor-storage transfer test, preserving asynchronous raw fields and distinguishing verified stable observations from in-flight cache samples. Historical instructions below are retained as prior handoff evidence, not current execution requirements.
+
+
 ## Native timing correction — 2026-12-10
 Original handoff 9c1688e passed all 60 offline tests and mechanical native replay but failed storage selection. See [independently verified failure record](evidence/PT2A2_FIRST_NATIVE_FAILURE.json). Original scenario preserved unchanged as negative evidence. The actual tool remained Extractor; prior construction notice was stale. Inventory debit at replay frame 669, next tick change 701; both six-frame catalogue inputs occurred in that plateau. Native sampling latency is strongly supported, but exact button polling is not directly traced. Corrected rc35e-first-power-paced.json preserves every step through place_extractor_release (678 frames), adds 90 neutral frames after extractor, increases edge-triggered catalogue presses to 18 and releases to 30, retains six-frame directional cursor taps with 18-frame releases, uses 18-frame placement press and 90-frame release to settle before exiting, and spaces exit. Host preflight using the exact source at nominal half-rate updates passed selection, placement and collection; native timing still pending. No emulator or game changes and no relaxation of economic gates. Reuse existing runner, core and ROM. Rerun 60 tests, then run corrected scenario below. At reopen_for_storage_release verify Factory catalogue visible; at storage_item_release verify Storage highlighted; at select_storage_release verify placement tool says Storage, not Extractor; at place_storage_release verify structure and debit. If any fail, preserve first failing gate; do not run expanded trials. All comparisons must use corrected scenario C/A/B only; old failed run is not comparable. New counts 1740 frames, 82 heartbeats, 56 PNGs, 1741 dense rows, 55 action windows. No fixed expected collection quantity beyond positive scrap. Original failure ZIP need not be reattached since independently verified.
 
