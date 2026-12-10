@@ -1,0 +1,53 @@
+{
+  "milestone": "PT3B.3",
+  "status": "OWNER_REPORTED_PASS_INDEPENDENT_ARCHIVE_AUDIT_PENDING",
+  "execution_head": "cfaf52f74a0bb37f6557260026064026355f2f1d",
+  "source_blobs": {
+    "implementation": "d2a6237f752d8bbc502eb44847267c19e2aef478",
+    "tests": "10683e3b3a856804a465c89ae5bf4fa5deabff7a",
+    "handoff": "486ee661b5c4c2b3f2da5912b1da5df3bfddab5e"
+  },
+  "archive_sha256": "500be041ec23c4a4a6a467b02d8afcc90b7148abb81004551ec05fe8bb6c687d",
+  "archive_members": 1102,
+  "reported": {
+    "tests": "208/208",
+    "preflight": "PARALLEL_RECORDING_PREFLIGHT_VALID",
+    "combined": "PARALLEL_ADAPTIVE_RECORDING_MATCHED",
+    "workers": 2,
+    "available_logical_cpus": 16,
+    "affinity": {
+      "short-A": [
+        0,
+        1
+      ],
+      "late-A": [
+        2,
+        3
+      ]
+    },
+    "nice": 5,
+    "distinct_live_emulator_pids": [
+      589121,
+      589122
+    ],
+    "native_supervision_overlap_seconds": 11.607452,
+    "batch_elapsed_seconds": 29.049323,
+    "full_serial_frame_parity": true,
+    "adaptive_trace_parity": true,
+    "frame_hashes": 7250,
+    "display_variables_absent": true,
+    "checkout_clean": true,
+    "source_rom_unchanged": true,
+    "video_sha256": {
+      "short-A": "eef0073d8f85d27a5af679f67337e1a2cc0f45cf5fe1a081c3c6f2ccd858e194",
+      "late-A": "820e795f27a9d7aa504c2cf6c76666f580a1fb7a94629c09cb3f80e4d2872aaa"
+    },
+    "full_video_decode": true
+  },
+  "limitations": [
+    "Local archive inaccessible to orchestrator; upload rejected both Downloads and staging paths.",
+    "Overlap is native supervision interval intersection with a simultaneous liveness sample, not concurrent CPU execution time.",
+    "No comparable serial batch wall time, hard resource quotas, or speedup claim."
+  ],
+  "next": "Close infrastructure phase operationally; PT3C.1 industrial capacity/backpressure and manufacturing catalogue discovery on pinned RC35E."
+}
