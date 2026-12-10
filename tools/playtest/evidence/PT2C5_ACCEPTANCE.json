@@ -1,0 +1,112 @@
+{
+  "milestone": "PT2C.5",
+  "disposition": "ACCEPTED_CONTINUOUS_FIXED_STORAGE_PLACEMENT_AND_NATIVE_WITHHELD_COMMAND_WATCHDOG",
+  "local_commit": "e420f48b9742ba573e93537809c0674df78a4470",
+  "archive_sha256": "c04c257803bad2ae61ecaf6e7dcff7fe7d3e88cc0992385d4eb6edf84953f2f9",
+  "archive_bytes": 1548237,
+  "entries": 187,
+  "zip_crc": "pass",
+  "tests": {
+    "passed": 135,
+    "seconds": 7.449,
+    "source": "archived transcript"
+  },
+  "fixture_sha256": "745c28b60a089ac3b5447f1a87cefa8d5a05ceaf9cc6dd1271dfe361a85f99b5",
+  "parent_archive_sha256": "0a7802e7f6d107f0968c39a55b370fbca159bbe3dd9df64fa3109cfb4a74f971",
+  "independent_review": {
+    "input_rows": 2952,
+    "scalar_rows": 2955,
+    "pngs_decoded_and_hashed": 137,
+    "ready_markers": 13,
+    "success_pair_byte_identical": true,
+    "reference_raw_streams_and_screenshot_hashes_exact": true,
+    "visual_decisions_recomputed": true,
+    "placement_verifier_recomputed": true,
+    "withheld_verifier_recomputed": true,
+    "fixture_hash_verified": true,
+    "success_native_processes_exit_cleanup_reaping_pass": true,
+    "archive_path_scan_pass": true,
+    "visual_review": "Owner reviewed six decision captures; orchestrator decoded images and recomputed screen features. Binary identities from owner fingerprints; binaries excluded."
+  },
+  "success": [
+    {
+      "id": "A",
+      "seconds": 2.173,
+      "frames": 1068,
+      "pngs": 49,
+      "observations": 1069,
+      "heartbeats": 60,
+      "ready_markers": 6,
+      "returncode": 0,
+      "cleanup": true,
+      "reaped": true
+    },
+    {
+      "id": "B",
+      "seconds": 0.916,
+      "frames": 1068,
+      "pngs": 49,
+      "observations": 1069,
+      "heartbeats": 60,
+      "ready_markers": 6,
+      "returncode": 0,
+      "cleanup": true,
+      "reaped": true
+    }
+  ],
+  "decisions": [
+    "RIGHT",
+    "SELECT",
+    "LEFT",
+    "LEFT",
+    "PLACE",
+    "STOP"
+  ],
+  "decision_frames": [
+    816,
+    864,
+    912,
+    936,
+    960,
+    1068
+  ],
+  "decision_sha256": "951c4dc9fb936b35b130084fd64e19caf50abc528919bc7fd46e76f7c4be0bd9",
+  "selection_report_sha256": "8cb7f475b1c7f004f9eaaa6fe48d7a36dc4c7018623d057d9f2f5d503d4d6525",
+  "placement": {
+    "debit_frame": 964,
+    "first_later_tick_frame": 997,
+    "settled": {
+      "mode": 2,
+      "scrap": 0,
+      "stone": 1,
+      "active_count": 3,
+      "store": 1,
+      "power_gen": 4,
+      "power_used": 2,
+      "power_demand": 2
+    }
+  },
+  "fault": {
+    "status": "STALL_TIMEOUT",
+    "seconds": 12.705,
+    "last_progress": {
+      "phase": "replay",
+      "frames": 810
+    },
+    "signals": [
+      "SIGTERM",
+      "SIGKILL"
+    ],
+    "returncode": -9,
+    "reaped": true,
+    "cleanup_marker": false,
+    "frames": 816,
+    "observations": 817,
+    "pngs": 39,
+    "ready_markers": 1,
+    "exact_parent_prefix": true,
+    "fifo_absent": "owner report and allowlisted packet",
+    "scope": "intentional incomplete diagnostic, not gameplay success"
+  },
+  "scope": "Fixed-route actual screen-gated placement and native watchdog containment, not general planning, held-out recognition, OS isolation, autonomy, balance, persistence, audio or FPS. PT2C complete within documented scope."
+}
