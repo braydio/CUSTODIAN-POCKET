@@ -1,0 +1,100 @@
+{
+  "milestone": "PT2A.4",
+  "disposition": "ACCEPTED_NATIVE_FIXED_SLOT_PATROL_CONTACT",
+  "local_commit": "948d0bad40dc3336dffcf108c16e6345a6f08ab6",
+  "archive_sha256": "1e7f9f8a693215e1222d6eae05de3a13e5db9eb46811cb007959d3cb510e1e01",
+  "archive_bytes": 462374,
+  "entries": 69,
+  "zip_crc": "pass",
+  "offline_tests": {
+    "passed": 80,
+    "transcript_seconds": 7.238,
+    "owner_report_seconds": 7.23,
+    "exit": 0
+  },
+  "runner_sha256": "3f648602c0ca2b8f3867e4487a8b043dcc517734050f12c50029b8f8e8ccc29d",
+  "core_sha256": "816fba6b648c710b941035b784ce5fa7dd58016527538e29eba822d37d241a83",
+  "rom_sha256": "1c4a001cb522c4e29c2fd6d3e4c14b6b1eb135b1c142b7c0357ddb952f7958d1",
+  "scenario_sha256": "88911a8ac34482cc4f68f4c3fcd11b85da3b8ecac746b2df1fad4019c4269199",
+  "schema_sha256": "c56f222b20359fe0a7ba9b3231773cebf0584a008c157b6da87c6cc745b4fdf5",
+  "runs": [
+    {
+      "id": "C",
+      "seconds": 0.75,
+      "frames": 910,
+      "observations": 911,
+      "pngs": 12,
+      "heartbeats": 55,
+      "termination": "COMPLETED"
+    },
+    {
+      "id": "A",
+      "seconds": 0.736,
+      "frames": 910,
+      "observations": 911,
+      "pngs": 12,
+      "heartbeats": 55,
+      "termination": "COMPLETED"
+    },
+    {
+      "id": "B",
+      "seconds": 0.733,
+      "frames": 910,
+      "observations": 911,
+      "pngs": 12,
+      "heartbeats": 55,
+      "termination": "COMPLETED"
+    }
+  ],
+  "independent_review": {
+    "input_rows": 2730,
+    "scalar_rows": 2733,
+    "patrol_rows": 1822,
+    "pngs_decoded_and_hashed": 36,
+    "scalar_input_event_visual_parity": "exact",
+    "patrol_csv_and_report_parity": "exact",
+    "alert_windup_hp_transitions_recomputed": true,
+    "visual_contact_review": "owner reviewed screenshots; orchestrator decoded and hash-verified all images",
+    "binary_identity": "owner fingerprints; binaries excluded"
+  },
+  "contact": {
+    "initial_slot": {
+      "x": 712,
+      "y": 1448,
+      "hp": 4,
+      "kind": 0,
+      "raid": 0,
+      "alert": 0
+    },
+    "first_alert_frame": 706,
+    "idle_start_frame": 730,
+    "windup_entry_frames": [
+      787,
+      844,
+      903
+    ],
+    "hp_decreases": [
+      {
+        "relative_frame": 803,
+        "emulator_frame": 1462,
+        "before": 100,
+        "after": 90
+      },
+      {
+        "relative_frame": 863,
+        "emulator_frame": 1522,
+        "before": 90,
+        "after": 80
+      }
+    ],
+    "final_player_hp": 80,
+    "final_sentinel_hp": 4,
+    "final_sentinel_xy": [
+      682,
+      1416
+    ],
+    "stationary_normal_mode": true,
+    "raid_inactive": true
+  },
+  "scope": "Fixed sentinel slot and sampled alert/windup and coincident player HP loss in scripted fresh approach; not unique damage attribution, general actor enumeration, active raids, balance, whole-state, fair perception, persistence, audio or FPS."
+}
