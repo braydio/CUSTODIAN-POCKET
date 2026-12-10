@@ -1,0 +1,40 @@
+{
+  "milestone": "PT3A.4",
+  "disposition": "FIRST_OFFLINE_GATE_FAILED_CORRECTION_COMMITTED_NATIVE_PENDING",
+  "failed_head": "16b3c70d00a6e4298c9d5e389db14a754241b24b",
+  "failure_archive_sha256": "5b874381343dae20cf4f70f44713e5eabd18ba3f56ddf5d356f78d9f69b7deac",
+  "failure_archive_bytes": 3985,
+  "entries": 2,
+  "zip_crc": "pass",
+  "owner_suite": {
+    "tests": 159,
+    "passed": 158,
+    "errors": 1,
+    "seconds": 7.436
+  },
+  "failure": "test_tile_observation.TileTests.test_generated_addresses_and_packed_power; schema identity mismatch",
+  "root_cause": "Python evaluated schema_path=SCHEMA at definition time; patched default ignored. All three functions now accept None and schema_for resolves SCHEMA at call time. Explicit schema unchanged, all identity/layout/range checks unchanged.",
+  "corrected_blobs": {
+    "tile_observation": "f4c69702bb5da33ca0aefb81d64f6290e3ea6030",
+    "test_tile_observation": "febd67dbed8846e7811422b4915d9162c249fd63"
+  },
+  "validation": {
+    "original_error_reproduced": true,
+    "focused_tests": {
+      "passed": 26,
+      "seconds": 0.033,
+      "modules": [
+        "test_tile_observation",
+        "test_joined",
+        "test_extractor",
+        "test_bootstrap"
+      ],
+      "scope": "actual isolated tests using minimal pt1 HERE/sha shim; full suite not run"
+    },
+    "original_default_inspection": "TRANSFER_SEMANTICS_VALID; exact accepted PT2A.3 tile report reproduced, final stock6",
+    "joined_fixture_sha256": "5211c9d67ba8cb441bd6e2d6cf65b4d96752a08ec5d4c03fffb589f69ff396eb",
+    "fixture_byte_identical": true,
+    "lua_mock": "Actual full generated Lua with real FIFO/controller and archive/host screenshot exemplars; 3642 frames, 3643 aligned scalar/tile rows, 85 images, STOP, neutral keys. Mock read values zero; no native evidence."
+  },
+  "next_gate": "161 tests (159 original including restored test + 2 new); same fixture and original native A/B instructions; no native execution until offline passes."
+}
