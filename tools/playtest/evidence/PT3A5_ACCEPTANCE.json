@@ -1,0 +1,113 @@
+{
+  "milestone": "PT3A.5",
+  "disposition": "ACCEPTED_NATIVE_ADAPTIVE_SOLAR_SETTLING_TWO_TIMINGS",
+  "local_commit": "01d956db978899f2fc89e59aed761fe2a5072059",
+  "archive_sha256": "96a1b561e0eba0ebe161851531f5c33bfa4236656088dc29795453eb27b23de9",
+  "archive_bytes": 1126777,
+  "entries": 208,
+  "zip_crc": "pass",
+  "tests": {
+    "passed": 168,
+    "seconds": 7.433,
+    "source": "owner gate transcript summary"
+  },
+  "fixture_sha256": "1a2c216ab30b9d56482061c5c47dc83ea570bc70657c48a26484ba13bb02db2d",
+  "independent_review": {
+    "verifier": "actual verify_adaptive_solar.py against accepted economy archive and staged native four-lane evidence; ADAPTIVE_SOLAR_VARIATION_MATCHED",
+    "recomputed_combined_sha256": "61c7cd587b4c7996c6b9185b3943faed52e87875445b0b73d1e220744241ab0e",
+    "combined_byte_identical": true,
+    "input_rows": 2568,
+    "scalar_rows": 2572,
+    "pngs_decoded_and_hashed": 98,
+    "ready_markers": 46,
+    "protocol_transcripts_valid": true,
+    "scalar_events_recomputed": true,
+    "visual_decisions_recomputed": true,
+    "exact_reference_prefix_frames": 588,
+    "within_timing_pair_exact": true,
+    "binary_identity": "owner-reported pins; binaries excluded"
+  },
+  "lanes": [
+    {
+      "lane": "short-A",
+      "frames": 642,
+      "observations": 643,
+      "pngs": 26,
+      "markers": 13,
+      "confirmation_frames": [
+        630,
+        642
+      ],
+      "unconfirmed_frames": [
+        594,
+        606,
+        618
+      ],
+      "cleanup": true,
+      "reaped": true
+    },
+    {
+      "lane": "short-B",
+      "frames": 642,
+      "observations": 643,
+      "pngs": 26,
+      "markers": 13,
+      "confirmation_frames": [
+        630,
+        642
+      ],
+      "unconfirmed_frames": [
+        594,
+        606,
+        618
+      ],
+      "cleanup": true,
+      "reaped": true
+    },
+    {
+      "lane": "late-A",
+      "frames": 642,
+      "observations": 643,
+      "pngs": 23,
+      "markers": 10,
+      "confirmation_frames": [
+        630,
+        642
+      ],
+      "unconfirmed_frames": [],
+      "cleanup": true,
+      "reaped": true
+    },
+    {
+      "lane": "late-B",
+      "frames": 642,
+      "observations": 643,
+      "pngs": 23,
+      "markers": 10,
+      "confirmation_frames": [
+        630,
+        642
+      ],
+      "unconfirmed_frames": [],
+      "cleanup": true,
+      "reaped": true
+    }
+  ],
+  "outcome": {
+    "harvest_frame": 518,
+    "debit_frame": 585,
+    "first_later_tick_frame": 617,
+    "first_visual_confirmation_frame": 630,
+    "inventory": [
+      8,
+      6
+    ],
+    "active_count": 1,
+    "power_gen": 4,
+    "power_used": 0,
+    "power_demand": 0,
+    "store": 0
+  },
+  "scope": "Actual bounded neutral-only adaptive settling under two observation schedules, exact within-pair repeatability; no repeated placement. Not generalized site search, arbitrary timing or general policy isolation.",
+  "next": "PT3A.6 integrated adaptive solar-to-industry handoff"
+}
