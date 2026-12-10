@@ -26,6 +26,10 @@ def supervise(argv, cwd, env, *, boot, budget, wall=180.0, stall=10.0,
     last=start
     buf=bytearray()
     pending=bytearray()
+    protocol_log=bytearray()
+    protocol_cap=128*1024
+    read_fd,write_fd=os.pipe()
+    child_env={**env,"PT1_PROTOCOL_FD":str(write_fd)}
     phase=None
     frame=None
     count=0
@@ -61,9 +65,12 @@ def supervise(argv, cwd, env, *, boot, budget, wall=180.0, stall=10.0,
         nonlocal phase,frame,count,last,cleanup,suspended
         raw=raw.rstrip(b"\r")
         if raw==b"PT1_CLEANUP complete":
+            if cleanup:
+                stop("PROTOCOL_ERROR")
             cleanup=True
             return
-        if not raw.startswith(b"PT1_PROGRESS"):
+        if cleanup:
+            stop("PROTOCOL_ERROR")
             return
         match=PROGRESS.fullmatch(raw)
         if not match:
@@ -89,16 +96,18 @@ def supervise(argv, cwd, env, *, boot, budget, wall=180.0, stall=10.0,
             send(signal.SIGSTOP)
     try:
         try:
-            p=subprocess.Popen(argv,cwd=cwd,env=env,stdin=subprocess.DEVNULL,
+            p=subprocess.Popen(argv,cwd=cwd,env=child_env,stdin=subprocess.DEVNULL,
                                stdout=subprocess.PIPE,stderr=subprocess.STDOUT,
-                               start_new_session=True)
+                               pass_fds=(write_fd,),start_new_session=True)
         except OSError as exc:
             return {"status":"START_ERROR","returncode":None,"output":str(exc),
                     "reaped":True,"heartbeat_count":0,"last_progress":None,
-                    "cleanup_marker":False,"signals":[]}
+                    "cleanup_marker":False,"signals":[],"protocol_output":"","protocol_version":2}
+        finally:
+            os.close(write_fd)
         with selectors.DefaultSelector() as sel:
-            sel.register(p.stdout,selectors.EVENT_READ)
-            eof=False
+            sel.register(p.stdout,selectors.EVENT_READ,"log")
+            sel.register(read_fd,selectors.EVENT_READ,"protocol")
             while True:
                 now=time.monotonic()
                 if cancelled:
@@ -113,33 +122,39 @@ def supervise(argv, cwd, env, *, boot, budget, wall=180.0, stall=10.0,
                     kill_at=now
                 if kill_at is not None and now-kill_at>=2.0:
                     break
-                if eof:
+                if not sel.get_map():
                     if p.poll() is not None:
                         break
                     time.sleep(0.02)
                     continue
-                if not sel.select(0.05):
-                    continue
-                data=os.read(p.stdout.fileno(),4096)
-                if not data:
-                    eof=True
-                    sel.unregister(p.stdout)
-                    if pending:
-                        line(bytes(pending))
+                for key,_ in sel.select(0.05):
+                    data=os.read(key.fd,4096)
+                    if not data:
+                        sel.unregister(key.fileobj)
+                        if key.data=="protocol" and pending:
+                            stop("PROTOCOL_ERROR")
+                            pending.clear()
+                        continue
+                    if key.data=="log":
+                        room=cap-len(buf)
+                        buf.extend(data[:room])
+                        if len(data)>room:
+                            stop("OUTPUT_LIMIT")
+                        continue
+                    room=protocol_cap-len(protocol_log)
+                    protocol_log.extend(data[:room])
+                    if len(data)>room:
+                        stop("PROTOCOL_ERROR")
                         pending.clear()
-                    continue
-                room=cap-len(buf)
-                if len(data)>room:
-                    buf.extend(data[:room])
-                    stop("OUTPUT_LIMIT")
-                    pending.clear()
-                    continue
-                buf.extend(data)
-                pending.extend(data)
-                while b"\n" in pending:
-                    raw,_,rest=pending.partition(b"\n")
-                    pending=bytearray(rest)
-                    line(raw)
+                        continue
+                    pending.extend(data)
+                    while b"\n" in pending:
+                        raw,_,rest=pending.partition(b"\n")
+                        pending=bytearray(rest)
+                        line(raw)
+                    if len(pending)>64:
+                        stop("PROTOCOL_ERROR")
+                        pending.clear()
     except KeyboardInterrupt:
         if p is not None:
             stop("CANCEL_REQUESTED")
@@ -154,11 +169,13 @@ def supervise(argv, cwd, env, *, boot, budget, wall=180.0, stall=10.0,
                 except subprocess.TimeoutExpired:
                     pass
             p.stdout.close()
+        os.close(read_fd)
         for sig,handler in old.items():
             signal.signal(sig,handler)
     return {"status":reason or "EXITED","returncode":p.returncode,
             "elapsed_seconds":round(time.monotonic()-start,3),
             "output":buf.decode("utf-8",errors="replace"),
+            "protocol_version":2,"protocol_output":protocol_log.decode("utf-8",errors="replace"),
             "heartbeat_count":count,
             "last_progress":None if phase is None else {"phase":phase,"frames":frame},
             "cleanup_marker":cleanup,"signals":signals,"reaped":p.returncode is not None}
