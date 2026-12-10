@@ -1,0 +1,156 @@
+{
+  "milestone": "PT3A.6",
+  "disposition": "ACCEPTED_NATIVE_ADAPTIVE_SOLAR_TO_INDUSTRY_TWO_TIMINGS",
+  "execution_commit": "8ca8fc9e04714c68256116fdc64096b6789d848f",
+  "archive_sha256": "b0e369eaf15ca823bb3f4ae6df1ddd9a3e0a0b204957889cf37af285ca7bb435",
+  "archive_bytes": 4196202,
+  "entries": 597,
+  "indexed_payloads_verified": 596,
+  "zip_crc": "pass",
+  "tests": {
+    "passed": 174,
+    "seconds": 7.457,
+    "source": "archived full owner transcript"
+  },
+  "fixture_sha256": "2b928b586864ce448e94ec53fb04671fe637371f4feabb682cb93d24b83636b7",
+  "independent_review": {
+    "method": "Separate raw archive audit; recomputed outcome and combined JSON, not rerun of committed Python verifier",
+    "combined_sha256": "5967b59cc1b68640f47abfa5d1c5d143dd5d544a693920c4ccbf8e6e529584df",
+    "combined_byte_identical": true,
+    "inputs": 14544,
+    "scalar_rows": 14548,
+    "tile_rows": 14548,
+    "pngs_decoded_hashed": 350,
+    "ready_markers": 174,
+    "exact_parent_prefix_frames": 642,
+    "within_timing_pair_exact": true,
+    "cross_timing_physical_masks_exact": true,
+    "cross_timing_selected_scalar_values_exact": true,
+    "protocol_transcripts_valid": true,
+    "decision_markers_and_prefix_verified": true,
+    "limits": "New suffix visual classifications and event derivation not independently rerun using original policy; owner verifier reports passed. Runtime binaries excluded; pins owner-reported."
+  },
+  "lanes": [
+    {
+      "lane": "short-A",
+      "frames": 3636,
+      "observations": 3637,
+      "pngs": 89,
+      "markers": 45,
+      "confirmations": [
+        630,
+        642
+      ],
+      "unconfirmed": [
+        594,
+        606,
+        618
+      ],
+      "normal_exit": true,
+      "reaped": true
+    },
+    {
+      "lane": "short-B",
+      "frames": 3636,
+      "observations": 3637,
+      "pngs": 89,
+      "markers": 45,
+      "confirmations": [
+        630,
+        642
+      ],
+      "unconfirmed": [
+        594,
+        606,
+        618
+      ],
+      "normal_exit": true,
+      "reaped": true
+    },
+    {
+      "lane": "late-A",
+      "frames": 3636,
+      "observations": 3637,
+      "pngs": 86,
+      "markers": 42,
+      "confirmations": [
+        630,
+        642
+      ],
+      "unconfirmed": [],
+      "normal_exit": true,
+      "reaped": true
+    },
+    {
+      "lane": "late-B",
+      "frames": 3636,
+      "observations": 3637,
+      "pngs": 86,
+      "markers": 42,
+      "confirmations": [
+        630,
+        642
+      ],
+      "unconfirmed": [],
+      "normal_exit": true,
+      "reaped": true
+    }
+  ],
+  "outcome": {
+    "harvest_frame": 518,
+    "stages": [
+      [
+        "solar",
+        585,
+        617,
+        1
+      ],
+      [
+        "extractor",
+        887,
+        919,
+        2
+      ],
+      [
+        "storage",
+        1171,
+        1203,
+        3
+      ],
+      [
+        "west",
+        2305,
+        2337,
+        4
+      ],
+      [
+        "south",
+        2582,
+        2614,
+        5
+      ]
+    ],
+    "power_gen": 4,
+    "power_used": 2,
+    "power_demand": 2,
+    "inventory": [
+      2,
+      1
+    ],
+    "storage_stock": [
+      2,
+      6
+    ],
+    "cargo_samples": {
+      "west": 367,
+      "south": 85
+    },
+    "first_cargo_frames": {
+      "west": 2342,
+      "south": 2619
+    },
+    "neutral_transfer_frames": 900
+  },
+  "scope": "Known fixed layout and guarded route; two accepted solar observation schedules. No general autonomy, arbitrary layout, or native timing generalization.",
+  "next": "PT3A.7 bounded extractor settling, first establish actual-screen guard and failure-path preflight."
+}
