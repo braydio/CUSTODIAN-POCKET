@@ -1,0 +1,51 @@
+{
+  "milestone": "PT3B.2",
+  "status": "OWNER_REPORTED_PASS_INDEPENDENT_ARCHIVE_AUDIT_PENDING",
+  "execution_head": "eda6e51da27136e861a4cd821d548d91edb689c5",
+  "source_blobs": {
+    "implementation": "7d13d3891198288d50e2a389cdc653161ad6799d",
+    "tests": "7262c46bb5615edd655f02bee6e2255036ed1103",
+    "handoff": "0110ed59da48f0748745d5af6729f32e2de73517"
+  },
+  "archive_sha256": "766edd89d63ccfbe394473a6a73b3b82cb8950148f7d6af2556b5e6dcb1ed08c",
+  "archive_members": 339,
+  "reported": {
+    "tests": "200/200",
+    "preflight": "ADAPTIVE_RECORDING_PREFLIGHT_VALID",
+    "lineage": "PT3A8_LINEAGE_VERIFIED",
+    "combined": "ADAPTIVE_RECORDING_VARIATION_MATCHED",
+    "runtime": "mGBA 0.10.5 protocol 2; FFmpeg/ffprobe n9.1 + libx264",
+    "rom_unchanged": true,
+    "display_free": true,
+    "checkout_clean": true,
+    "lanes": [
+      {
+        "case": "short-A",
+        "frames": 3600,
+        "recording_pngs": 3601,
+        "checkpoints": 93,
+        "markers": 49,
+        "handoff": 942,
+        "full_fixed_frame_parity": true,
+        "telemetry_parity": true,
+        "video_sha256": "b6f88b6b25579acd412d5fd468ab275af0f9d1f76b4e7f84f68d6d5292142af5"
+      },
+      {
+        "case": "late-A",
+        "frames": 3648,
+        "recording_pngs": 3649,
+        "checkpoints": 90,
+        "markers": 46,
+        "handoff": 990,
+        "telemetry_parity": true,
+        "video_sha256": "512267cc7bf90c27af1b951e1435b96bb9d9d98c8c162bf2c1e8eb8a0b44949b"
+      }
+    ],
+    "full_decode": true
+  },
+  "limitations": [
+    "No attached archive or video bytes available for independent review; local path is not accessible here.",
+    "No parallel execution or general campaign acceptance claimed."
+  ],
+  "next": "PT3B.3 two-process parallel adaptive recording, serial baseline parity and actual overlap proof"
+}
