@@ -1,0 +1,90 @@
+{
+  "milestone": "PT2A.1",
+  "disposition": "ACCEPTED_DENSE_NATIVE_OBSERVATIONS_AND_DIAGNOSTIC_EVENTS",
+  "archive_sha256": "014f2764debee19cfa1e34d3d1be0438e54282945b1383b4dd1bb6dbdd4ee4f7",
+  "entries": 68,
+  "zip_crc": "pass",
+  "local_commit": "282b1c3f3e0b07deb33ccf7c733e66447c2c0033",
+  "offline_tests": {
+    "passed": 54,
+    "seconds": 7.627,
+    "source": "owner transcript independently inspected"
+  },
+  "runtime": {
+    "protocol": 2,
+    "runner_sha256": "3f648602c0ca2b8f3867e4487a8b043dcc517734050f12c50029b8f8e8ccc29d",
+    "core_sha256": "816fba6b648c710b941035b784ce5fa7dd58016527538e29eba822d37d241a83"
+  },
+  "rom_sha256": "1c4a001cb522c4e29c2fd6d3e4c14b6b1eb135b1c142b7c0357ddb952f7958d1",
+  "binary_identity": "owner fingerprints; actual binaries correctly omitted",
+  "runs": [
+    {
+      "id": "A",
+      "frames": 611,
+      "observations": 612,
+      "first": 660,
+      "last": 1270,
+      "heartbeats": 45,
+      "pngs": 13,
+      "events": 16,
+      "actions": 12,
+      "elapsed_seconds": 0.967
+    },
+    {
+      "id": "B",
+      "frames": 611,
+      "observations": 612,
+      "first": 660,
+      "last": 1270,
+      "heartbeats": 45,
+      "pngs": 13,
+      "events": 16,
+      "actions": 12,
+      "elapsed_seconds": 1.022
+    }
+  ],
+  "archived_parent_control": {
+    "frames": 611,
+    "pngs": 13,
+    "elapsed_seconds": 1.006
+  },
+  "parent_archive_sha256": "db7b0bed4767ec1f2b3a1af3a2c420232a11674c944b1cebf3a191442fa2ec8e",
+  "parent_archive_independently_verified": true,
+  "all_39_pngs_decoded_and_hashed": true,
+  "all_1833_input_rows_verified": true,
+  "independently_recomputed_24_action_summaries_and_32_events": true,
+  "strict": "MATCHED_BOUNDARIES",
+  "dense_csv_sha256": "edaaf41ab4d6b924a69b378e4de4988845665429ce8b2a46a0835cf431731610",
+  "events_sha256": "225c75e308303a9dcd4a4b28fce6d11751955f55fc0792023ba65ce6c20cca96",
+  "parent_boundary_rows_matched": 13,
+  "parent_input_trace_and_pngs_matched": true,
+  "observations": {
+    "world_entry": 306,
+    "sprint_locomotion_enter": 524,
+    "sprint_locomotion_exit": 533,
+    "sprint_delta_x": 36,
+    "sprint_moving_frames": 4,
+    "attack_kind_transitions": [
+      [
+        548,
+        0,
+        1
+      ],
+      [
+        551,
+        1,
+        4
+      ],
+      [
+        598,
+        4,
+        0
+      ]
+    ],
+    "stamina_min": 70,
+    "stamina_final": 84,
+    "final_hp": 100,
+    "inventory_delta": 0
+  },
+  "scope": "Dense samples, sampled transitions, temporal action summaries and noninterference at validated boundaries. Not whole-state determinism, causality, fair perception, balance, audio/FPS or persistence."
+}
