@@ -1,0 +1,45 @@
+{
+  "milestone": "PT1.3",
+  "disposition": "BLOCKED_NATIVE_INTRO_PROTOCOL",
+  "prior_commit": "7a8f1f856154f20d1393ed5ea4a2dc916d7e5c34",
+  "owner_report": {
+    "offline_tests": {
+      "passed": 44,
+      "seconds": 2.769
+    },
+    "rom_sha256": "1c4a001cb522c4e29c2fd6d3e4c14b6b1eb135b1c142b7c0357ddb952f7958d1",
+    "source_sha256": "d10524754599d896e618ad85a40118bb1e01963b57a7711c85736c4a651fd51e",
+    "runner_sha256": "88c47c3e57e96caa8ef36455ffadfb1164c4961b1a10a93eda269bf8ab14a205",
+    "core_sha256": "816fba6b648c710b941035b784ce5fa7dd58016527538e29eba822d37d241a83",
+    "boot_frames": 180,
+    "recorded_frames": 211,
+    "expected_frames": 480,
+    "termination": "PROTOCOL_ERROR",
+    "signals": [
+      "SIGTERM"
+    ],
+    "native_exit": 6,
+    "cleanup_marker": true,
+    "reaped": true,
+    "log_observation": "DMA logs reportedly interleave with heartbeats near replay frame 180",
+    "archive_name": "PT1_3-intro-failure.zip",
+    "archive_sha256": "8055e6c21dd514be00537ca312a86c1c7e7f8260d5d949b2d9a07139cf2655b4"
+  },
+  "archive_review": "NOT_ACCESSIBLE; archive not mounted or found in conversation/library search. Exact line and hash not independently verified. Reattach for review.",
+  "confirmed_source_issue": "v1 native records go to stderr while supervisor merges stdout/stderr, allowing ordinary diagnostic bytes to corrupt line framing or masquerade as control records",
+  "diagnosis": "transport contamination is consistent with owner report; exact incident not proven without archive",
+  "correction": "Protocol 2 dedicated inherited POSIX pipe; single native write per record, strict validation independent of bounded merged stdout/stderr, separate protocol_output field; reject v1 binary; production limits unchanged.",
+  "orchestrator_test": {
+    "scope": "isolated exact Git-blob-matched supervisor.py and test_supervisor.py with copied disposition function from launcher",
+    "initial_result": "10/12; two short synthetic watchdog cases timed out before first heartbeat (confirmed zero records, SIGTERM only)",
+    "correction": "Synthetic-only timeout margin widened and fault-state heartbeat assertions added",
+    "final_result": "12/12 passed",
+    "seconds": 12.7,
+    "supervisor_blob": "9e33d981430d6dc8d211f2e7d98fed5df068ad70",
+    "test_blob": "70222da6be1afb9f36b831e15131f39d05358116",
+    "native_build": "NOT_RUN",
+    "full_suite": "NOT_RUN"
+  },
+  "control_and_telemetry": "NOT_RUN",
+  "next": "Fetch protocol-2 correction; run 47 offline tests; rebuild pinned native adapter (preserve previous binary/build); execute historical no-save smoke and short-budget regression, then RC35E cinematic and original PT1.3 gates if successful."
+}
