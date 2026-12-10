@@ -1,0 +1,43 @@
+{
+  "milestone": "PT3B.1",
+  "status": "OWNER_REPORTED_PASS_INDEPENDENT_ARCHIVE_AUDIT_PENDING",
+  "execution_head": "a117b71f2e13abcaa81bd66b50018f6ffcb66cdc",
+  "source_blobs": {
+    "implementation": "bd4a1fe1346a3a1ca7be3f84e85d0be2e9553009",
+    "tests": "f15f40f8aed2b8cedf1389feff6be733effcb696"
+  },
+  "archive_sha256": "9b5d7d19d7fcc4d159546e96bb15a8d21302d6c9b973d42ff25e6974d427762e",
+  "archive_members": 113,
+  "video_sha256": "b6f88b6b25579acd412d5fd468ab275af0f9d1f76b4e7f84f68d6d5292142af5",
+  "reported": {
+    "unit_tests": "192/192",
+    "lineage_status": "PT3A8_LINEAGE_VERIFIED",
+    "combined_verifier": "ADAPTIVE_EXTRACTOR_INDUSTRY_VARIATION_MATCHED",
+    "all_four_seed_hashes_matched": true,
+    "corrected_parent_evidence_sha256": "c78371cc448600345ab920f0b7e299b6c6a6b0f8ebe6ca74991d3a5d11506874",
+    "native_status": "HEADLESS_RECORDING_VALID",
+    "native_pngs": 3601,
+    "encoded_frames": 3600,
+    "heartbeats": 144,
+    "checkpoint_parity": "93/93",
+    "input_byte_parity": true,
+    "display_variables_unset": true,
+    "normal_cleanup": true,
+    "source_rom_unchanged": true,
+    "dimensions": [
+      480,
+      320
+    ],
+    "rate": "262144/4389",
+    "codec": "h264",
+    "decode_passed": true,
+    "ffmpeg_version": "n9.1",
+    "disk_free_gib": 7.2
+  },
+  "limitations": [
+    "Owner cannot attach local archive because browser upload roots exclude Downloads; no archive or MP4 bytes independently inspected.",
+    "PT3A.8 lineage closure locally reported, not independently re-executed here.",
+    "No release certification, adaptive recording, audio or parallel execution claim."
+  ],
+  "next": "PT3B.2 adaptive recording parity; local parent and PT3B.1 archive gates before native runs."
+}
