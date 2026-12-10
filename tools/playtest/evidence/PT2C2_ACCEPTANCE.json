@@ -1,0 +1,92 @@
+{
+  "milestone": "PT2C.2",
+  "disposition": "ACCEPTED_OFFLINE_SCREEN_GROUNDED_SELECTION_RECOMMENDATIONS",
+  "local_commit": "ecfd132e8d723efbbef61e2fbd89a851edbbc29c",
+  "worktree": "clean (owner report)",
+  "tests": {
+    "passed": 108,
+    "seconds": 7.262,
+    "source": "owner report"
+  },
+  "pillow": "13.0.0",
+  "integration": {
+    "status": "MENU_POLICY_FIXTURES_VALID",
+    "images_processed": 501,
+    "metadata_isolation_cases": 167,
+    "matched_lane_projections": true,
+    "successful_selection_lanes": [
+      "economy",
+      "transfer"
+    ],
+    "unaffordable_refusal": true,
+    "negative_archive_sha256": "385449949596cb78870a4fe0e3ec99ae079641664666155cc32667875e0fc498",
+    "negative_checkpoint_waits": 4,
+    "negative_first_three_tools": "extractor",
+    "negative_final_tool": "unknown",
+    "result_sha256": "06064a34d002f44933a781cadebe880c88105b8bfc99f1bfc60925b03de4882d",
+    "repeated_result_byte_identical": true,
+    "cases": [
+      {
+        "case": "movement",
+        "contexts": {
+          "unknown": 13
+        },
+        "projection_sha256": "df6f052f136ea1db13e1a7d6925a9a01497e83aaf155ebed004787aa6b75aaef"
+      },
+      {
+        "case": "economy",
+        "contexts": {
+          "catalogue": 7,
+          "placement_tool": 18,
+          "unknown": 31
+        },
+        "projection_sha256": "0289c2dcf15ed6ea9ee1a7c3d5450eaa8b4335754fa73de55b290720cd5e71a2"
+      },
+      {
+        "case": "transfer",
+        "contexts": {
+          "catalogue": 17,
+          "placement_tool": 18,
+          "unknown": 51
+        },
+        "projection_sha256": "98f40c3a5ef1d807abf8801f16ace4b320f44f95857d83a4621333a7627ed756"
+      },
+      {
+        "case": "patrol",
+        "contexts": {
+          "unknown": 12
+        },
+        "projection_sha256": "a196d049c373596834f412306474f4aef3ad543a55f68ec6177ca84e3f0ff826"
+      }
+    ]
+  },
+  "owner_matches_preflight": true,
+  "negative_views": [
+    {
+      "checkpoint": "037_reopen_for_storage_release.png",
+      "tool": "extractor",
+      "site": "place_prompt",
+      "status": "WAIT"
+    },
+    {
+      "checkpoint": "039_storage_item_release.png",
+      "tool": "extractor",
+      "site": "place_prompt",
+      "status": "WAIT"
+    },
+    {
+      "checkpoint": "041_select_storage_release.png",
+      "tool": "extractor",
+      "site": "invalid",
+      "status": "WAIT"
+    },
+    {
+      "checkpoint": "047_place_storage_release.png",
+      "tool": null,
+      "site": null,
+      "status": "WAIT"
+    }
+  ],
+  "scope": "Owner reproduced offline menu recognition and recommendations on accepted screenshot lanes and original failure captures. No actual controller execution or placement, general visual recognition, live isolation or fair policy guarantee. No new native run.",
+  "next": "PT2C.3 bounded decision-driven fresh native prefix replay gate"
+}
