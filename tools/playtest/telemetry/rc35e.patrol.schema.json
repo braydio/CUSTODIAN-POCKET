@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "release": "RC35E",
+  "rom_sha256": "1c4a001cb522c4e29c2fd6d3e4c14b6b1c142b7c0357ddb952f7958d1",
+  "elf_sha256": "7e0d144d8415de6327d5bddd8697a2577d02dd40146462b7dc387caafff3fc5e",
+  "source_sha256": "d10524754599d896e618ad85a40118bb1e01963b57a7711c85736c4a651fd51e",
+  "symbol": "enemies",
+  "base": 33796360,
+  "bytes": 286,
+  "stride": 26,
+  "slots": 11,
+  "observed_slot": 0,
+  "fields": [
+    {
+      "name": "x",
+      "offset": 0,
+      "width": 2,
+      "min": 0,
+      "max": 2047
+    },
+    {
+      "name": "y",
+      "offset": 2,
+      "width": 2,
+      "min": 0,
+      "max": 2047
+    },
+    {
+      "name": "hp",
+      "offset": 12,
+      "width": 1,
+      "min": 0,
+      "max": 8
+    },
+    {
+      "name": "state",
+      "offset": 15,
+      "width": 1,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "name": "alert",
+      "offset": 16,
+      "width": 1,
+      "min": 0,
+      "max": 120
+    },
+    {
+      "name": "wind",
+      "offset": 17,
+      "width": 1,
+      "min": 0,
+      "max": 36
+    },
+    {
+      "name": "cool",
+      "offset": 19,
+      "width": 1,
+      "min": 0,
+      "max": 30
+    },
+    {
+      "name": "raid",
+      "offset": 20,
+      "width": 1,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "name": "kind",
+      "offset": 25,
+      "width": 1,
+      "min": 0,
+      "max": 4
+    }
+  ],
+  "scope": "Fixed sentinel slot 0; raw byte samples; signed short coordinates encoded little-endian (nonnegative in map); do not treat slots as durable entity IDs or fair perception."
+}
