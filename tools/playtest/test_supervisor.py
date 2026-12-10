@@ -33,7 +33,7 @@ class SupervisorTests(unittest.TestCase):
         self.assertTrue(r["reaped"])
         self.assertIn("SIGTERM",r["signals"])
     def test_wall_timeout_with_progress(self):
-        r=self.child("import time\nemit('PT1_PROGRESS boot 0');emit('PT1_PROGRESS replay 0')\nfor i in range(1,61):\n time.sleep(.05);emit('PT1_PROGRESS replay',i)",wall=.55,stall=2)
+        r=self.child("import time\nemit('PT1_PROGRESS boot 0');emit('PT1_PROGRESS replay 0')\nfor i in range(1,61):\n time.sleep(.05);emit('PT1_PROGRESS replay '+str(i))",wall=.55,stall=2)
         self.assertEqual(r["status"],"WALL_TIMEOUT")
         self.assertTrue(r["reaped"])
         self.assertGreater(r["heartbeat_count"],2)
