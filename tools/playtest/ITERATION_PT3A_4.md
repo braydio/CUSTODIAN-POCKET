@@ -1,5 +1,8 @@
 # PT3A.4 — Integrated world-entry production objective
 
+## Correction 1 — required before native trials
+The first owner offline gate at 16b3c70 failed with 158 pass/one error. See [failure and correction record](evidence/PT3A4_CORRECTION_1.json). Reproduced locally: the new optional schema_path=SCHEMA captured the default at definition time, ignoring the original test's temporary schema override. Resolve None to SCHEMA at call time for all three entry points. Explicit schema selection, route fingerprints and validation rules remain unchanged. Two regression tests added; 26 focused tests passed including the original failing test; original PT2A.3 default-path inspection reproduces exact tile report; joined fixture byte-identical; full 3642-frame Lua/FIFO mock rerun passed. Full 161-test suite and fresh native pair remain pending. No fixture or native trial was executed by the owner at the failed revision. Original preflight below remains historical.
+
 ## Parent disposition
 [PT3A.3 acceptance](evidence/PT3A3_ACCEPTANCE.json) records the exact 136-member native pair archive SHA256 b45f790781537d131e643bb7836310c3e66fbd913bccf1525ef07d6753c9ce4a. Independently verified both complete protocol transcripts, recomputed scalar and event reports, 1968 input records, 1970 scalar samples, 72 decoded/hash-verified PNGs, 32 ready markers and EXTRACTOR_PAIR_MATCHED. 153 tests in 7.447s. Exact solar prefix; extractor debit 890, first later tick 922, final 3 scrap/3 stone, active2, generation4, usage/demand2, store0. Native aggregate/visible construction accepted, not native anchor proof.
 
@@ -20,7 +23,7 @@ git merge --ff-only origin/playtesting
 git rev-parse HEAD
 python3 -m unittest discover -s tools/playtest -v
 ```
-Expected 159/159 (153+6). Stop on failure.
+Expected 161/161 (153+6+2 correction regressions). Stop on failure.
 
 ```sh
 PARENT="$HOME/Downloads/PT3A3-powered-extractor-evidence.zip"
@@ -75,4 +78,4 @@ git status --short
 Expected JOINED_INDUSTRY_VALID and JOINED_PAIR_MATCHED, exit 0. Both complete protocol transcripts validated, normal exit/cleanup/reaping, no signals, FIFO absent; entire A/B scalar/tile/input/decision/report/event/schedule streams and PNG hashes match. Recomputed scalar/event and tile reports.
 
 ## Return packet
-HEAD, 159-test transcript, pinned fingerprints, fixture JSON/hash/exit, A/B stdout/exits, reference and pair outputs. Allowlisted seed/final scenario, manifest/environment, inputs/result/report/process, telemetry CSV/report, tiles CSV/report, events, decisions/joined-report, 41 ready markers and 85 PNGs per run, visual notes and ZIP SHA256. Two successes total 7284 input records, 7286 scalar rows, 7286 tile rows, 170 PNGs, 82 markers. Exclude ROM/save/ELF/native binaries/generated Lua/FIFO/runtime and local personal paths. First failure only if any. Next introduce controlled timing variation and observation-driven recovery/route choices, then broader industrial/defense objectives. Not general autonomy, held-out layout robustness, policy process isolation, battery/research, active raids, persistence, balance, audio/FPS or exact conservation acceptance.
+HEAD, 161-test transcript, pinned fingerprints, fixture JSON/hash/exit, A/B stdout/exits, reference and pair outputs. Allowlisted seed/final scenario, manifest/environment, inputs/result/report/process, telemetry CSV/report, tiles CSV/report, events, decisions/joined-report, 41 ready markers and 85 PNGs per run, visual notes and ZIP SHA256. Two successes total 7284 input records, 7286 scalar rows, 7286 tile rows, 170 PNGs, 82 markers. Exclude ROM/save/ELF/native binaries/generated Lua/FIFO/runtime and local personal paths. First failure only if any. Next introduce controlled timing variation and observation-driven recovery/route choices, then broader industrial/defense objectives. Not general autonomy, held-out layout robustness, policy process isolation, battery/research, active raids, persistence, balance, audio/FPS or exact conservation acceptance.
