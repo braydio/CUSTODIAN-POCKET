@@ -1,0 +1,69 @@
+{
+  "milestone": "PT1.2B.1",
+  "disposition": "ACCEPTED_HEADLESS_BRINGUP",
+  "reviewed_archive_sha256": "6efe88767163e517e96f113b7c755d6c9aca2f720018a9d6f9bacb5da8e1a1aa",
+  "zip_crc": "pass",
+  "local_commit": "6fe6068f75d09b708d42355e314a0ed7b993bc9a",
+  "source_commit": "26b7884bc25a5933960f3cdcd98bac1ae14d42e2",
+  "runner_sha256": "8b41e2dd8816915d0cd412589b798004eff8d0dd3d08a221966ee2e90fddca6c",
+  "rom_sha256": "0804537776459eaf1e440e4c6bb31e01bd9d8cab6fcae877a03f47232de25085",
+  "binary_identity": "local records and manifests; actual binaries intentionally omitted",
+  "build": {
+    "compiler": "GCC/G++ 16.2.1",
+    "cmake": "4.5.1",
+    "lua": "5.5.1",
+    "compatibility_flag": "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+    "build_log": "configure and target build succeeded; upstream warnings present"
+  },
+  "offline_tests": {
+    "passed": 16,
+    "seconds": 0.583,
+    "source": "owner transcript independently inspected"
+  },
+  "runs": [
+    {
+      "first_frame": 180,
+      "last_frame": 790,
+      "frames": 611,
+      "decoded_pngs": 13,
+      "elapsed_seconds": 0.402
+    },
+    {
+      "first_frame": 180,
+      "last_frame": 790,
+      "frames": 611,
+      "decoded_pngs": 13,
+      "elapsed_seconds": 0.591
+    }
+  ],
+  "relative_trace_verified": true,
+  "absolute_trace_verified": true,
+  "environment_records_equal": true,
+  "byte_identical_checkpoint_pairs": 13,
+  "relative": "MATCHED_BOUNDARIES",
+  "strict": "MATCHED_BOUNDARIES",
+  "negative_budget": {
+    "budget": 30,
+    "first_frame": 180,
+    "last_frame": 209,
+    "frames": 30,
+    "decoded_pngs": 1,
+    "child_exit": 5,
+    "launcher_exit": 1,
+    "status": "INCOMPLETE_OR_FAILED",
+    "result": "ERROR / 30 / emulator stopped"
+  },
+  "visual_observations": [
+    "title and new-world confirmation",
+    "actual world entry",
+    "movement and sprint input",
+    "heavy attack animation and recovery",
+    "Flash unavailable in no-save mode"
+  ],
+  "original_rom_before_after": "matched in owner checksum transcript",
+  "native_cleanup": "NOT_ASSESSED",
+  "persistent_save_isolation": "NOT_ASSESSED",
+  "state_determinism": "NOT_ASSESSED",
+  "gameplay_acceptance": "NOT_ASSESSED",
+  "native_audio_save_fps_acceptance": "NOT_ASSESSED"
+}
