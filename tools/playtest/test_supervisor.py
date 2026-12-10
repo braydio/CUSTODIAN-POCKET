@@ -52,6 +52,13 @@ class SupervisorTests(unittest.TestCase):
         self.assertEqual(r["returncode"],-signal.SIGKILL)
         self.assertTrue(r["reaped"])
         self.assertFalse(r["cleanup_marker"])
+    def test_suspended_owned_child_escalates(self):
+        r=self.child("import time\nprint('PT1_PROGRESS boot 0');print('PT1_PROGRESS replay 0');print('PT1_PROGRESS replay 30');time.sleep(30)",stall=.35,suspend_after=30)
+        self.assertEqual(r["status"],"STALL_TIMEOUT")
+        self.assertEqual(r["signals"],["SIGSTOP","SIGTERM","SIGKILL"])
+        self.assertTrue(r["reaped"])
+        self.assertEqual(r["returncode"],-signal.SIGKILL)
+        self.assertFalse(r["cleanup_marker"])
     def test_bad_progress(self):
         r=self.child("import time\nprint('PT1_PROGRESS boot 0');print('PT1_PROGRESS replay 0');print('PT1_PROGRESS replay 31');time.sleep(30)")
         self.assertEqual(r["status"],"PROTOCOL_ERROR")
