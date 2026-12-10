@@ -1,0 +1,507 @@
+[
+  {
+    "label": "settle",
+    "frames": 120,
+    "keys": []
+  },
+  {
+    "label": "confirm",
+    "frames": 20,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "release",
+    "frames": 120,
+    "keys": []
+  },
+  {
+    "label": "confirm_new_world",
+    "frames": 20,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "wait_for_world",
+    "frames": 210,
+    "keys": []
+  },
+  {
+    "label": "walk_right",
+    "frames": 12,
+    "keys": [
+      "RIGHT"
+    ]
+  },
+  {
+    "label": "settle_after_walk",
+    "frames": 8,
+    "keys": []
+  },
+  {
+    "label": "harvest_scrap",
+    "frames": 6,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "harvest_scrap_release",
+    "frames": 6,
+    "keys": []
+  },
+  {
+    "label": "open_catalogue",
+    "frames": 6,
+    "keys": [
+      "SELECT"
+    ]
+  },
+  {
+    "label": "open_catalogue_release",
+    "frames": 6,
+    "keys": []
+  },
+  {
+    "label": "power_category",
+    "frames": 6,
+    "keys": [
+      "R"
+    ]
+  },
+  {
+    "label": "power_category_release",
+    "frames": 6,
+    "keys": []
+  },
+  {
+    "label": "select_solar",
+    "frames": 6,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "select_solar_release",
+    "frames": 6,
+    "keys": []
+  },
+  {
+    "label": "solar_up_1",
+    "frames": 6,
+    "keys": [
+      "UP"
+    ]
+  },
+  {
+    "label": "solar_up_1_release",
+    "frames": 6,
+    "keys": []
+  },
+  {
+    "label": "solar_up_2",
+    "frames": 6,
+    "keys": [
+      "UP"
+    ]
+  },
+  {
+    "label": "solar_up_2_release",
+    "frames": 6,
+    "keys": []
+  },
+  {
+    "label": "place_solar",
+    "frames": 6,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "place_solar_release",
+    "frames": 6,
+    "keys": []
+  },
+  {
+    "label": "reopen_for_extractor",
+    "frames": 6,
+    "keys": [
+      "B"
+    ]
+  },
+  {
+    "label": "reopen_for_extractor_release",
+    "frames": 6,
+    "keys": []
+  },
+  {
+    "label": "category_belts",
+    "frames": 6,
+    "keys": [
+      "R"
+    ]
+  },
+  {
+    "label": "category_belts_release",
+    "frames": 6,
+    "keys": []
+  },
+  {
+    "label": "category_factory",
+    "frames": 6,
+    "keys": [
+      "R"
+    ]
+  },
+  {
+    "label": "category_factory_release",
+    "frames": 6,
+    "keys": []
+  },
+  {
+    "label": "select_extractor",
+    "frames": 6,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "select_extractor_release",
+    "frames": 6,
+    "keys": []
+  },
+  {
+    "label": "extractor_left_1",
+    "frames": 6,
+    "keys": [
+      "LEFT"
+    ]
+  },
+  {
+    "label": "extractor_left_1_release",
+    "frames": 6,
+    "keys": []
+  },
+  {
+    "label": "extractor_left_2",
+    "frames": 6,
+    "keys": [
+      "LEFT"
+    ]
+  },
+  {
+    "label": "extractor_left_2_release",
+    "frames": 6,
+    "keys": []
+  },
+  {
+    "label": "place_extractor",
+    "frames": 6,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "place_extractor_release",
+    "frames": 6,
+    "keys": []
+  },
+  {
+    "label": "settle_after_extractor",
+    "frames": 90,
+    "keys": []
+  },
+  {
+    "label": "reopen_for_storage",
+    "frames": 18,
+    "keys": [
+      "B"
+    ]
+  },
+  {
+    "label": "reopen_for_storage_release",
+    "frames": 30,
+    "keys": []
+  },
+  {
+    "label": "storage_item",
+    "frames": 18,
+    "keys": [
+      "RIGHT"
+    ]
+  },
+  {
+    "label": "storage_item_release",
+    "frames": 30,
+    "keys": []
+  },
+  {
+    "label": "select_storage",
+    "frames": 18,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "select_storage_release",
+    "frames": 30,
+    "keys": []
+  },
+  {
+    "label": "storage_left_1",
+    "frames": 6,
+    "keys": [
+      "LEFT"
+    ]
+  },
+  {
+    "label": "storage_left_1_release",
+    "frames": 18,
+    "keys": []
+  },
+  {
+    "label": "storage_left_2",
+    "frames": 6,
+    "keys": [
+      "LEFT"
+    ]
+  },
+  {
+    "label": "storage_left_2_release",
+    "frames": 18,
+    "keys": []
+  },
+  {
+    "label": "place_storage",
+    "frames": 18,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "place_storage_release",
+    "frames": 90,
+    "keys": []
+  },
+  {
+    "label": "exit_build",
+    "frames": 18,
+    "keys": [
+      "SELECT"
+    ]
+  },
+  {
+    "label": "exit_build_release",
+    "frames": 30,
+    "keys": []
+  },
+  {
+    "label": "observe_powered_extraction",
+    "frames": 600,
+    "keys": []
+  },
+  {
+    "label": "face_extractor",
+    "frames": 6,
+    "keys": [
+      "UP"
+    ]
+  },
+  {
+    "label": "face_extractor_release",
+    "frames": 6,
+    "keys": []
+  },
+  {
+    "label": "collect_output",
+    "frames": 6,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "collect_output_release",
+    "frames": 6,
+    "keys": []
+  },
+  {
+    "label": "settle_after_collection",
+    "frames": 90,
+    "keys": []
+  },
+  {
+    "label": "open_belt_catalogue",
+    "frames": 18,
+    "keys": [
+      "SELECT"
+    ]
+  },
+  {
+    "label": "open_belt_catalogue_release",
+    "frames": 30,
+    "keys": []
+  },
+  {
+    "label": "belts_group",
+    "frames": 18,
+    "keys": [
+      "L"
+    ]
+  },
+  {
+    "label": "belts_group_release",
+    "frames": 30,
+    "keys": []
+  },
+  {
+    "label": "choose_west",
+    "frames": 18,
+    "keys": [
+      "LEFT"
+    ]
+  },
+  {
+    "label": "choose_west_release",
+    "frames": 30,
+    "keys": []
+  },
+  {
+    "label": "select_west",
+    "frames": 18,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "select_west_release",
+    "frames": 30,
+    "keys": []
+  },
+  {
+    "label": "west_cursor_up1",
+    "frames": 6,
+    "keys": [
+      "UP"
+    ]
+  },
+  {
+    "label": "west_cursor_up1_release",
+    "frames": 18,
+    "keys": []
+  },
+  {
+    "label": "west_cursor_up2",
+    "frames": 6,
+    "keys": [
+      "UP"
+    ]
+  },
+  {
+    "label": "west_cursor_up2_release",
+    "frames": 18,
+    "keys": []
+  },
+  {
+    "label": "west_cursor_left",
+    "frames": 6,
+    "keys": [
+      "LEFT"
+    ]
+  },
+  {
+    "label": "west_cursor_left_release",
+    "frames": 18,
+    "keys": []
+  },
+  {
+    "label": "place_west",
+    "frames": 18,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "place_west_release",
+    "frames": 90,
+    "keys": []
+  },
+  {
+    "label": "reopen_belts",
+    "frames": 18,
+    "keys": [
+      "B"
+    ]
+  },
+  {
+    "label": "reopen_belts_release",
+    "frames": 30,
+    "keys": []
+  },
+  {
+    "label": "choose_south",
+    "frames": 18,
+    "keys": [
+      "LEFT"
+    ]
+  },
+  {
+    "label": "choose_south_release",
+    "frames": 30,
+    "keys": []
+  },
+  {
+    "label": "select_south",
+    "frames": 18,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "select_south_release",
+    "frames": 30,
+    "keys": []
+  },
+  {
+    "label": "south_cursor_left",
+    "frames": 6,
+    "keys": [
+      "LEFT"
+    ]
+  },
+  {
+    "label": "south_cursor_left_release",
+    "frames": 18,
+    "keys": []
+  },
+  {
+    "label": "place_south",
+    "frames": 18,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "place_south_release",
+    "frames": 90,
+    "keys": []
+  },
+  {
+    "label": "leave_belt_build",
+    "frames": 18,
+    "keys": [
+      "SELECT"
+    ]
+  },
+  {
+    "label": "leave_belt_build_release",
+    "frames": 30,
+    "keys": []
+  },
+  {
+    "label": "observe_transfer",
+    "frames": 900,
+    "keys": []
+  }
+]
