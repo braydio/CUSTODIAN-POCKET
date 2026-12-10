@@ -1,0 +1,46 @@
+{
+  "milestone": "PT1.1",
+  "disposition": "ACCEPTED_VISUAL_BOUNDARY_REPEATABILITY",
+  "reviewed_archive_sha256": "e4cc4fc82426e6524c2d0886a9597190b79376b968d9ba857518fa3629490edc",
+  "zip_crc": "pass",
+  "local_commit": "c94e28ebf7e08ea1b632e6b2e534ec9bec038c40",
+  "rom_sha256": "0804537776459eaf1e440e4c6bb31e01bd9d8cab6fcae877a03f47232de25085",
+  "rom_identity": "manifest and local report; reference ROM independently hashed, executed copies omitted",
+  "runtime": "mGBA Qt 0.10.5",
+  "runtime_sha256": "baec0077fe4d87305b40ed70ff5fe4ff2ff255ca555c3549b7e9aa63a90f51d5",
+  "offline_tests": {
+    "passed": 16,
+    "seconds": 0.66,
+    "source": "owner test transcript inspected"
+  },
+  "runs": [
+    {
+      "first_frame": 4363,
+      "last_frame": 4973,
+      "frames": 611,
+      "decoded_pngs": 13
+    },
+    {
+      "first_frame": 6939,
+      "last_frame": 7549,
+      "frames": 611,
+      "decoded_pngs": 13
+    }
+  ],
+  "relative_trace_verified": true,
+  "environment_records_equal": true,
+  "byte_identical_checkpoint_pairs": 13,
+  "relative": "MATCHED_BOUNDARIES",
+  "strict": "INCOMPARABLE:first_emulator_frame",
+  "visual_observations": [
+    "title and confirmation",
+    "world entry",
+    "movement",
+    "sprint input",
+    "held-B heavy attack animation and recovery",
+    "title Flash unavailable; persistence investigation deferred"
+  ],
+  "gameplay_acceptance": "NOT_ASSESSED",
+  "state_determinism": "NOT_ASSESSED",
+  "native_audio_save_fps_acceptance": "NOT_ASSESSED"
+}
