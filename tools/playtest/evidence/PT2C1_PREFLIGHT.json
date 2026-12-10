@@ -1,0 +1,80 @@
+{
+  "milestone": "PT2C.1",
+  "scope": "Fixed screen-only feature recognition, not live fair policy validation",
+  "module_blobs": {
+    "player_perception": "3e3bb1dcb2ee47ce2da787cebb4eb7eb300b301b",
+    "test_player_perception": "870ff132e7ab4feeb9e82b34c56a8c92d3cbfd35",
+    "verify_perception": "82710df9a46ec9b12dcccb1ea032621a6566dad9"
+  },
+  "source_reference": {
+    "archive_sha256": "d10524754599d896e618ad85a40118bb1e01963b57a7711c85736c4a651fd51e",
+    "ui_rc4_h_sha256": "f5d0a31457b9b1dd6d61a5dc743b0f12d906f7fda309bcc4f3bc2db271447a93",
+    "basis": "RC35E draw_hud/ui_meter source for visible glyph and meter rectangles; exact header and glyph patterns sampled from accepted PNGs. No runtime source/diagnostic reads by perceiver."
+  },
+  "dependency": {
+    "Pillow": "12.3.0 in orchestrator preflight; required for new tests, no install attempted"
+  },
+  "tests": {
+    "passed": 8,
+    "seconds": 0.026,
+    "scope": "actual local Python unit tests on exact Git blob-matched new module and tests; full suite not executed"
+  },
+  "integration": {
+    "status": "SCREEN_PERCEPTION_FIXTURES_VALID",
+    "images_processed": 501,
+    "matched_lane_projections": true,
+    "metadata_isolation_cases": 167,
+    "cases": [
+      {
+        "case": "movement",
+        "checkpoints": 13,
+        "contexts": {
+          "title_header": 2,
+          "confirmation_header": 3,
+          "hud_visible": 8
+        },
+        "projection_sha256": "84aa58142559f7915951f67de632f1d8e0b76c735f6b3a82d6ad0bb1af182d49"
+      },
+      {
+        "case": "economy",
+        "checkpoints": 56,
+        "contexts": {
+          "title_header": 2,
+          "confirmation_header": 3,
+          "hud_visible": 44,
+          "unknown": 7
+        },
+        "projection_sha256": "c8328a95797114bc1a75ba06a25831b7ecac42519c740499545dd81b6161e7d6"
+      },
+      {
+        "case": "transfer",
+        "checkpoints": 86,
+        "contexts": {
+          "title_header": 2,
+          "confirmation_header": 3,
+          "hud_visible": 64,
+          "unknown": 17
+        },
+        "projection_sha256": "0ac802006e107f37eab8cc63b6839a7f6f55c45f5c42afdf5d659860b444b027"
+      },
+      {
+        "case": "patrol",
+        "checkpoints": 12,
+        "contexts": {
+          "title_header": 2,
+          "confirmation_header": 3,
+          "hud_visible": 7
+        },
+        "projection_sha256": "b99460f2a6cda672962b6b6b32754adc71ee18e5d3cedbd0ebb55041ddfb5947"
+      }
+    ],
+    "visual_checks": {
+      "full_health_fill_px": 42,
+      "heavy_stamina_fill_px": 25,
+      "final_patrol_health_fill_px": 33
+    }
+  },
+  "limits": "Fixed native RGB UI signatures; other presentations unknown. Warning colors tested synthetically, not observed native. No exact stats, hidden-state inference, general screen classification, input recommendation, live integration or policy sandbox claim. Archive helper alone uses fixture member names; perception API accepts only PNG bytes and returns no path, frame, filename, schedule or diagnostic info.",
+  "full_suite": "NOT_RUN",
+  "native": "NOT_RUN; offline milestone"
+}
