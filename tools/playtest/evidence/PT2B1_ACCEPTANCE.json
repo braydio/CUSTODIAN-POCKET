@@ -1,0 +1,48 @@
+{
+  "milestone": "PT2B.1",
+  "disposition": "ACCEPTED_COMMON_OFFLINE_DIAGNOSTIC_CONTRACT",
+  "local_commit": "1e9e4b06978af35e00790bfaaa4edbb5d21aaf00",
+  "worktree": "clean (owner report)",
+  "tests": {
+    "passed": 87,
+    "seconds": 7.224,
+    "source": "owner report; transcript not attached"
+  },
+  "exports": [
+    {
+      "case": "movement",
+      "observations": 612,
+      "sampled_events": 16,
+      "retrospective_facts": 0,
+      "sha256": "7640407e9000fe580aed0e0ae2af92fa374985c815eaebf94d0370f1731decda",
+      "owner_matches_independent_preflight": true
+    },
+    {
+      "case": "economy",
+      "observations": 1741,
+      "sampled_events": 30,
+      "retrospective_facts": 3,
+      "sha256": "df4d2d5ebc3926816fc62199584c447e5f50ec3ebb473dbd34bf42a0822de85c",
+      "owner_matches_independent_preflight": true
+    },
+    {
+      "case": "transfer",
+      "observations": 3427,
+      "sampled_events": 48,
+      "retrospective_facts": 4,
+      "sha256": "497407f449da336afe2d26067119616b1b578de8da71025ea497833d43a86805",
+      "owner_matches_independent_preflight": true
+    },
+    {
+      "case": "patrol",
+      "observations": 911,
+      "sampled_events": 12,
+      "retrospective_facts": 2,
+      "sha256": "68279ddb92cbd0cb66ea53e225864bced77711f87eeb9cbffe9afe205fc336d2",
+      "owner_matches_independent_preflight": true
+    }
+  ],
+  "semantic_checks": "Owner reports explicit not_sampled, all frame consistency raw_frame_end_not_atomic, top-level policy_eligible=false; raw active_count 0 at frame 594 and 1 at 617, separate retrospective fact at 617; transfer/HP facts separate from observations.",
+  "evidence_scope": "Owner-reported reproduction and exact previously independently generated golden fingerprints; local results text not attached or independently read. No new native run. No general attestation, fairness, whole-state, causal or live policy acceptance.",
+  "next": "PT2B.2 reusable directory ingestion, capability negotiation and checked extension raw transitions."
+}
