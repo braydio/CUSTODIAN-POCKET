@@ -1,0 +1,26 @@
+{
+  "milestone": "PT1.2B.2B",
+  "iteration": "initial handoff",
+  "disposition": "BLOCKED_LAUNCHER_CLI",
+  "archive_sha256": "d16dda44c9c5a77d38e6908c0b33511e529a2c8e05dc3c8d0e92927f1c41989d",
+  "archive_integrity": "PASS",
+  "local_commit": "febf0875955d5568c3c93dc96a70b8eb10cc7d4b",
+  "source_commit": "26b7884bc25a5933960f3cdcd98bac1ae14d42e2",
+  "runner_sha256": "88c47c3e57e96caa8ef36455ffadfb1164c4961b1a10a93eda269bf8ab14a205",
+  "core_sha256": "816fba6b648c710b941035b784ce5fa7dd58016527538e29eba822d37d241a83",
+  "binary_identity": "owner fingerprint records; binaries omitted",
+  "offline_tests": {
+    "passed": 31,
+    "transcript_seconds": 2.802,
+    "owner_report_seconds": 3.001,
+    "exit": 0
+  },
+  "build": "owner reported success; fingerprints included; full build log not attached",
+  "failure": "AttributeError: 'Namespace' object has no attribute 'suspend_after' in main before execute",
+  "cause": "argparse derives suspend_after_frames from --suspend-after-frames; launcher used incorrect attribute",
+  "native_replays": "NOT_RUN",
+  "rom_validation": "NOT_RUN; main failed before execute could read the ROM",
+  "flash_fixture": "NOT_CREATED",
+  "watchdog": "NOT_RUN",
+  "next": "Apply Python-only hotfix, rerun offline suite, resume at no-save gate using unchanged locally rebuilt native runner."
+}
