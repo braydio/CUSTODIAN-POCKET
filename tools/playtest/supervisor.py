@@ -1,0 +1,160 @@
+"""PT1.2B.2A: bounded POSIX supervision of a trusted native runner.
+
+Only increasing, phase-valid frame heartbeats count as progress. Log chatter
+does not reset the watchdog. Signals target the new process group, never an
+existing emulator. This is process supervision, not an OS security sandbox.
+"""
+import math
+import os
+from pathlib import Path
+import re
+import selectors
+import signal
+import subprocess
+import threading
+import time
+
+PROGRESS = re.compile(rb"PT1_PROGRESS (boot|replay) ([0-9]{1,6})")
+
+def supervise(argv, cwd, env, *, boot, budget, wall=180.0, stall=10.0,
+              grace=2.0, cap=65536, cancel_after=None):
+    if os.name!="posix":
+        raise ValueError("POSIX process groups required")
+    if not all(math.isfinite(v) and v>0 for v in (wall,stall,grace)) or cap<1:
+        raise ValueError("invalid supervisor limits")
+    start=time.monotonic()
+    last=start
+    buf=bytearray()
+    pending=bytearray()
+    phase=None
+    frame=None
+    count=0
+    cleanup=False
+    reason=None
+    signals=[]
+    stop_at=None
+    kill_at=None
+    cancelled=False
+    old={}
+    def request_cancel(signum, unused):
+        nonlocal cancelled
+        cancelled=True
+    # Avoid raising inside Popen or pipe reads; the monitor handles cancellation.
+    if threading.current_thread() is threading.main_thread():
+        for sig in (signal.SIGINT,signal.SIGTERM):
+            old[sig]=signal.signal(sig,request_cancel)
+    p=None
+    def send(sig):
+        try:
+            os.killpg(p.pid,sig)
+            signals.append(signal.Signals(sig).name)
+        except ProcessLookupError:
+            pass
+    def stop(why):
+        nonlocal reason,stop_at
+        if reason is None:
+            reason=why
+            stop_at=time.monotonic()
+            send(signal.SIGTERM)
+    def line(raw):
+        nonlocal phase,frame,count,last,cleanup
+        raw=raw.rstrip(b"\r")
+        if raw==b"PT1_CLEANUP complete":
+            cleanup=True
+            return
+        if not raw.startswith(b"PT1_PROGRESS"):
+            return
+        match=PROGRESS.fullmatch(raw)
+        if not match:
+            stop("PROTOCOL_ERROR")
+            return
+        q=match[1].decode()
+        n=int(match[2])
+        limit=boot if q=="boot" else budget
+        valid=(n<=limit and (
+            (phase is None and q=="boot" and n==0) or
+            (q==phase and 0<n-frame<=30) or
+            (phase=="boot" and frame==boot and q=="replay" and n==0)))
+        if not valid:
+            stop("PROTOCOL_ERROR")
+            return
+        phase,frame=q,n
+        count+=1
+        last=time.monotonic()
+        if cancel_after is not None and q=="replay" and n>=cancel_after:
+            stop("CANCEL_REQUESTED")
+    try:
+        try:
+            p=subprocess.Popen(argv,cwd=cwd,env=env,stdin=subprocess.DEVNULL,
+                               stdout=subprocess.PIPE,stderr=subprocess.STDOUT,
+                               start_new_session=True)
+        except OSError as exc:
+            return {"status":"START_ERROR","returncode":None,"output":str(exc),
+                    "reaped":True,"heartbeat_count":0,"last_progress":None,
+                    "cleanup_marker":False,"signals":[]}
+        with selectors.DefaultSelector() as sel:
+            sel.register(p.stdout,selectors.EVENT_READ)
+            eof=False
+            while True:
+                now=time.monotonic()
+                if cancelled:
+                    stop("CANCEL_REQUESTED")
+                if reason is None:
+                    if now-start>=wall:
+                        stop("WALL_TIMEOUT")
+                    elif now-last>=stall:
+                        stop("STALL_TIMEOUT")
+                if stop_at is not None and kill_at is None and now-stop_at>=grace:
+                    send(signal.SIGKILL)
+                    kill_at=now
+                if kill_at is not None and now-kill_at>=2.0:
+                    break
+                if eof:
+                    if p.poll() is not None:
+                        break
+                    time.sleep(0.02)
+                    continue
+                if not sel.select(0.05):
+                    continue
+                data=os.read(p.stdout.fileno(),4096)
+                if not data:
+                    eof=True
+                    sel.unregister(p.stdout)
+                    if pending:
+                        line(bytes(pending))
+                        pending.clear()
+                    continue
+                room=cap-len(buf)
+                if len(data)>room:
+                    buf.extend(data[:room])
+                    stop("OUTPUT_LIMIT")
+                    pending.clear()
+                    continue
+                buf.extend(data)
+                pending.extend(data)
+                while b"\n" in pending:
+                    raw,_,rest=pending.partition(b"\n")
+                    pending=bytearray(rest)
+                    line(raw)
+    except KeyboardInterrupt:
+        if p is not None:
+            stop("CANCEL_REQUESTED")
+    finally:
+        if p is not None:
+            # On unexpected exceptions or an undrained pipe, avoid leaving the
+            # trusted runner alive. A group that deliberately escapes is out of scope.
+            if p.poll() is None:
+                send(signal.SIGKILL)
+                try:
+                    p.wait(timeout=2)
+                except subprocess.TimeoutExpired:
+                    pass
+            p.stdout.close()
+        for sig,handler in old.items():
+            signal.signal(sig,handler)
+    return {"status":reason or "EXITED","returncode":p.returncode,
+            "elapsed_seconds":round(time.monotonic()-start,3),
+            "output":buf.decode("utf-8",errors="replace"),
+            "heartbeat_count":count,
+            "last_progress":None if phase is None else {"phase":phase,"frames":frame},
+            "cleanup_marker":cleanup,"signals":signals,"reaped":p.returncode is not None}
