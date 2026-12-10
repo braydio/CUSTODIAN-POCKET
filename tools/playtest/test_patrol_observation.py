@@ -22,6 +22,14 @@ class PatrolTests(unittest.TestCase):
         self.m["engine_sha256"]=pt1.sha(engine.encode())
         (self.run/"run.lua").write_text("PT1_CONFIG={}\n"+engine)
 
+    def test_pinned_parent_and_schedule_identity(self):
+        parent=json.loads((pt1.HERE/"telemetry"/"rc35e.infrastructure.schema.json").read_text())
+        for k in ("release","rom_sha256","elf_sha256","source_sha256"):
+            self.assertEqual(self.schema[k],parent[k])
+        raw=json.loads((pt1.HERE/"scenarios"/"rc35e-patrol-contact.json").read_text())
+        masks={k:1<<i for i,k in enumerate("A B SELECT START RIGHT LEFT UP DOWN R L".split())}
+        self.assertEqual(tuple((s["label"],s["frames"],sum(masks[k] for k in s["keys"])) for s in raw),p.SCHEDULE)
+
     def test_exact_generator(self):
         p.install(self.run,self.m)
         s=(self.run/"run.lua").read_text()
