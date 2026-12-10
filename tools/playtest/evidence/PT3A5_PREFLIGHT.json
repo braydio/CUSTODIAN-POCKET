@@ -1,0 +1,142 @@
+{
+  "milestone": "PT3A.5",
+  "scope": "Bounded adaptive waiting after a single solar placement, two initial observation timings; known earlier approach/harvest/placement route unchanged",
+  "module_blobs": {
+    "adaptive_solar": "eeea5ffc633c59d2f1ef90adebe1ff2cd3446bb2",
+    "verify_adaptive_solar": "cd9d964fde65a06a8ab0a54b93c5b8b3b8c19be3",
+    "test_adaptive_solar": "e42c4b4ee745aa5a17e7758588db81634f2ed2de"
+  },
+  "tests": {
+    "new_passed": 7,
+    "focused_passed": 33,
+    "focused_seconds": 0.025,
+    "modules": [
+      "test_adaptive_solar",
+      "test_bootstrap",
+      "test_tile_observation",
+      "test_joined",
+      "test_extractor"
+    ],
+    "scope": "Actual isolated tests using minimal pt1 HERE/sha shim; legacy tile tests included; full 168-test suite not run."
+  },
+  "fixture": {
+    "status": "ADAPTIVE_SOLAR_FIXTURE_VALID",
+    "native_executed": false,
+    "parent_sha256": "0a7802e7f6d107f0968c39a55b370fbca159bbe3dd9df64fa3109cfb4a74f971",
+    "stdout_sha256": "1a2c216ab30b9d56482061c5c47dc83ea570bc70657c48a26484ba13bb02db2d",
+    "repeat_byte_identical": true,
+    "source_screens": {
+      "stale": "021_place_solar_release.png, actual old frame594 (rendered pre-placement HUD despite sampled debit)",
+      "ready": "026_category_factory.png, actual old frame624"
+    },
+    "scope": "Reorders/reuses actual archive screenshot exemplars for short, late, confirmation loss and exhaustion cases; not novel native observations.",
+    "examples": [
+      {
+        "timing": "short",
+        "frames": 642,
+        "decisions": 13,
+        "pngs": 26,
+        "settling": [
+          [
+            594,
+            false,
+            "WAIT"
+          ],
+          [
+            606,
+            false,
+            "WAIT"
+          ],
+          [
+            618,
+            false,
+            "WAIT"
+          ],
+          [
+            630,
+            true,
+            "WAIT"
+          ],
+          [
+            642,
+            true,
+            "STOP"
+          ]
+        ]
+      },
+      {
+        "timing": "late",
+        "frames": 642,
+        "decisions": 10,
+        "pngs": 23,
+        "settling": [
+          [
+            630,
+            true,
+            "WAIT"
+          ],
+          [
+            642,
+            true,
+            "STOP"
+          ]
+        ]
+      },
+      {
+        "timing": "short",
+        "scope": "synthetic lost confirmation sequence, not short native target",
+        "frames": 630,
+        "settling": [
+          [
+            594,
+            true,
+            "WAIT"
+          ],
+          [
+            606,
+            false,
+            "WAIT"
+          ],
+          [
+            618,
+            true,
+            "WAIT"
+          ],
+          [
+            630,
+            true,
+            "STOP"
+          ]
+        ]
+      }
+    ],
+    "exhaustion": {
+      "command": "ABORT",
+      "frame": 702,
+      "decisions": 18
+    }
+  },
+  "lua_mock": "Actual generated Lua 5.4 and real FIFO/Python worker, mock emulator callbacks and reused archive PNGs. Both short and late example schedules completed 642 mock frames, 643 aligned scalar rows each, 26/23 captures, 13/10 exact decision entries, correct masks, all neutral after frame588, neutral STOP and callback removal. Mock read values zero. No native emulator or native semantic verdict.",
+  "native_gate": {
+    "seed_frames": 490,
+    "exact_reference_prefix_frames": 588,
+    "initial_release_frames": {
+      "short": 6,
+      "late": 42
+    },
+    "first_observation_frames": {
+      "short": 594,
+      "late": 630
+    },
+    "poll_frames": 12,
+    "consecutive_confirmations": 2,
+    "max_frames": 702,
+    "max_decisions": 18,
+    "boot": 660,
+    "wall": 30,
+    "stall": 10,
+    "send_deadline": 5,
+    "required": "Short first post-place observation unconfirmed; both timing pairs confirm from fresh pixels, no repeat placement, all neutral after 588; exact known prefix and source-grounded solar outcome; exact within-timing A/B parity. Four native runs pending."
+  },
+  "limitations": "Only variation in observation timing, not map, gameplay input or layout. Unknown/unconfirmed after placement may consume bounded neutral waits, never cause another action press. No guarantee of correct general perception, dynamic route choice, arbitrary failure recovery, held-out robustness or OS isolation. Fixture timing/PNG counts not strict native targets. No edits to prior modules, gameplay, native adapter or main."
+}
