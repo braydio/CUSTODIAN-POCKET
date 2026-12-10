@@ -1,0 +1,27 @@
+{
+  "milestone": "PT1.3",
+  "disposition": "BLOCKED_OFFLINE_GENERATOR",
+  "archive_sha256": "2e24e2faf23284b7a7abf4a277ee3cd50be0bbd33587297f6042cb8b5e69df53",
+  "zip_crc": "pass",
+  "local_commit": "d841887b279c16eec93eaa7c9d106f1c337d37cb",
+  "owner_tests": {
+    "executed": 43,
+    "passed": 39,
+    "errors": 4,
+    "seconds": 2.805,
+    "exit": 1
+  },
+  "failure": "Python percent formatting consumes Lua %d in telemetry.install before generated script creation",
+  "native_runs": "NOT_RUN",
+  "fix_commit": "945fd193e58e34222c1bf805c11492972cd0f4a7",
+  "regression_test_commit": "26e432c680847b5ad8357929ff4d932f54b62368",
+  "orchestrator_validation": {
+    "scope": "isolated telemetry tests using exact Git-blob-matched telemetry.py, test_telemetry.py, replay.lua and RC35E schema, minimal pt1 HERE/sha shim; no full checkout available",
+    "tests_passed": 7,
+    "seconds": 0.013,
+    "lua_mock": "Lua 5.4 executes generated replay with mock emulator API: 32 scalar reads, 2 aligned CSV rows, completion and released keys; no real mGBA",
+    "full_suite": "NOT_RUN",
+    "native": "NOT_RUN"
+  },
+  "next": "Fast-forward, run full 44-test suite; if passed resume original PT1.3 intro/control/A/B gates. No native rebuild or new ROM needed."
+}
