@@ -113,7 +113,11 @@ def main():
     p.add_argument("--suspend-after-frames",type=int,help="diagnostic: SIGSTOP own runner at qualifying replay heartbeat; watchdog must terminate")
     a=p.parse_args()
     try:
-        r=execute(a.runner,a.rom,a.validation,a.scenario,a.output,a.boot_frames,a.budget,a.wall_seconds,a.stall_seconds,a.cancel_after_frames,a.flash_fixture,a.resume_from,a.suspend_after)
+        r=execute(a.runner,a.rom,a.validation,a.scenario,a.output,
+                  boot=a.boot_frames,budget=a.budget,wall=a.wall_seconds,
+                  stall=a.stall_seconds,cancel_after=a.cancel_after_frames,
+                  flash=a.flash_fixture,resume_from=a.resume_from,
+                  suspend_after=a.suspend_after_frames)
     except (OSError,ValueError,KeyError) as exc:
         print("REFUSED: "+str(exc),file=sys.stderr);return 2
     print(json.dumps(r,indent=2))
