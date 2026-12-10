@@ -210,6 +210,21 @@ def execute(evidence,plan,runner,rom,validation,root,case,final=False):
     base,images,data=p.reference(evidence)
     plan_obj=json.loads(plan.read_text())
     full,bounds=plan_steps(base,plan_obj,final)
+    if final:
+        digest=h.sha(scenario_bytes(plan_obj))
+        candidates=[]
+        for directory in root.glob("discovery-*"):
+            for report in directory.glob("pt1-*/manufacturing-report.json"):
+                x=json.loads(report.read_text())
+                if x.get("plan_sha256")==digest and x.get("outcome",{}).get("finding")=="MANUFACTURING_TRACE_CANDIDATE_PASS":
+                    candidates.append(report)
+        h.require(candidates,"final route needs a matching successful discovery trace")
+        if case=="final-B":
+            prior=list((root/"final-A").glob("pt1-*/manufacturing-report.json"))
+            h.require(len(prior)==1,"final-A required before final-B")
+            x=json.loads(prior[0].read_text())
+            h.require(x.get("plan_sha256")==digest and x.get("outcome",{}).get("finding")=="MANUFACTURING_TRACE_CANDIDATE_PASS",
+                      "final-A route or outcome mismatch")
     count=sum(s["frames"] for s in full)
     runner,rom,validation,ffmpeg,ffprobe,env,receipt=r.runtime(runner,rom,validation,root)
     dest.mkdir()
