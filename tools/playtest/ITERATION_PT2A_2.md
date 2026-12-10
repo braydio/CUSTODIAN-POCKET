@@ -1,11 +1,14 @@
 # PT2A.2 — First powered economy and infrastructure observations
 
+## Native timing correction — 2026-12-10
+Original handoff 9c1688e passed all 60 offline tests and mechanical native replay but failed storage selection. See [independently verified failure record](evidence/PT2A2_FIRST_NATIVE_FAILURE.json). Original scenario preserved unchanged as negative evidence. The actual tool remained Extractor; prior construction notice was stale. Inventory debit at replay frame 669, next tick change 701; both six-frame catalogue inputs occurred in that plateau. Native sampling latency is strongly supported, but exact button polling is not directly traced. Corrected rc35e-first-power-paced.json preserves every step through place_extractor_release (678 frames), adds 90 neutral frames after extractor, increases edge-triggered catalogue presses to 18 and releases to 30, retains six-frame directional cursor taps with 18-frame releases, uses 18-frame placement press and 90-frame release to settle before exiting, and spaces exit. Host preflight using the exact source at nominal half-rate updates passed selection, placement and collection; native timing still pending. No emulator or game changes and no relaxation of economic gates. Reuse existing runner, core and ROM. Rerun 60 tests, then run corrected scenario below. At reopen_for_storage_release verify Factory catalogue visible; at storage_item_release verify Storage highlighted; at select_storage_release verify placement tool says Storage, not Extractor; at place_storage_release verify structure and debit. If any fail, preserve first failing gate; do not run expanded trials. All comparisons must use corrected scenario C/A/B only; old failed run is not comparable. New counts 1740 frames, 82 heartbeats, 56 PNGs, 1741 dense rows, 55 action windows. No fixed expected collection quantity beyond positive scrap. Original failure ZIP need not be reattached since independently verified.
+
 ## Parent and scope
 PT2A.1 accepted: [independent acceptance](evidence/PT2A1_ACCEPTANCE.json), archive SHA-256 014f2764debee19cfa1e34d3d1be0438e54282945b1383b4dd1bb6dbdd4ee4f7. 54 offline tests, 39 PNGs, all 1,833 input rows; both 612-row traces and all 24 action summaries/32 sampled transitions independently reconstructed; parent archive independently hashed and compared. No game-state determinism or causality claim.
 
 PT2A.2 adds a separately fingerprinted infrastructure profile of 32 read-only aligned IWRAM scalars (original 16 plus 16), using the exact RC35E source and rebuilt ROM/ELF. See [source check](evidence/PT2A2_SOURCE_CHECK.json) and [schema](telemetry/rc35e.infrastructure.schema.json). All added symbol addresses and widths verified by nm against byte-identical packed rebuild. No gameplay or native runner changes. The old core schema, original generation and events remain compatible. Use --telemetry --frame-telemetry --infrastructure-telemetry; 4096-frame cap. New discrete field events and per-action start/end/min/max for all 16 added fields. Active count is the grid active-list length, not a total count of all structures. Power fields are cached global allocation summaries, not per-network telemetry. Energy/capacity are raw watt-ticks (30 sim ticks/s), not watt-seconds; charge/draw are latest allocation rates. Research and raid target are signed cell indices (-1 = none). No hidden diagnostic fields are fair-policy inputs. Battery fields and raid/research sentinels are included; this early economy does not exercise active raids, battery charge/discharge or research. Individual structure slots, buffers, network topology and enemy actors remain next work.
 
-Legal-input scenario rc35e-first-power.json enters world, walks to scrap, harvests, uses construction catalogue to place solar at (34,94), extractor at (32,94), storage at (30,94), exits build, waits 600 emulator frames and collects extractor output. 1386 replay frames, 54 action windows, 55 PNGs, 1387 observations. Host check used exact source, temporary separate host test entrypoint with normal reset and title confirmation, legal update() calls only; no state writes. At nominal control cadence the host built all three and collected three scrap after waiting (native amount not assumed). Initial battery/lamp design was discarded because recipes need manufactured materials. 18 affected telemetry tests passed in isolated Git-blob-matched harness with pt1 HERE/sha shim; full launcher/60-test suite and native timing remain pending.
+Original legal-input scenario rc35e-first-power.json (retained as failed historical schedule) enters world, walks to scrap, harvests, uses construction catalogue to place solar at (34,94), extractor at (32,94), storage at (30,94), exits build, waits 600 emulator frames and collects extractor output. 1386 replay frames, 54 action windows, 55 PNGs, 1387 observations. Host check used exact source, temporary separate host test entrypoint with normal reset and title confirmation, legal update() calls only; no state writes. At nominal control cadence the host built all three and collected three scrap after waiting (native amount not assumed). Initial battery/lamp design was discarded because recipes need manufactured materials. 18 affected telemetry tests passed in isolated Git-blob-matched harness with pt1 HERE/sha shim; the 60-test suite passed locally on the original handoff; native storage selection failed and the corrected pacing gate is pending.
 
 ## Local gates
 Use isolated playtesting checkout; keep originals:
@@ -21,7 +24,7 @@ Expected 60 tests (54 prior + five infrastructure tests + one CLI case). Stop on
 RUNNER="$HOME/Projects/mgba-pt1-protocol2-build/pt1-headless"
 ROM="$HOME/Downloads/CUSTODIAN-GBA-v1.0.0-rc35e.gba"
 VAL=tools/playtest/baselines/rc35e.validation.json
-SCEN=tools/playtest/scenarios/rc35e-first-power.json
+SCEN=tools/playtest/scenarios/rc35e-first-power-paced.json
 "$RUNNER" --version
 sha256sum "$RUNNER" "$ROM"
 find "$HOME/Projects/mgba-pt1-protocol2-build" -type f -name 'libmgba.so*' -exec sha256sum {} +
@@ -31,7 +34,7 @@ Expected runner 3f648602c0ca2b8f3867e4487a8b043dcc517734050f12c50029b8f8e8ccc29d
 python3 tools/playtest/run_headless.py --runner "$RUNNER" --rom "$ROM" --validation "$VAL" --scenario "$SCEN" --boot-frames 660 --telemetry --frame-telemetry
 echo "core control exit=$?"
 ```
-Expected 1386 frames, 71 heartbeats, 55 PNGs, 1387 valid observations, 54 action summaries and normal completion. Core acceptance is not just replay completion: after harvest release scrap=12; after solar release scrap=8/stone=6; after extractor release scrap=3/stone=3; after storage release scrap=0/stone=1; after collect release scrap>0. Check visuals; if actual native timing differs, stop and report first failed action and raw evidence, do not claim construction success. Storage is built but not connected by belt; collection directly from extractor is intentional. No material injection.
+Expected 1740 frames, 82 heartbeats, 56 PNGs, 1741 valid observations, 55 action summaries and normal completion. Core acceptance is not just replay completion: after harvest release scrap=12; after solar release scrap=8/stone=6; after extractor release scrap=3/stone=3; after storage release scrap=0/stone=1; after collect release scrap>0. Check visuals; if actual native timing differs, stop and report first failed action and raw evidence, do not claim construction success. Storage is built but not connected by belt; collection directly from extractor is intentional. No material injection.
 
 Run two expanded trials only after the control gates pass:
 ```sh
@@ -61,21 +64,21 @@ def rows(p):
     with (p/"telemetry.csv").open(newline="") as f:
         return list(csv.DictReader(f))
 c=rows(C)
-assert len(c)==1387
+assert len(c)==1741
 assert len(c[0])==19
 core_png=json.loads((C/"report.json").read_text())["screenshots"]
-assert len(core_png)==55
+assert len(core_png)==56
 for p in (A,B):
     m=json.loads((p/"manifest.json").read_text())
     assert m["telemetry_profile"]=="infrastructure"
     assert m["telemetry_schema_sha256"]=="e1d32f1a65cc5841232434ca0c9608e084a731ece3dbc84483fcc29019f88ec4"
     data=rows(p)
-    assert len(data)==1387 and len(data[0])==35
+    assert len(data)==1741 and len(data[0])==35
     assert [{k:r[k] for k in c[0]} for r in data]==c
     assert (p/"inputs.csv").read_bytes()==(C/"inputs.csv").read_bytes()
     assert json.loads((p/"report.json").read_text())["screenshots"]==core_png
     e=json.loads((p/"events.json").read_text())
-    assert e["profile"]=="infrastructure" and len(e["actions"])==54
+    assert e["profile"]=="infrastructure" and len(e["actions"])==55
     samples={r["checkpoint"].split("_",1)[1]:r for r in data if not r["checkpoint"].startswith("frame_")}
     expected={
       "harvest_scrap_release":{"scrap":12,"stone":8,"active_count":0},
