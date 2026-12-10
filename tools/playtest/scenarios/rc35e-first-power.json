@@ -296,5 +296,29 @@
     "label": "observe_powered_extraction",
     "frames": 600,
     "keys": []
+  },
+  {
+    "label": "face_extractor",
+    "frames": 6,
+    "keys": [
+      "UP"
+    ]
+  },
+  {
+    "label": "face_extractor_release",
+    "frames": 6,
+    "keys": []
+  },
+  {
+    "label": "collect_output",
+    "frames": 6,
+    "keys": [
+      "A"
+    ]
+  },
+  {
+    "label": "collect_output_release",
+    "frames": 6,
+    "keys": []
   }
 ]
