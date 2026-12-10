@@ -1,0 +1,81 @@
+{
+  "milestone": "PT3A.1",
+  "disposition": "ACCEPTED_CONTINUOUS_FIXED_ROUTE_INDUSTRIAL_OBJECTIVE",
+  "local_commit": "646f25ac954cffd8514c78d8f7ac3fc76c732726",
+  "archive_sha256": "eb57fe78dbdf8826546b0e76d772c7b1314e8af6c30feb1f40a1adb60b5574cb",
+  "archive_bytes": 2097763,
+  "entries": 258,
+  "zip_crc": "pass",
+  "tests": {
+    "passed": 141,
+    "seconds": 7.422,
+    "source": "archived transcript"
+  },
+  "fixture_sha256": "da8d1ad0a4339dadbcd1dba4af3691ce23e046020f359abbf2fe4eb7359677ca",
+  "runner_sha256": "3f648602c0ca2b8f3867e4487a8b043dcc517734050f12c50029b8f8e8ccc29d",
+  "core_sha256": "816fba6b648c710b941035b784ce5fa7dd58016527538e29eba822d37d241a83",
+  "rom_sha256": "1c4a001cb522c4e29c2fd6d3e4c14b6b1eb135b1c142b7c0357ddb952f7958d1",
+  "parent_sha256": "0a7802e7f6d107f0968c39a55b370fbca159bbe3dd9df64fa3109cfb4a74f971",
+  "transfer_sha256": "034461fef006882eb55ca36ad65c3fe0d759dea5bca6979cc5b6e43e8c1d6280",
+  "scenario_sha256": "c2fe630b33ee90b3e231d9ed230c05e359390f0250c341ee36b25f9a2e774a0b",
+  "independent_review": {
+    "input_rows": 6852,
+    "scalar_rows": 6854,
+    "tile_rows": 6854,
+    "pngs_decoded_and_hash_verified": 172,
+    "ready_markers": 50,
+    "protocol_transcripts": "both independently validated via ingest_run.protocol",
+    "verifier": "actual verify_industry.verify using blob-matched modules and temporary staged evidence; INDUSTRY_PAIR_MATCHED",
+    "raw_reference_streams": "exact CSV, equivalent JSON, exact PNG hashes",
+    "fixture_sha256_verified": true,
+    "all_25_decisions_recomputed": true,
+    "tile_outcome_recomputed": true,
+    "pair_report_sha256": "f69d07c7595f1a04eb640dd30aa43da981214a8a78ea9bfa10674a85811a7d79",
+    "decisions_sha256": "abf5b525b3c5897009c3a749a1908f2bbf9db8703481e3ae48fec93781663fde",
+    "binary_identity": "owner recorded fingerprints; binaries excluded"
+  },
+  "runs": [
+    {
+      "id": "A",
+      "seconds": 2.701,
+      "frames": 3426,
+      "observations": 3427,
+      "tile_observations": 3427,
+      "pngs": 86,
+      "heartbeats": 139,
+      "decision_markers": 25,
+      "returncode": 0,
+      "cleanup": true,
+      "reaped": true
+    },
+    {
+      "id": "B",
+      "seconds": 2.737,
+      "frames": 3426,
+      "observations": 3427,
+      "tile_observations": 3427,
+      "pngs": 86,
+      "heartbeats": 139,
+      "decision_markers": 25,
+      "returncode": 0,
+      "cleanup": true,
+      "reaped": true
+    }
+  ],
+  "delivery": {
+    "storage_start": 2,
+    "storage_end": 6,
+    "wait_frames": 900,
+    "west_samples": 357,
+    "south_samples": 89,
+    "first_west_frame": 2136,
+    "first_south_frame": 2410,
+    "final_carry": [
+      2,
+      1
+    ],
+    "active_count": 5
+  },
+  "scope": "Accepted continuous visual state machine for known production layout after scripted 816-frame seed. Delivery evaluated by separate tile oracle, not available to policy. No arbitrary planning, hidden-state access by policy, held-out robustness, full isolation, general autonomy, exact conservation, persistence, balance, FPS or audio acceptance.",
+  "next": "PT3A.2 earlier world-entry bootstrap and novel neutral settling suffix"
+}
