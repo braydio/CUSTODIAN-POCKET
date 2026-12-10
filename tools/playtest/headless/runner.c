@@ -15,8 +15,12 @@
 #include <string.h>
 #include <signal.h>
 #include <unistd.h>
+#include <errno.h>
+#include <fcntl.h>
+#include <limits.h>
 
 static volatile sig_atomic_t stopped;
+static int protocol_fd=-1;
 static void interrupt(int sig) { (void)sig; stopped=1; }
 struct Runner { struct mScriptContext *script; int crashed; };
 static void frame_end(void *p) {
@@ -32,9 +36,20 @@ static void crash(void *p) {
     r->crashed=1;
     mScriptContextTriggerCallback(r->script,"crashed");
 }
+/* One bounded write per record on a dedicated inherited pipe. No log output. */
+static void protocol_record(const char *record) {
+    size_t n=strlen(record);
+    ssize_t w;
+    do { w=write(protocol_fd,record,n); } while(w<0 && errno==EINTR);
+    if(w!=(ssize_t)n) {
+        fprintf(stderr,"PT1 protocol write failed\n");
+        stopped=1;
+    }
+}
 static void progress(const char *phase,int frames) {
-    fprintf(stderr,"PT1_PROGRESS %s %d\n",phase,frames);
-    fflush(stderr);
+    char record[64];
+    snprintf(record,sizeof record,"PT1_PROGRESS %s %d\n",phase,frames);
+    protocol_record(record);
 }
 static int exists(const char *p) { return access(p,F_OK)==0; }
 static int number(const char *s,int lo,int hi) {
@@ -43,8 +58,20 @@ static int number(const char *s,int lo,int hi) {
 }
 int main(int argc,char **argv) {
     if(argc==2 && !strcmp(argv[1],"--version")) {
-        printf("PT1 headless mGBA 0.10.5 source %s\n",PT1_MGBA_COMMIT); return 0;
+        printf("PT1 headless mGBA 0.10.5 source %s protocol 2\n",PT1_MGBA_COMMIT); return 0;
     }
+    const char *fd_env=getenv("PT1_PROTOCOL_FD");
+    char *fd_end=NULL;
+    long fd=fd_env?strtol(fd_env,&fd_end,10):-1;
+    struct stat protocol_stat;
+    if(!fd_env || !*fd_env || !fd_end || *fd_end || fd<3 || fd>INT_MAX ||
+       fstat((int)fd,&protocol_stat) || !S_ISFIFO(protocol_stat.st_mode) ||
+       fcntl((int)fd,F_GETFL)<0 || (fcntl((int)fd,F_GETFL)&O_ACCMODE)!=O_WRONLY) {
+        fprintf(stderr,"PT1 protocol pipe required; use run_headless.py\n");
+        return 2;
+    }
+    protocol_fd=(int)fd;
+    signal(SIGPIPE,SIG_IGN);
     int flash=argc==5 && !strcmp(argv[4],"--flash-fixture");
     if(argc!=4 && !flash) {
         fprintf(stderr,"usage: pt1-headless disposable-basename.gba boot-frames replay-frame-budget [--flash-fixture]\n");return 2;
@@ -144,9 +171,9 @@ done:
     if(configured) mCoreConfigDeinit(&core->config);
     if(initialized) core->deinit(core);
     if(initialized) {
-        fprintf(stderr,"PT1_CLEANUP complete\n");
-        fflush(stderr);
+        protocol_record("PT1_CLEANUP complete\n");
     }
+    close(protocol_fd);
     fprintf(stderr,"PT1 headless exit %d\n",rc);
     return rc;
 }
