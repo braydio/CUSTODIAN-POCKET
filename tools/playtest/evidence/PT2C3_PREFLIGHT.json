@@ -1,0 +1,84 @@
+{
+  "milestone": "PT2C.3",
+  "method": "fresh_verified_prefix_replays",
+  "continuous_native_session": false,
+  "scope": "First native screenshot-driven selection objective; no placement, no live persistent session or OS sandbox",
+  "new_blobs": {
+    "selection_loop": "ec9e8508a8078110d9b6935891a1e8fdfb41c9fa",
+    "test_selection_loop": "ad5bdf4ecee2b5add7bd7f215a67be295da94d27",
+    "verify_selection_replay": "de068f93977ec6dcba4188c84088eec1c41451a8"
+  },
+  "verified_dependency_blobs": {
+    "menu_perception": "172d6625a5b114e3345e8ec41b8990ceda3ebbce",
+    "storage_policy": "b89f1b08d8ce61e2a9b2a355611b3cd544dd83c1",
+    "player_perception": "3e3bb1dcb2ee47ce2da787cebb4eb7eb300b301b",
+    "ingest_run": "273068eb7eeb8d45138ca273ce643ac6f1c94392",
+    "observation_contract": "717f3a0c67a59c030c5b44c5f73887a6b23b4529",
+    "telemetry": "1a071bde2381a59c86f43041305d0c4c4f3488ff",
+    "observe_events": "26c79dc6591e6921c4e89a411cdb4fcec56823cc",
+    "tile_observation": "62743ebaf46083f38901971b7b78e6692e947482",
+    "patrol_observation": "ec950119fe961b08f7eaf8c98b3696f277b3f07d"
+  },
+  "tests": {
+    "passed": 10,
+    "seconds": 0.094,
+    "scope": "new isolated actual unittest module, exact tested blobs; CLI argument forwarding mocked; existing ingestion dependency uses minimal pt1 HERE/sha shim for offline fixture"
+  },
+  "fixture": {
+    "status": "SELECTION_REPLAY_FIXTURE_VALID",
+    "archive_sha256": "0a7802e7f6d107f0968c39a55b370fbca159bbe3dd9df64fa3109cfb4a74f971",
+    "stdout_sha256": "3496a0fc06baae73e6c874d34dcc78af0b798fe71b7fc1f1eb2c4b1a0bec9edd",
+    "repeated_byte_identical": true,
+    "native_executed": false,
+    "method": "Reconstructed scratch prefixes from accepted actual native PNGs and scalar/input rows; renamed dynamic action labels, simulated completion records and recomputed report/events; exercised real ingest_run and drive with fixture capture, no native launcher execution.",
+    "decisions": [
+      {
+        "frame": 816,
+        "view": "factory/extractor",
+        "action": "RIGHT",
+        "screenshot_sha256": "2ebee21ebf88ed969d6e35da4a5bc44a5566218fba2800d5d3184bf7b84107dd"
+      },
+      {
+        "frame": 864,
+        "view": "factory/storage/ready",
+        "action": "A",
+        "screenshot_sha256": "aa4a6bcece54e56f66bfa662d2eda533a37ef4deca3b6a40228a8234e0ac1a52"
+      },
+      {
+        "frame": 912,
+        "view": "storage tool/invalid site",
+        "action": "SELECTED",
+        "screenshot_sha256": "7fc79a576dd729fd90763577d6223b7839cab8c4a4c40a4fd1eac84ae3664f50"
+      }
+    ],
+    "issued": [
+      "RIGHT",
+      "A"
+    ],
+    "waits": 0,
+    "total_replayed_frames": 2592,
+    "final_frame": 912,
+    "final_values": {
+      "mode": 2,
+      "scrap": 3,
+      "stone": 3,
+      "active_count": 2,
+      "store": 0,
+      "power_gen": 4,
+      "power_demand": 2,
+      "power_used": 2
+    }
+  },
+  "bounds": {
+    "max_stages": 5,
+    "max_waits": 2,
+    "wait_frames": 30,
+    "max_final_replay_frames": 972,
+    "wall_budget_seconds": 120,
+    "per_stage_wall_max_seconds": 20,
+    "per_stage_stall_max_seconds": 10
+  },
+  "full_suite": "NOT_RUN",
+  "native": "NOT_RUN; production selection_loop.execute and native runtime gate pending",
+  "decisions": "Use existing accepted runner via fresh deterministic prefix replay per new decision to avoid unsupported pause/IPC or native rebuild; prior prefix checked against original archive and each new prefix against prior stage, only screen features/history consumed by policy. Independent retrospective sampled scalar outcome not exposed to policy. Exact expected native path predeclared; if wait or mismatch occurs, preserve output and return for review."
+}
