@@ -1,0 +1,82 @@
+{
+  "milestone": "PT1.2B.2B",
+  "disposition": "ACCEPTED_DISPOSABLE_FLASH_AND_NATIVE_WATCHDOG",
+  "archive_sha256": "fd54f8690f7bc84f2209f59c7ed9cbb8944a396abf1b6a3b6b52df4cd1e78eba",
+  "archive_entries": 69,
+  "zip_crc": "pass",
+  "excluded_sensitive_binary_files": true,
+  "local_commit": "775cdc2e3945b2c1f0861e7f9954001a5025dfb0",
+  "offline_tests": {
+    "passed": 36,
+    "seconds": 2.766,
+    "exit": 0
+  },
+  "source_commit": "26b7884bc25a5933960f3cdcd98bac1ae14d42e2",
+  "runner_sha256": "88c47c3e57e96caa8ef36455ffadfb1164c4961b1a10a93eda269bf8ab14a205",
+  "core_sha256": "816fba6b648c710b941035b784ce5fa7dd58016527538e29eba822d37d241a83",
+  "rom_sha256": "0804537776459eaf1e440e4c6bb31e01bd9d8cab6fcae877a03f47232de25085",
+  "identity_scope": "ROM, saves and native binaries intentionally omitted; hashes supported by local records. Raw input traces, screenshots and reports independently inspected.",
+  "runs": [
+    {
+      "id": "No-save",
+      "frames": 611,
+      "pngs": 13,
+      "heartbeats": 29,
+      "elapsed_seconds": 0.464,
+      "termination": "COMPLETED",
+      "prior_no_save_matching_pngs": 13
+    },
+    {
+      "id": "Blank-flash-save",
+      "frames": 971,
+      "pngs": 17,
+      "heartbeats": 41,
+      "elapsed_seconds": 0.569,
+      "termination": "COMPLETED",
+      "non_erased_bytes": 6547,
+      "initial_sha256": "b5a41c3758763bbec72769fab4a2533bf2db0b6312d93d25a695f9e4b9e02260",
+      "final_sha256": "ee28a9ae4edbcb2c297944c273603ac5282e37968cd1cf992c3cc9442a9c932a"
+    },
+    {
+      "id": "Cold-load",
+      "frames": 380,
+      "pngs": 4,
+      "heartbeats": 21,
+      "elapsed_seconds": 0.325,
+      "termination": "COMPLETED",
+      "copy_sha256": "ee28a9ae4edbcb2c297944c273603ac5282e37968cd1cf992c3cc9442a9c932a",
+      "source_unchanged": true
+    },
+    {
+      "id": "Suspended-watchdog",
+      "frames": 60,
+      "expected_frames": 12000,
+      "pngs": 1,
+      "heartbeats": 10,
+      "elapsed_seconds": 3.115,
+      "termination": "STALL_TIMEOUT",
+      "native_exit": -9,
+      "signals": [
+        "SIGSTOP",
+        "SIGTERM",
+        "SIGKILL"
+      ],
+      "reaped": true,
+      "cleanup_marker": false,
+      "fixture_erased": true
+    }
+  ],
+  "raw_traces_verified": true,
+  "pngs_decoded_and_hashed": 35,
+  "visual_observations": [
+    "Saving - keep power on",
+    "World saved",
+    "Continue selected, checkpoint available",
+    "loaded world"
+  ],
+  "diagnostic_note": "mGBA logs unknown sector-size erase despite successful save and sync; retain for PT3D.",
+  "persistence_scope": "tested RC34C.3 blank flash and cold-copy continuation; not schema/CRC, migration, interrupted-write or internal-state equivalence",
+  "gameplay_acceptance": "NOT_ASSESSED",
+  "state_determinism": "NOT_ASSESSED",
+  "audio_fps": "NOT_ASSESSED"
+}
