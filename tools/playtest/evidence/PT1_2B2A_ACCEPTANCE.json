@@ -1,0 +1,97 @@
+{
+  "milestone": "PT1.2B.2A",
+  "disposition": "ACCEPTED_SUPERVISED_HEADLESS_RUNTIME",
+  "archive_sha256": "5f02721d1196eb43d77bb997f4f614b7f88a8d45e869cf8a935a0611fc50f089",
+  "zip_crc": "pass",
+  "local_commit": "a6d34dd14d49dcb19a5567c79aaf616858eda28b",
+  "source_commit": "26b7884bc25a5933960f3cdcd98bac1ae14d42e2",
+  "runner_sha256": "1b060a5fde84d46b95578375f60e574ab3fe661ffe103e4c67b5bc3517260cd3",
+  "libmgba_sha256": "816fba6b648c710b941035b784ce5fa7dd58016527538e29eba822d37d241a83",
+  "binary_fingerprints": "owner build records; executable and shared-library files omitted",
+  "rom_sha256": "0804537776459eaf1e440e4c6bb31e01bd9d8cab6fcae877a03f47232de25085",
+  "rom_identity": "all four archived 16MiB disposable copies independently hashed to exact reference; contrary to archive README, included; no binary committed",
+  "packaging_findings": [
+    "four unnecessary disposable ROMs",
+    "unredacted paths in build/fingerprint logs and generated Lua; next packet exclude binaries, saves, generated Lua and redact paths"
+  ],
+  "offline_tests": {
+    "passed": 24,
+    "seconds": 2.125,
+    "source": "transcript inspected"
+  },
+  "runs": [
+    {
+      "id": "A",
+      "frames": 611,
+      "first": 180,
+      "last": 790,
+      "heartbeats": 29,
+      "decoded_pngs": 13,
+      "elapsed_seconds": 0.425,
+      "termination": "COMPLETED",
+      "native_exit": 0,
+      "signals": [],
+      "cleanup_marker": true,
+      "reaped": true
+    },
+    {
+      "id": "B",
+      "frames": 611,
+      "first": 180,
+      "last": 790,
+      "heartbeats": 29,
+      "decoded_pngs": 13,
+      "elapsed_seconds": 0.376,
+      "termination": "COMPLETED",
+      "native_exit": 0,
+      "signals": [],
+      "cleanup_marker": true,
+      "reaped": true
+    }
+  ],
+  "negative_runs": [
+    {
+      "id": "Short-budget",
+      "frames": 30,
+      "expected": 611,
+      "first": 180,
+      "last": 209,
+      "heartbeats": 9,
+      "decoded_pngs": 1,
+      "termination": "FRAME_BUDGET_EXHAUSTED",
+      "native_exit": 5,
+      "signals": [],
+      "cleanup_marker": true,
+      "reaped": true
+    },
+    {
+      "id": "Cancellation",
+      "frames": 61,
+      "expected": 12000,
+      "first": 180,
+      "last": 240,
+      "heartbeats": 11,
+      "decoded_pngs": 1,
+      "termination": "CANCEL_REQUESTED",
+      "native_exit": 6,
+      "signals": [
+        "SIGTERM"
+      ],
+      "cleanup_marker": true,
+      "reaped": true
+    }
+  ],
+  "raw_traces_verified_against_manifest": true,
+  "generated_lua_engine_hash_verified": true,
+  "relative": "MATCHED_BOUNDARIES",
+  "strict": "MATCHED_BOUNDARIES",
+  "byte_identical_checkpoint_pairs": 13,
+  "all_present_pngs_decoded": 28,
+  "original_rom_before_after": "equal in owner records",
+  "visual_title": "Flash unavailable",
+  "native_hard_kill": "NOT_ASSESSED",
+  "persistence": "NOT_ASSESSED",
+  "gameplay_acceptance": "NOT_ASSESSED",
+  "state_determinism": "NOT_ASSESSED",
+  "native_audio_save_fps_acceptance": "NOT_ASSESSED"
+}
