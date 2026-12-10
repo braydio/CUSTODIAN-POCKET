@@ -1,0 +1,45 @@
+{
+  "release": "RC35F.1",
+  "parent_sha256": "f9cece97cbbc5916804a6e80421489aa59406ecdd43bac181bf708ecc2726707",
+  "source_sha256": "e189f711f9dadd73478f35530b75426657d3f27196cb4d260f7165e414b7b400",
+  "rom_sha256": "6f46d13e4fd420237531d804fe810126880e3fc7a75d5e8d3f8a87044a9a1027",
+  "save_version": 41,
+  "rom_bytes": 16777216,
+  "ewram_bytes": 250668,
+  "iwram_code_bytes": 21624,
+  "iwram_bss_bytes": 2344,
+  "passed": [
+    "final ARM packed build/header",
+    "final Fracture asset/timing/skip",
+    "focused quest host fixture before minor heading/spacing refinement",
+    "archive CRC and exact delta reconstruction"
+  ],
+  "pending": [
+    "final quest host rerun (combined command timed out)",
+    "inherited regressions",
+    "full advanced quest coverage",
+    "native playback and beginner natural campaign",
+    "clean archive rebuild"
+  ],
+  "delta_sha256": "b1a05e91716f772ff62373e78c7eae09223ee9ff33e5ccd0be63208bc70223b4",
+  "changed_files": [
+    "approachability.h",
+    "build.py",
+    "game.c",
+    "test_rc35c.py",
+    "ui_rc4.h",
+    "test_fracture.py",
+    "persistence.h",
+    "release_version.h",
+    "test_rc34c.py",
+    "test_rc35d.py",
+    "FIELD_MANUAL.md",
+    "test_rc35d1.py",
+    "test_rc35e.py",
+    "quest.h",
+    "quest_runtime.h",
+    "quest_ui.h",
+    "test_rc35f1.py",
+    "RC35F1_RELEASE.md"
+  ]
+}
