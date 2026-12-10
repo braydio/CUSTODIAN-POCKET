@@ -9,8 +9,8 @@ META=["checkpoint","relative_frame","emulator_frame"]
 FIELDS=("building","machine_in","machine_out","machine_progress","belt_item","power")
 TILES=("solar","extractor","storage","west","south")
 
-def schema_for(m,scenario):
-    raw=SCHEMA.read_bytes()
+def schema_for(m,scenario,schema_path=SCHEMA):
+    raw=schema_path.read_bytes()
     s=json.loads(raw)
     if (s["schema"]!=1 or s["release"]!=m["release"] or s["rom_sha256"]!=m["rom_sha256"]
         or s["elf_sha256"]!=m["telemetry_elf_sha256"] or m.get("telemetry_profile")!="infrastructure"
@@ -29,8 +29,8 @@ def schema_for(m,scenario):
 def columns():
     return META+[t+"_"+f for t in TILES for f in FIELDS]
 
-def install(run,m,scenario):
-    s,h=schema_for(m,scenario)
+def install(run,m,scenario,schema_path=SCHEMA):
+    s,h=schema_for(m,scenario,schema_path)
     script=(run/"run.lua").read_text()
     config,engine=script.split("\n",1)
     if pt1.sha(engine.encode())!=m["engine_sha256"] or engine.count(HOOK)!=1:
@@ -108,9 +108,9 @@ def evaluate(rows,scalar,steps):
             "first_belt_raw_frames":{t:v[0] for t,v in payload.items()},
             "scope":"fixed legal-input two-belt route; asynchronous raw bytes; no exact conservation or general atomicity claim"}
 
-def inspect(run,m,scenario,observation):
+def inspect(run,m,scenario,observation,schema_path=SCHEMA):
     try:
-        _,h=schema_for(m,scenario)
+        _,h=schema_for(m,scenario,schema_path)
         if h!=m.get("tile_schema_sha256") or observation["status"]!="TELEMETRY_VALID":
             raise ValueError("wrong tile schema or invalid scalar observations")
         with (run/"tiles.csv").open(newline="") as f:
