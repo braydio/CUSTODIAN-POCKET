@@ -1,0 +1,43 @@
+{
+  "milestone": "PT3A.1",
+  "scope": "Continuous fixed-route industrial objective from accepted 816-frame seed. 24 conditionally authorized command groups plus terminal stop; no general planner or new layout.",
+  "module_blobs": {
+    "industry_policy": "9a9ef14295e03bf8441bc6bae9de640a70b1e973",
+    "industry_session": "5d0469e850f3be8f97ec6d2bf34149f4ca90b10e",
+    "verify_industry": "102b08f80886be922180e4d076eba2d7f9f36b65",
+    "test_industry": "47843c36421586c6bdc121d740cd0e892942e3e9"
+  },
+  "tests": {
+    "passed": 6,
+    "seconds": 0.03,
+    "scope": "Actual isolated Python tests with existing minimal pt1 HERE/sha shim. Full 141-test suite not executed."
+  },
+  "fixture": {
+    "status": "INDUSTRY_FIXTURE_VALID",
+    "archive_sha256": "034461fef006882eb55ca36ad65c3fe0d759dea5bca6979cc5b6e43e8c1d6280",
+    "scenario_sha256": "c2fe630b33ee90b3e231d9ed230c05e359390f0250c341ee36b25f9a2e774a0b",
+    "stdout_sha256": "da8d1ad0a4339dadbcd1dba4af3691ce23e046020f359abbf2fe4eb7359677ca",
+    "repeated_byte_identical": true,
+    "frames": 3426,
+    "observations": 3427,
+    "pngs": 86,
+    "decisions": 25,
+    "action_windows": 85,
+    "storage_start": 2,
+    "storage_end": 6,
+    "west_cargo_samples": 357,
+    "south_cargo_samples": 89,
+    "verified_reference_verdict": true,
+    "native_executed": false
+  },
+  "lua_mock": "Actual Lua 5.4 generated scalar/tile interactive engine with mock emulator and real FIFO/Python controller; 3426 mock frames, 3427 aligned scalar labels, 86 archived screenshots, exact accepted input CSV and 25 decision log entries, neutral STOP and callback removal. Mock scalar/byte reads zero, no actual native semantic evidence.",
+  "bounds": {
+    "max_frames": 3426,
+    "boot": 660,
+    "wall_seconds": 60,
+    "stall_seconds": 10,
+    "send_deadline_seconds": 5,
+    "max_decisions": 25
+  },
+  "notes": "Corrected copied output-full crop digest during commit verification; final four Git blob hashes exactly match executed local files. Existing accepted modules unchanged. Production native launcher and reference/pair comparison pending. Uses explicit fixed route chunks with visible state guards; no alternate route generation, learned policy or process sandbox. Final passive storage delivery not visible to policy, evaluated separately from fixed-cell trace."
+}
