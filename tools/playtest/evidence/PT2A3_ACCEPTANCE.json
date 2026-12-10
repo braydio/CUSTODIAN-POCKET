@@ -1,0 +1,98 @@
+{
+  "milestone": "PT2A.3",
+  "disposition": "ACCEPTED_FIXED_CELL_NATIVE_CONVEYOR_TRANSFER",
+  "local_commit": "6aeba775cc72223c115613bd945faa6f9081b676",
+  "archive_sha256": "034461fef006882eb55ca36ad65c3fe0d759dea5bca6979cc5b6e43e8c1d6280",
+  "archive_bytes": 3072267,
+  "entries": 291,
+  "zip_crc": "pass",
+  "tests": {
+    "passed": 72,
+    "seconds": 7.218,
+    "exit": 0
+  },
+  "runner_sha256": "3f648602c0ca2b8f3867e4487a8b043dcc517734050f12c50029b8f8e8ccc29d",
+  "core_sha256": "816fba6b648c710b941035b784ce5fa7dd58016527538e29eba822d37d241a83",
+  "rom_sha256": "1c4a001cb522c4e29c2fd6d3e4c14b6b1eb135b1c142b7c0357ddb952f7958d1",
+  "scenario_sha256": "c2fe630b33ee90b3e231d9ed230c05e359390f0250c341ee36b25f9a2e774a0b",
+  "tile_schema_sha256": "c4205573563d801ca7a3f3bc8398b3208f7c0668f91d2335d348c6ab565d3de6",
+  "parent_archive_sha256": "0a7802e7f6d107f0968c39a55b370fbca159bbe3dd9df64fa3109cfb4a74f971",
+  "independent_review": {
+    "parent_archive_hash": "verified",
+    "input_rows": 10278,
+    "scalar_rows": 10281,
+    "tile_rows": 6854,
+    "pngs_decoded_and_hashed": 258,
+    "parent_prefix": {
+      "scalar": 1741,
+      "input": 1740,
+      "png": 56
+    },
+    "core_noninterference": "exact bytes for inputs, scalar telemetry and events; PNG hashes equal",
+    "tile_repeatability": "exact CSV and verdict bytes",
+    "tile_verdict": "recomputed both using exact committed module blob 62743ebaf46083f38901971b7b78e6692e947482",
+    "visual": "west/south catalogue choices and completed route visually reviewed; invalid site placement overlay appears after construction on occupied tile, actual debits and retained kinds verify placement"
+  },
+  "runs": [
+    {
+      "id": "C",
+      "elapsed_seconds": 2.352,
+      "frames": 3426,
+      "heartbeats": 139,
+      "pngs": 86,
+      "observations": 3427,
+      "actions": 85,
+      "raw_events": 48,
+      "termination": "COMPLETED"
+    },
+    {
+      "id": "A",
+      "elapsed_seconds": 2.372,
+      "frames": 3426,
+      "heartbeats": 139,
+      "pngs": 86,
+      "observations": 3427,
+      "actions": 85,
+      "raw_events": 48,
+      "termination": "COMPLETED"
+    },
+    {
+      "id": "B",
+      "elapsed_seconds": 2.404,
+      "frames": 3426,
+      "heartbeats": 139,
+      "pngs": 86,
+      "observations": 3427,
+      "actions": 85,
+      "raw_events": 48,
+      "termination": "COMPLETED"
+    }
+  ],
+  "transfer": {
+    "first_later_tick_frames": [
+      617,
+      701,
+      997,
+      2130,
+      2406
+    ],
+    "west_unflagged_samples": 357,
+    "south_unflagged_samples": 89,
+    "first_west_raw_frame": 2136,
+    "first_south_raw_frame": 2410,
+    "idle_frames": 900,
+    "storage_start": 2,
+    "storage_end": 6,
+    "carry": [
+      2,
+      1
+    ],
+    "active_count": 5,
+    "power": {
+      "gen": 4,
+      "demand": 2,
+      "used": 2
+    }
+  },
+  "scope": "Native legal-input fixed route, observed cargo, positive stored stock accumulation during neutral input, sampled read-only noninterference. No general coherence, conservation, fair perception, unique item attribution, active raids, full gameplay/persistence/audio/FPS acceptance. Binary fingerprints from owner records; binaries excluded."
+}
