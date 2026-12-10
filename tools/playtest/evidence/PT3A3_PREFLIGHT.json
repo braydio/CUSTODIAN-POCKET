@@ -1,0 +1,111 @@
+{
+  "milestone": "PT3A.3",
+  "scope": "Fixed world-entry seeded harvest/solar and newly paced extractor construction; native suffix not yet tested",
+  "module_blobs": {
+    "extractor_policy": "8dbab25626c07b328d0a88e5fe91b76b3847c45b",
+    "extractor_session": "1b544b3429dcd3eacdd73c909ff1b4e9edc583b5",
+    "verify_extractor": "8fa490d3f32e0dae9df20cb31d8956b93dd54e30",
+    "test_extractor": "806a4ef6ee1a77fee9283fb8754e97c3c4c0a0b4"
+  },
+  "tests": {
+    "passed": 6,
+    "seconds": 0.005,
+    "scope": "actual isolated tests on exact Git blob-matched files; minimal pt1 HERE/sha shim; full 153-test suite pending"
+  },
+  "fixture": {
+    "status": "EXTRACTOR_FIXTURE_VALID",
+    "native_executed": false,
+    "stdout_sha256": "3c2280412b71084bdc43bca00fa09160e7d0defc4500aefafd619e4926ca003f",
+    "repeat_byte_identical": true,
+    "decision_count": 16,
+    "synthetic_factory_ready": true,
+    "scope": "First nine decisions from accepted PT3A.2 native screenshots; subsequent accepted economy and transfer UI examples, Factory Ready synthetic crop overlay clearly labeled; no predicted new suffix images."
+  },
+  "host": {
+    "source_game_sha256": "eb3ea74c6ce1da53bd0616e9e49999b9fbaaf77490b4c66abcb41d98a83e6c1961",
+    "ui_sha256": "f5d0a31457b9b1dd6d61a5dc743b0f12d906f7fda309bcc4f3bc2db271447a93",
+    "elf_sha256": "7e0d144d8415de6327d5bddd8697a2577d02dd40146462b7dc387caafff3fc5e",
+    "scope": "Separate temporary HOST entrypoint includes exact game.c; reset and legal update masks one nominal sim update per two replay frames; render decision boundaries with native RGB expansion, camera_snap for host output. All seven new host-rendered suffix decision screenshots passed policy. Not actual emulator timing.",
+    "anchors": {
+      "solar": [
+        34,
+        94
+      ],
+      "extractor": [
+        32,
+        94
+      ],
+      "extractor_kind": 12,
+      "extractor_power": 2
+    },
+    "final": {
+      "scrap": 3,
+      "stone": 3,
+      "active_count": 2,
+      "power_gen": 4,
+      "power_used": 2
+    },
+    "cursor_host": [
+      [
+        134,
+        40
+      ],
+      [
+        118,
+        40
+      ],
+      [
+        102,
+        40
+      ],
+      [
+        102,
+        40
+      ]
+    ]
+  },
+  "lua_mock": "Actual generated dense Lua under Lua 5.4, real FIFO/Python controller, archived prefix screenshots and host-rendered suffix exemplars (intermediate captures reuse nearby host boundary), 984 mock frames, 985 aligned scalar rows, 36 screenshots, exact intended input masks/decision log, STOP and neutral keys. Mock read values zero; no native semantic acceptance.",
+  "expected": {
+    "seed_frames": 490,
+    "reference_prefix_frames": 648,
+    "frames": 984,
+    "observations": 985,
+    "pngs": 36,
+    "action_windows": 35,
+    "heartbeats": 57,
+    "decision_frames": [
+      490,
+      510,
+      522,
+      534,
+      546,
+      558,
+      570,
+      582,
+      648,
+      696,
+      744,
+      792,
+      840,
+      864,
+      888,
+      984
+    ],
+    "final": {
+      "mode": 2,
+      "scrap": 3,
+      "stone": 3,
+      "active_count": 2,
+      "power_gen": 4,
+      "power_used": 2,
+      "power_demand": 2,
+      "store": 0
+    },
+    "debit_window": [
+      889,
+      900
+    ],
+    "neutral_after_press": 90
+  },
+  "limitations": "Host result is source-level feasibility, not native frame timing; new suffix screenshots and debit/tick frames not predeclared exact. Same fixed two-left route, conditional visual guards, retrospective scalar oracle, no per-cell telemetry or general planning. Production native launcher and full 153-test suite pending. No gameplay/native adapter/main changes."
+}
