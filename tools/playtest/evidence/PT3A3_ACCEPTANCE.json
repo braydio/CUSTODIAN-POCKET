@@ -1,0 +1,93 @@
+{
+  "milestone": "PT3A.3",
+  "disposition": "ACCEPTED_CONTINUOUS_POWERED_EXTRACTOR_BOOTSTRAP",
+  "local_commit": "9541738d8cae8ee0e0c1f933f8504172081ca3a9",
+  "archive_sha256": "b45f790781537d131e643bb7836310c3e66fbd913bccf1525ef07d6753c9ce4a",
+  "archive_bytes": 758522,
+  "entries": 136,
+  "zip_crc": "pass",
+  "tests": {
+    "passed": 153,
+    "seconds": 7.447,
+    "source": "archived transcript"
+  },
+  "fixture_sha256": "3c2280412b71084bdc43bca00fa09160e7d0defc4500aefafd619e4926ca003f",
+  "parent_sha256": "86f3b6de9436c9dbbdae252556318027b147763b2a1f55dd340ced9aa4d14ce7",
+  "runner_sha256": "3f648602c0ca2b8f3867e4487a8b043dcc517734050f12c50029b8f8e8ccc29d",
+  "core_sha256": "816fba6b648c710b941035b784ce5fa7dd58016527538e29eba822d37d241a83",
+  "rom_sha256": "1c4a001cb522c4e29c2fd6d3e4c14b6b1eb135b1c142b7c0357ddb952f7958d1",
+  "independent_review": {
+    "input_rows": 1968,
+    "scalar_rows": 1970,
+    "pngs_decoded_and_hash_verified": 72,
+    "ready_markers": 32,
+    "verifier": "actual verify_extractor.verify on staged native pair and exact parent/economy/transfer archives, EXTRACTOR_PAIR_MATCHED",
+    "module_blobs_verified": true,
+    "protocol": "both validated by ingest_run.protocol",
+    "scalar_reports_and_events": "recomputed exactly",
+    "reference_prefix_frames": 648,
+    "reference_prefix_exact": true,
+    "all_decisions_recomputed": true,
+    "pair_exact": true,
+    "binary_identity": "owner-recorded fingerprints; binaries excluded",
+    "visual_review": "owner reviewed all 16 A captures; orchestrator decoded and hash-verified both sets and recomputed features"
+  },
+  "runs": [
+    {
+      "id": "A",
+      "seconds": 0.954,
+      "frames": 984,
+      "pngs": 36,
+      "observations": 985,
+      "heartbeats": 57,
+      "markers": 16,
+      "returncode": 0,
+      "cleanup": true,
+      "reaped": true
+    },
+    {
+      "id": "B",
+      "seconds": 0.975,
+      "frames": 984,
+      "pngs": 36,
+      "observations": 985,
+      "heartbeats": 57,
+      "markers": 16,
+      "returncode": 0,
+      "cleanup": true,
+      "reaped": true
+    }
+  ],
+  "outcome": {
+    "solar": {
+      "harvest_frame": 518,
+      "debit_frame": 585,
+      "first_later_tick_frame": 617,
+      "inventory": [
+        8,
+        6
+      ]
+    },
+    "extractor": {
+      "debit_frame": 890,
+      "first_later_tick_frame": 922,
+      "inventory": [
+        3,
+        3
+      ],
+      "mode": 2,
+      "settled": {
+        "active_count": 2,
+        "power_gen": 4,
+        "power_used": 2,
+        "power_demand": 2,
+        "store": 0
+      }
+    }
+  },
+  "final_screenshot_sha256": "1787d12bab1add7817e414716962232a28e1d1403fe7d0c2d3f0dadd33974cdb",
+  "decisions_sha256": "7490a6596d7ca0ba9851474b84acb64d6089de7f0bed6fa2f6ee11b485c30326",
+  "report_sha256": "cbc4a289ee0dc47894ecf48e86521c12007fa291434aecb533166a180c40c658",
+  "scope": "Accepted continuous early fixed-route solar and extractor construction, aggregate allocation and visible confirmation; not exact native anchor proof, generic planning, held-out layout, OS isolation, general autonomy, balance, audio/FPS or persistence.",
+  "next": "PT3A.4 integrate accepted early bootstrap with complete fixed-route material delivery"
+}
