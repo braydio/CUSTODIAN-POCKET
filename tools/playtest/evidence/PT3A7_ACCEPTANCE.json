@@ -1,0 +1,125 @@
+{
+  "milestone": "PT3A.7",
+  "disposition": "ACCEPTED_NATIVE_ADAPTIVE_EXTRACTOR_SETTLING_TWO_TIMINGS",
+  "execution_commit": "a473bf902b0f79d867fc72d53d1cb9d6468022bf",
+  "archive_sha256": "176d020c017c62a5abf2d7c0a18a5cba18a9c5777f59ae3039420d0515cdb6f2",
+  "archive_bytes": 1938578,
+  "entries": 330,
+  "indexed_payloads_verified": 329,
+  "tests": {
+    "passed": 180,
+    "seconds": 7.473,
+    "source": "archived owner transcript"
+  },
+  "fixture_sha256": "2a533eb41bf45cdcf3749fb69a555e8f521db9ccaf2a437fdb43d6a46f444d53",
+  "independent_review": {
+    "method": "Independent raw CSV, archive index, PNG decode and HUD crop hashes, parent prefix, decision log/markers, protocol and combined verdict reconstruction.",
+    "combined_sha256": "4c4f2e522d795d2935efff64db56cbedce3077a7442ec30b50fe45addbd83d75",
+    "combined_byte_identical": true,
+    "inputs": 3864,
+    "scalar_rows": 3868,
+    "tile_rows": 3868,
+    "pngs": 170,
+    "markers": 90,
+    "parent_prefix_frames": 888,
+    "within_timing_pair_exact": true,
+    "neutral_after_press": true,
+    "limits": "HUD inventory and power crop classification recomputed; site/cursor fields checked against logged visual guard, not independently reclassified; full visual/event verifier owner-reported. Native binaries excluded."
+  },
+  "lanes": [
+    {
+      "lane": "short-A",
+      "frames": 942,
+      "observations": 943,
+      "pngs": 44,
+      "markers": 24,
+      "confirmation_frames": [
+        930,
+        942
+      ],
+      "unconfirmed_frames": [
+        894,
+        906,
+        918
+      ],
+      "normal_exit": true,
+      "reaped": true
+    },
+    {
+      "lane": "short-B",
+      "frames": 942,
+      "observations": 943,
+      "pngs": 44,
+      "markers": 24,
+      "confirmation_frames": [
+        930,
+        942
+      ],
+      "unconfirmed_frames": [
+        894,
+        906,
+        918
+      ],
+      "normal_exit": true,
+      "reaped": true
+    },
+    {
+      "lane": "late-A",
+      "frames": 990,
+      "observations": 991,
+      "pngs": 41,
+      "markers": 21,
+      "confirmation_frames": [
+        978,
+        990
+      ],
+      "unconfirmed_frames": [],
+      "normal_exit": true,
+      "reaped": true
+    },
+    {
+      "lane": "late-B",
+      "frames": 990,
+      "observations": 991,
+      "pngs": 41,
+      "markers": 21,
+      "confirmation_frames": [
+        978,
+        990
+      ],
+      "unconfirmed_frames": [],
+      "normal_exit": true,
+      "reaped": true
+    }
+  ],
+  "outcome": {
+    "harvest_frame": 518,
+    "solar_debit_tick": [
+      585,
+      617
+    ],
+    "extractor_debit_tick": [
+      887,
+      919
+    ],
+    "inventory": [
+      3,
+      3
+    ],
+    "active_count": 2,
+    "power_gen": 4,
+    "power_used": 2,
+    "power_demand": 2,
+    "store": 0,
+    "solar_anchor": [
+      34,
+      94
+    ],
+    "extractor_anchor": [
+      32,
+      94
+    ]
+  },
+  "scope": "Two timing schedules, single known extractor site, exact accepted prefix, no repeated placement or subsequent production.",
+  "next": "PT3A.8: integrate accepted adaptive extractor boundaries into full guarded industry production."
+}
