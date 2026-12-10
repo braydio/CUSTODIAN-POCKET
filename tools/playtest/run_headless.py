@@ -9,6 +9,7 @@ import pt1
 from probe_runtime import capture
 from supervisor import supervise
 from flash_fixture import prepare_fixture, inspect_fixture
+import telemetry
 
 SOURCE_COMMIT="26b7884bc25a5933960f3cdcd98bac1ae14d42e2"
 
@@ -28,7 +29,7 @@ def disposition(process,report,frames,source_unchanged):
     return "COMPLETED"
 
 def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
-            wall=180.0, stall=10.0, cancel_after=None, flash=False, resume_from=None, suspend_after=None):
+            wall=180.0, stall=10.0, cancel_after=None, flash=False, resume_from=None, suspend_after=None, observe=False):
     runner=runner.resolve(strict=True)
     if not runner.is_file() or not os.access(runner,os.X_OK):
         raise ValueError("runner must be an executable built from headless/CMakeLists.txt")
@@ -38,6 +39,8 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
         raise ValueError("invalid wall/stall time limit")
     if suspend_after is not None and cancel_after is not None:
         raise ValueError("choose one fault diagnostic")
+    if observe and flash:
+        raise ValueError("PT1.3A telemetry pilot requires no-save mode")
     if resume_from is not None and not flash:
         raise ValueError("cold copy requires --flash-fixture")
     run=pt1.prepare(rom,validation,scenario,output)
@@ -50,6 +53,8 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
     if suspend_after is not None and not 1<=suspend_after<=min(budget,frames-1):
         raise ValueError("suspension threshold must precede replay completion and be within budget")
     fixture=prepare_fixture(run,manifest,resume_from) if flash else None
+    if observe:
+        telemetry.install(run,manifest)
     # Never use inherited home/config or graphical session. This is isolation,
     # not an OS security sandbox. Only use the trusted adapter built locally.
     dirs={k:run/".runtime"/v for k,v in {"HOME":"home","XDG_CONFIG_HOME":"config",
@@ -86,7 +91,13 @@ def execute(runner, rom, validation, scenario, output, boot=180, budget=None,
         flash_report=inspect_fixture(*fixture,process) if fixture is not None else None
         if flash_report is not None and termination=="COMPLETED" and not all(flash_report[k] for k in ("ready","valid_size","source_unchanged")):
             termination="FLASH_FIXTURE_INVALID"
+        observation=telemetry.inspect(run,manifest) if observe else None
+        if observation is not None:
+            (run/"telemetry-report.json").write_text(json.dumps(observation,indent=2)+"\n")
+            if termination=="COMPLETED" and observation["errors"]:
+                termination="TELEMETRY_INVALID"
         result={"status":"REPLAY_EVIDENCE_COMPLETE" if termination=="COMPLETED" else "INCOMPLETE_OR_FAILED",
+                "telemetry_status":None if observation is None else observation["status"],
                 "flash_fixture":flash_report,"persistence_acceptance":"NOT_ASSESSED",
                 "termination":termination,"source_rom_unchanged":source_unchanged,
                 "runner_sha256":fingerprint,"version":identity,
@@ -111,13 +122,14 @@ def main():
     p.add_argument("--flash-fixture",action="store_true",help="enable isolated 128 KiB flash fixture for exact RC34C.3")
     p.add_argument("--resume-from",type=Path,help="completed managed flash run directory, never a personal .sav")
     p.add_argument("--suspend-after-frames",type=int,help="diagnostic: SIGSTOP own runner at qualifying replay heartbeat; watchdog must terminate")
+    p.add_argument("--telemetry",action="store_true",help="read-only RC35E diagnostic checkpoint scalars")
     a=p.parse_args()
     try:
         r=execute(a.runner,a.rom,a.validation,a.scenario,a.output,
                   boot=a.boot_frames,budget=a.budget,wall=a.wall_seconds,
                   stall=a.stall_seconds,cancel_after=a.cancel_after_frames,
                   flash=a.flash_fixture,resume_from=a.resume_from,
-                  suspend_after=a.suspend_after_frames)
+                  suspend_after=a.suspend_after_frames,observe=a.telemetry)
     except (OSError,ValueError,KeyError) as exc:
         print("REFUSED: "+str(exc),file=sys.stderr);return 2
     print(json.dumps(r,indent=2))
