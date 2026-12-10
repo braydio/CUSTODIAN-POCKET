@@ -1,0 +1,77 @@
+{
+  "milestone": "PT2C.5",
+  "scope": "Fixed Storage placement objective and intentional native withheld-response diagnostic; no general site search or planner",
+  "module_blobs": {
+    "placement_hook": "a9ed22ecf88dfaaba6637a9cdc4fd56395599272",
+    "placement_policy": "abc617bc84d22c931cacddb19faefecc0c89be0e",
+    "placement_session": "f58e4af96b7a9f32f0471e0fc68bd8a393bcb138",
+    "test_placement_session": "eae19d668426a495a7f5f162ab1888a0375636db",
+    "verify_placement": "b60a4ae2deca46b26a357da82467534120812c18"
+  },
+  "tests": {
+    "passed": 10,
+    "seconds": 0.047,
+    "scope": "Actual isolated unittest execution on exact Git blob-matched new modules and accepted dependencies, minimal pt1 HERE/sha shim. Includes synthetic incomplete fault-evidence verdict checks. Full 135-test suite not run."
+  },
+  "fixture": {
+    "status": "PLACEMENT_FIXTURE_VALID",
+    "parent_sha256": "0a7802e7f6d107f0968c39a55b370fbca159bbe3dd9df64fa3109cfb4a74f971",
+    "stdout_sha256": "745c28b60a089ac3b5447f1a87cefa8d5a05ceaf9cc6dd1271dfe361a85f99b5",
+    "repeat_byte_identical": true,
+    "prior_persistent_prefix": "first 912 inputs/913 scalar observations/43 screenshot hashes exact against independently verified PT2C.4 A",
+    "native_executed": false,
+    "frames": 1068,
+    "observations": 1069,
+    "pngs": 49,
+    "action_windows": 48,
+    "decisions": [
+      816,
+      864,
+      912,
+      936,
+      960,
+      1068
+    ],
+    "commands": [
+      "RIGHT",
+      "SELECT",
+      "LEFT",
+      "LEFT",
+      "PLACE",
+      "STOP"
+    ],
+    "cursor_screen_pixels": [
+      [
+        106,
+        56
+      ],
+      [
+        98,
+        56
+      ],
+      [
+        90,
+        56
+      ],
+      [
+        90,
+        56
+      ]
+    ],
+    "debit_frame": 964,
+    "first_later_tick_frame": 997,
+    "settled": {
+      "mode": 2,
+      "scrap": 0,
+      "stone": 1,
+      "active_count": 3,
+      "store": 1,
+      "power_gen": 4,
+      "power_used": 2,
+      "power_demand": 2
+    }
+  },
+  "lua_mock": "Actual generated dense Lua in Lua 5.4 with mock emulator callbacks and archived PNGs, real local FIFO and Python controller. 1068 mock replay frames, 1069 aligned scalar labels, 49 screenshots, exact relabeled reference inputs and decision log, STOP and neutral keys; scalar values simulated as zero, no native semantic verdict.",
+  "fault": "Unit-level fault evaluator tests exact stopped prefix and refusal of later progress/input; production native withheld-first trial not run. Unchanged supervisor/runner, private disposable child; last heartbeat 810 or 816 depending on blocked callback interruption; require STALL_TIMEOUT, SIGTERM, nonzero return, reaped and exact raw prefix; cleanup marker may be absent on forced termination. No assertion of graceful cleanup for killed child.",
+  "limits": "Route-specific visible signature inventory (3/3 and 0/1 only), fixed rectangle and prompt, known two-step left route, no neutral retry or automatic general site search. Each action conditional on current visual features and history; Lua enforces permitted order. Post-run diagnostic oracle uses first subsequent simulation tick after debit. No per-cell telemetry beyond prior accepted reference matching, adversarial policy isolation or general autonomy. Production launcher, full suite and both native successes plus fault test pending."
+}
