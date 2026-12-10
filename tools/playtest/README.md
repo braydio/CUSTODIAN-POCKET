@@ -1,6 +1,6 @@
 # CUSTODIAN Playtest Lab — PT1
 
-**[Canonical testing roadmap](ROADMAP.md) · [Current iteration PT1.1A — recovered control and runtime probe](ITERATION_PT1_1A.md) · [Original PT1.1 repeatability instructions](ITERATION_PT1_1.md)**
+**[Canonical testing roadmap](ROADMAP.md) · [Current iteration PT1.1B — relative-frame repeatability](ITERATION_PT1_1B.md) · [PT1.1A runtime probe](ITERATION_PT1_1A.md) · [Original PT1.1 repeatability instructions](ITERATION_PT1_1.md)**
 
 
 Canonical testing workstream: branch `playtesting` of braydio/CUSTODIAN-POCKET. PT1 is an independent development tool, not a gameplay change. No main merge, game source edit, shared CI requirement, deployment or release designation is implied. Gameplay and art development proceed independently. Use a separate Git worktree or clone. Future merges/rebases are reviewable; do not overwrite the gameplay branch. Prefer the repository's dispatcher if one exists; no root AGENTS.md or playtesting branch was found at bootstrap.
