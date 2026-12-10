@@ -96,8 +96,11 @@ def evaluate(rows,scalar,steps):
     require(scalar[end]["power_gen"]==4 and scalar[end]["power_used"]==2 and scalar[end]["power_demand"]==2 and scalar[end]["active_count"]==5,"final aggregate state")
     require(rows[end]["extractor_power"]==2,"extractor power state")
     require(all(s["mask"]==0 for s in steps if s["label"]=="observe_transfer"),"transfer wait is not idle")
-    require(rows[end]["storage_machine_in"]>=rows[bounds["observe_transfer"][0]]["storage_machine_in"],"storage decreased during idle")
-    payload={t:[r["relative_frame"] for r in rows if r[t+"_belt_item"]%4==1 and r[t+"_building"] in (25,26)] for t in ("west","south")}
+    wait=bounds["observe_transfer"][0]
+    require(rows[end]["storage_machine_in"]>rows[wait]["storage_machine_in"],"no additional delivery during idle")
+    require(all((c["scrap"],c["stone"],c["mode"])==(2,1,1) for c in scalar[wait:end+1]),"carried inventory/mode changed during idle")
+    require(all(0<=a["storage_machine_in"]<=b["storage_machine_in"]<=20 for a,b in zip(rows[wait:end],rows[wait+1:end+1])),"storage stock decreased or exceeded capacity during idle")
+    payload={t:[r["relative_frame"] for r in rows if r[t+"_belt_item"]==1 and r[t+"_building"] in (25,26)] for t in ("west","south")}
     require(all(payload.values()),"missing observed raw cargo on a route belt")
     return {"status":"TRANSFER_SEMANTICS_VALID","stages":stages,
             "storage_raw_final":rows[end]["storage_machine_in"],"storage_raw_at_wait_start":rows[bounds["observe_transfer"][0]]["storage_machine_in"],
