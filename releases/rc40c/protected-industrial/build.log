@@ -1,0 +1,42 @@
+protected setup start tick=13650 day=2 clock=5550 pos=31,96 resources=3/1/0/0 tech=2 fragments=2 raids=2 kills=1 health=100 power=0/0 energy=0
+FUND 62,67 selection=21 costs 4/2/2/1
+BUILT 62,67 type=37 hp=8 clock=547 inv=10/2/0/0
+FUND 60,65 selection=2 costs 4/2/0/0
+BUILT 60,65 type=11 hp=6 clock=560 inv=6/0/0/0
+FUND 63,65 selection=2 costs 4/2/0/0
+BUILT 63,65 type=11 hp=6 clock=850 inv=2/1/0/0
+FUND 62,66 selection=22 costs 3/2/2/1
+BUILT 62,66 type=38 hp=6 clock=1612 inv=9/2/0/0
+FUND 65,70 selection=21 costs 4/2/2/1
+BUILT 65,70 type=37 hp=8 clock=2068 inv=6/0/0/0
+FUND 66,70 selection=2 costs 4/2/0/0
+BUILT 66,70 type=11 hp=6 clock=2351 inv=2/1/0/0
+FUND 66,72 selection=2 costs 4/2/0/0
+BUILT 66,72 type=11 hp=6 clock=2643 inv=4/2/0/0
+FUND 65,71 selection=22 costs 3/2/2/1
+BUILT 65,71 type=38 hp=6 clock=3309 inv=0/0/1/0
+FUND 66,75 selection=37 costs 8/5/6/2
+BUILT 66,75 type=53 hp=14 clock=1193 inv=5/1/0/0
+FUND 62,70 selection=34 costs 6/3/5/3
+BUILT 62,70 type=50 hp=12 clock=3058 inv=1/1/0/0
+FUND 61,74 selection=8 costs 1/0/0/0
+BUILT 61,74 type=24 hp=0 clock=3074 inv=0/1/0/0
+FUND 62,74 selection=9 costs 1/0/0/0
+BUILT 62,74 type=25 hp=0 clock=3092 inv=2/1/0/0
+FUND 62,75 selection=8 costs 1/0/0/0
+BUILT 62,75 type=24 hp=0 clock=3108 inv=1/1/0/0
+FUND 63,75 selection=11 costs 6/3/0/0
+BUILT 63,75 type=27 hp=8 clock=3607 inv=0/1/0/0
+FUND 61,76 selection=2 costs 4/2/0/0
+BUILT 61,76 type=11 hp=6 clock=3918 inv=1/2/0/0
+FUND 63,77 selection=2 costs 4/2/0/0
+BUILT 63,77 type=11 hp=6 clock=3967 inv=0/0/0/0
+FUND 65,75 selection=8 costs 1/0/0/0
+BUILT 65,75 type=24 hp=0 clock=4213 inv=3/0/0/0
+BEFORE STOCK ex=8 old_fab=8 electronics=2 workshop=12 solar=6/6
+MAINTENANCE tick=28560 stock=3->2 keys=0 repaired=60,68 HP=2->4
+MAINTENANCE tick=28590 stock=5->4 keys=16 repaired=60,68 HP=4->6
+MAINTENANCE tick=28620 stock=4->3 keys=16 repaired=60,68 HP=6->8
+MAINTENANCE setup consumed=3 remaining=20 old_fab=8 electronics=8
+protected checkpoint tick=30100 day=4 clock=5800 pos=31,96 resources=2/0/0/0 tech=2 fragments=2 raids=3 kills=2 health=100 power=6/0 energy=11994
+PROTECTED saved stock=20 batteries=2 energy=11994 raids=3

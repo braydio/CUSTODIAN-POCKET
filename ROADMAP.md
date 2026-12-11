@@ -35,6 +35,9 @@ Last recorded predecessor: RC35F.1 — The Operator's Quest Book (2026-12-10). E
 
 **Residual runtime closure (2026-12-11):** [RC40C residual evidence](releases/rc40c/residual-closure/README.md). CE2B Bastion structural timing and RC19 stocked-camp retaliation focused probes pass current RC33E/RC34D contracts; original suite failures retained. Natural military campaign retains sector 10 across three additional cycles, influence 140 to 200, but electronics and extractor disabled, no sustained industrial output; Charter remains unearned. Next: protected natural home industrial chain, automated replenishment and maintenance, third region and Charter progression. Fixed RC40C, no new runtime correction. Native and binary publication blockers unchanged.
 
+
+**Protected Industrial Sovereignty (2026-12-11):** [RC40C host evidence](releases/rc40c/protected-industrial/README.md). Natural paid construction and cold reload; 65 metal produced across 24,300 idle ticks, no turret outages, sector 10 influence 200, and three scrap consumed by autonomous workshop restoring electronics factory during setup. Zero new raids in continuation, finite output storage saturated; contested endurance and Charter remain open. Fresh extraction reproduced checkpoints and final transcripts. Next: contested endurance, output consumption/storage, verified regional supply and third-region expansion. Baseline fixed; no new runtime correction. Original regression inventory and native/binary upload blockers unchanged.
+
 ## Vision and working rules
 
 A native GBA ancient-industrial frontier civilization simulator: the Operator physically explores, fights, builds, maintains and commands an interconnected regional economy. Industry, logistics, power, territorial warfare and exploration must have meaningful consequences. Avoid cosmetic-only systems, central-screen routine alerts and unbounded world-sized simulation allocations.

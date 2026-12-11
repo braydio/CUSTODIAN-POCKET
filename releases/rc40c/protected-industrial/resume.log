@@ -1,0 +1,22 @@
+POLICY night_reserve=1 solar=10 capacity=21600 rates=4/4
+INTEL sector=0 target=65535 age=0 defense=0 failed=0 reserves=0
+INTEL sector=1 target=65535 age=0 defense=0 failed=0 reserves=0
+INTEL sector=2 target=65535 age=0 defense=0 failed=0 reserves=0
+INTEL sector=3 target=65535 age=0 defense=0 failed=0 reserves=0
+INTEL sector=4 target=65535 age=0 defense=0 failed=0 reserves=0
+INTEL sector=5 target=65535 age=0 defense=0 failed=0 reserves=18
+INTEL sector=6 target=65535 age=0 defense=0 failed=0 reserves=18
+INTEL sector=7 target=65535 age=0 defense=0 failed=0 reserves=18
+INTEL sector=8 target=65535 age=0 defense=0 failed=0 reserves=0
+INTEL sector=9 target=65535 age=0 defense=0 failed=0 reserves=0
+INTEL sector=10 target=65535 age=0 defense=0 failed=0 reserves=0
+INTEL sector=11 target=65535 age=0 defense=0 failed=0 reserves=0
+INTEL sector=12 target=65535 age=0 defense=0 failed=0 reserves=0
+INTEL sector=13 target=65535 age=0 defense=0 failed=0 reserves=0
+INTEL sector=14 target=65535 age=0 defense=0 failed=0 reserves=0
+INTEL sector=15 target=65535 age=0 defense=0 failed=0 reserves=0
+PROTECTED checkpoint metal=0 ws_stock=20 energy=11994 turret_hp=8/8 ex=8 fab=8 industry=0 owner=2 influence=200
+PROTECTED cycle=1 metal=15 delta=15 production=15 feed=33 repair_scrap=0 workshop_stock=20 turret_offline=0/0 hp_ex=8 hp_fab=8 hp_ws=12 hp_turret=8/8 energy=11994 min_charge=3150 raids=3 territory=2 influence=200 result=1
+PROTECTED cycle=2 metal=42 delta=27 production=27 feed=54 repair_scrap=0 workshop_stock=20 turret_offline=0/0 hp_ex=8 hp_fab=8 hp_ws=12 hp_turret=8/8 energy=11994 min_charge=3150 raids=3 territory=2 influence=200 result=1
+PROTECTED cycle=3 metal=65 delta=23 production=23 feed=51 repair_scrap=0 workshop_stock=20 turret_offline=0/0 hp_ex=8 hp_fab=8 hp_ws=12 hp_turret=8/8 energy=11994 min_charge=3150 raids=3 territory=2 influence=200 result=1
+PROTECTED final pass=1 repairs=0 additional_raids=0 hp=100 ticks=24300 warehouse_metal=60 fab_buffer=4 belt=2

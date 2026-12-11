@@ -1,0 +1,76 @@
+{
+  "baseline": "RC40C",
+  "rom_sha256": "9bc33dbc19c1f8f4b46afe22fcc9c8dbec8a164a29720672fce596a41fc82855",
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "runtime_modified": false,
+  "natural_construction": {
+    "turrets": 2,
+    "additional_solar": 6,
+    "batteries": 2,
+    "workshop": 1,
+    "metal_fabricator": 1,
+    "regional_warehouse": 1,
+    "belts": 4,
+    "night_reserve": true
+  },
+  "maintenance": {
+    "phase": "setup",
+    "electronics_hp": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "stock_scrap_consumed": 3
+  },
+  "independent_continuation": {
+    "ticks": 24300,
+    "metal_delta": [
+      15,
+      27,
+      23
+    ],
+    "observed_positive_net_raw_input": [
+      33,
+      54,
+      51
+    ],
+    "warehouse_metal": 60,
+    "fabricator_buffer": 4,
+    "metal_on_belt": 1,
+    "turret_offline_ticks": [
+      0,
+      0
+    ],
+    "battery_capacity_watt_ticks": 21600,
+    "min_combined_charge": 3150,
+    "workshop_stock": 20,
+    "repair_scrap_consumed": 0,
+    "additional_raids": 0,
+    "sector": 10,
+    "influence": 200,
+    "owner": 2,
+    "player_hp": 100
+  },
+  "fresh_extraction_replay": {
+    "combined_invocation": "outer deadline during second compile",
+    "separate_compile_exit": 0,
+    "separate_build_exit": 0,
+    "separate_resume_exit": 0,
+    "checkpoints_and_transcripts_exact": true
+  },
+  "earned_save_sha256": "71f4cb1e49c375b810a375c42acef8f84aeef43bde684b52d9f9e3e7bdef59b7",
+  "protected_save_sha256": "9f11bca6b1853e817a59b91a3d6df9ca63edbe80b57fc17b3364983c690b5d98",
+  "evidence_archive_sha256": "3aae319f244f99976eeb502dafb5b19b429f0ecb766498f9d1f440551a1d9638",
+  "probe_sha256": "b41d3297338cc89dd9ccf6f6f82c8a337a05c3593f0d872b7b47d937489d9820",
+  "full_evidence_archive_published_to_github": false,
+  "raw_regression_inventory": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "dependency_blocked": 2
+  },
+  "native_executed": false,
+  "full_acceptance": false,
+  "github_release_assets_published": false
+}

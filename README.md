@@ -2,6 +2,8 @@
 
 ## Development handoff
 
+- **[RC40C Protected Industrial Sovereignty](releases/rc40c/protected-industrial/README.md)** — 65 naturally produced metal over three idle cycles, both turrets continuously powered, paid autonomous maintenance, friendly territory retained; no new raids in continuation. Fixed cartridge.
+
 - **[RC40C qualification closure](releases/rc40c/qualification-closure/README.md)** — fixed cartridge; naturally earned Vanguard and friendly territory, independent cold restore, 24,300 further ticks and three additional raids; regression execution backlog closed, acceptance still open.
 
 - **[RC40C — Native Qualification and Campaign Completion (latest delivered host candidate)](releases/rc40c/RELEASE.md)** — natural electronics manufacture after paid industrial recovery, all remaining inherited suites attempted, exact clean rebuild; native and full regression acceptance open.
