@@ -51,6 +51,9 @@ RC40C qualification closure changes tests/evidence only; runtime and artwork con
 
 RC40C protected industrial qualification reuses existing structures and visual assets; no new art contract or approval.
 
+
+RC40C contested electrical qualification uses existing runtime assets and contracts; no new art requests or visual approvals.
+
 ## Active asset requests
 
 | ID | Asset | Introduced | Runtime footprint | Priority | Status | Specification / handoff |

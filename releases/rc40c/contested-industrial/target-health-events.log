@@ -1,0 +1,8 @@
+TRACE tick=53765 active=1 mobilize=0 withdraw=0 phase=1 target=9535 turret_hp=8->7 fab_hp=8->8 stock1=17->17 stock2=20->20
+TRACE tick=53771 active=1 mobilize=0 withdraw=0 phase=1 target=9535 turret_hp=7->6 fab_hp=8->8 stock1=17->17 stock2=20->20
+TRACE tick=53773 active=1 mobilize=0 withdraw=0 phase=1 target=9535 turret_hp=6->5 fab_hp=8->8 stock1=17->17 stock2=20->20
+TRACE tick=53814 active=1 mobilize=0 withdraw=0 phase=1 target=9535 turret_hp=5->4 fab_hp=8->8 stock1=17->17 stock2=20->20
+TRACE tick=53820 active=1 mobilize=0 withdraw=0 phase=1 target=9535 turret_hp=4->3 fab_hp=8->8 stock1=17->17 stock2=20->20
+TRACE tick=53822 active=1 mobilize=0 withdraw=0 phase=1 target=9535 turret_hp=3->2 fab_hp=8->8 stock1=17->17 stock2=20->20
+TRACE tick=53863 active=1 mobilize=0 withdraw=0 phase=1 target=9535 turret_hp=2->1 fab_hp=8->8 stock1=17->17 stock2=20->20
+TRACE tick=53871 active=1 mobilize=0 withdraw=0 phase=1 target=9535 turret_hp=1->0 fab_hp=8->8 stock1=17->17 stock2=20->20

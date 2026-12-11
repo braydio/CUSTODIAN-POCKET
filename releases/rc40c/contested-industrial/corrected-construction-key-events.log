@@ -1,0 +1,7 @@
+FUND 62,79 selection=22 costs 3/2/2/1
+BUILT 62,79 type=38 hp=6 clock=3054 inv=17/0/0/0
+FUND 67,77 selection=2 costs 4/2/0/0
+BUILT 67,77 type=11 hp=6 clock=3374 inv=13/1/0/0
+CORRECTION grid=9535 solar=16 demand=9 night=6 capacity=21600 rate=8 energy=10813 deficit=0
+CORRECTION precharge=17001 clock=2170 phase=0
+CORRECTION checkpoint tick=50770 day=7 clock=2170 pos=31,96 resources=13/1/0/0 tech=2 fragments=2 raids=3 kills=2 health=100 power=25/48 energy=36485

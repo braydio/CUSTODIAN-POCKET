@@ -1,0 +1,120 @@
+{
+  "baseline": "RC40C",
+  "rom_sha256": "9bc33dbc19c1f8f4b46afe22fcc9c8dbec8a164a29720672fce596a41fc82855",
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "runtime_modified": false,
+  "host_only": true,
+  "controlled_intelligence": true,
+  "direct_spawn": false,
+  "diagnostics": {
+    "node_snapshot_rows": 683,
+    "grid_snapshot_rows": 169,
+    "initial_grids": 7,
+    "southern": {
+      "id": 9535,
+      "solar": 8,
+      "fixed_demand": 9,
+      "night_load": 6,
+      "battery_capacity": 0,
+      "discharge_rate": 0
+    },
+    "stranded": {
+      "id": 9540,
+      "solar": 4,
+      "battery_capacity": 10800,
+      "discharge_rate": 4
+    },
+    "workshop_services_night_available": false
+  },
+  "correction": {
+    "first_attempt_exit": 134,
+    "first_failure": "new solar at (66,77) blocked warehouse access before battery funding",
+    "second_compile_exit": 0,
+    "second_build_exit": 0,
+    "paid_builds": [
+      {
+        "kind": "battery",
+        "xy": [
+          62,
+          79
+        ],
+        "raw": 3,
+        "stone": 2,
+        "metal": 2,
+        "electronics": 1
+      },
+      {
+        "kind": "solar",
+        "xy": [
+          67,
+          77
+        ],
+        "raw": 4,
+        "stone": 2,
+        "metal": 0,
+        "electronics": 0
+      }
+    ],
+    "grid": 9535,
+    "day_generation": 16,
+    "day_demand": 9,
+    "night_demand": 6,
+    "capacity": 21600,
+    "rate": 8,
+    "charge_at_launch": 17994
+  },
+  "replay": {
+    "exit": 0,
+    "exit_assertion": "raid launched, not complete acceptance",
+    "ticks": 24300,
+    "launch_tick": 53550,
+    "origin_sector": 5,
+    "target_xy": [
+      63,
+      74
+    ],
+    "attackers": 5,
+    "raid_active_ticks": 600,
+    "real_turret_damage_events": 7,
+    "damage_points": 7,
+    "target_final_hp": 0,
+    "fabricator_final_hp": 8,
+    "all_operational_turrets_powered_at_sampled_firing_checks": true,
+    "repair_events": 0,
+    "metal_delta": [
+      27,
+      24,
+      0
+    ],
+    "new_metal_total": 51,
+    "sector10_owner": 2,
+    "player_hp": 100,
+    "full_contested_pass": false
+  },
+  "fixtures": {
+    "earned_military": "71f4cb1e49c375b810a375c42acef8f84aeef43bde684b52d9f9e3e7bdef59b7",
+    "original_protected": "9f11bca6b1853e817a59b91a3d6df9ca63edbe80b57fc17b3364983c690b5d98",
+    "expanded_protected": "bba591b22e18e66aba0e206939aa5789c5c0ea8604c5633a0f8c5ee70cfd40f6",
+    "corrected_protected": "89766bfd1614aebadb80a669d3968a8e0a9d59cdcdfebed2d139a510caa2a37d"
+  },
+  "evidence": {
+    "drive_file_id": "1C37hKFabdAsCdDUXsqkCI_ab38TgjCcc",
+    "url": "https://drive.google.com/file/d/1C37hKFabdAsCdDUXsqkCI_ab38TgjCcc/view",
+    "sha256": "42c5f6833333d822c255662d198563252bc024c4be0703fcda38e6ed8ea11bfa",
+    "bytes": 43192,
+    "files": 41,
+    "drive_hash_verified": true,
+    "independent_retrieval_byte_identical": true,
+    "private": true,
+    "full_archive_in_git": false
+  },
+  "regression_inventory": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "dependency_blocked": 2
+  },
+  "native_executed": false,
+  "github_binary_release_published": false,
+  "personal_save_used": false
+}

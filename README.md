@@ -2,6 +2,8 @@
 
 ## Development handoff
 
+- **[RC40C contested electrical qualification](releases/rc40c/contested-industrial/README.md)** — repaired disconnected grid through paid battery/solar construction; five scheduled attackers, seven actual defensive damage points, targeted turret disabled, no repair, 51 additional metal; full contested acceptance remains open. Complete executable evidence in verified private Drive archive.
+
 - **[RC40C Protected Industrial Sovereignty](releases/rc40c/protected-industrial/README.md)** — 65 naturally produced metal over three idle cycles, both turrets continuously powered, paid autonomous maintenance, friendly territory retained; no new raids in continuation. Fixed cartridge.
 
 - **[RC40C qualification closure](releases/rc40c/qualification-closure/README.md)** — fixed cartridge; naturally earned Vanguard and friendly territory, independent cold restore, 24,300 further ticks and three additional raids; regression execution backlog closed, acceptance still open.

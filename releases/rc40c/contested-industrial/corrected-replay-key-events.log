@@ -1,0 +1,15 @@
+LAUNCH tick=53550 target=9535 size=5 origin=5
+TURRET tick=53712 cell=9535 enemy=7 raid=1 hp=4->3
+TURRET tick=53736 cell=9535 enemy=6 raid=1 hp=4->3
+TURRET tick=53760 cell=9535 enemy=4 raid=1 hp=4->3
+TURRET tick=53784 cell=9535 enemy=4 raid=1 hp=3->2
+TURRET tick=53808 cell=9535 enemy=4 raid=1 hp=2->1
+TURRET tick=53832 cell=9535 enemy=5 raid=1 hp=4->3
+TURRET tick=53856 cell=9535 enemy=5 raid=1 hp=3->2
+ALL_TURRETS southern_offline=5000 target_min_hp=0 target_final_hp=0
+cycle=1 raids=1 spawned=5 active_ticks=600 damage=0 repairs=0 offline=0 production=27 metal_delta=27 hp=8 ex=8 turrets=8/8 sector10=2 player=100
+ALL_TURRETS southern_offline=8100 target_min_hp=0 target_final_hp=0
+cycle=2 raids=1 spawned=0 active_ticks=0 damage=0 repairs=0 offline=0 production=24 metal_delta=24 hp=8 ex=8 turrets=8/8 sector10=2 player=100
+ALL_TURRETS southern_offline=8100 target_min_hp=0 target_final_hp=0
+cycle=3 raids=1 spawned=0 active_ticks=0 damage=0 repairs=0 offline=0 production=0 metal_delta=0 hp=8 ex=8 turrets=8/8 sector10=2 player=100
+final raids=1
