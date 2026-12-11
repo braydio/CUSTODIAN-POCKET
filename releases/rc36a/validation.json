@@ -1,0 +1,50 @@
+{
+  "candidate": "RC36A",
+  "parent": "RC35F.1",
+  "save_version": 42,
+  "rom_bytes": 16777216,
+  "rom_sha256": "f039ad0c8a9a569968590b20ddb6c40a6f0acea87664fd48b177b90c744031c5",
+  "source_bytes": 45752595,
+  "source_sha256": "73683825d8d14405462087800e19240eb9c99c108de4788ca87b6c675d182a8d",
+  "source_zip_entries": 1427,
+  "parent_rom_sha256": "6f46d13e4fd420237531d804fe810126880e3fc7a75d5e8d3f8a87044a9a1027",
+  "parent_source_sha256": "e189f711f9dadd73478f35530b75426657d3f27196cb4d260f7165e414b7b400",
+  "runtime_delta_sha256": "542af1235673c650cbb6c0a0572051f76ba7108e2122f2401b03be7d4cd53f11",
+  "runtime_delta_git_blob": "5195f80a70c6bc551f3447b0635f8821a568103e",
+  "ewram_bytes": 250676,
+  "iwram_code_bytes": 21624,
+  "iwram_bss_bytes": 2344,
+  "passed": [
+    "parent byte-identical packed rebuild",
+    "RC36A ARM packed build",
+    "RC36A byte-identical clean archive rebuild",
+    "ZIP CRC (1427 entries)",
+    "Fracture/header",
+    "RC36A host economy, civic navigation, synthetic v41 migration and v42 roundtrip",
+    "original RC35F.1 serializer pinned/unpinned v41 fixtures -> v42",
+    "RC35F.1 quest suite",
+    "RC35F standing orders and routes",
+    "RC35E after version assertion refresh",
+    "RC34C",
+    "RC34B"
+  ],
+  "baseline_failures": [
+    {
+      "test": "test_regional.py",
+      "assertion": "menu_choice==8"
+    },
+    {
+      "test": "test_persistence.py",
+      "assertion": "mode==2&&snapshot(&len2)==hash&&len2==len"
+    }
+  ],
+  "pending": [
+    "native mGBA-Qt launch/input/audio",
+    "actual player campaign save migration",
+    "full inherited regression",
+    "natural settlement campaign balance",
+    "binary asset publication"
+  ],
+  "native_executed": false,
+  "binaries_uploaded": false
+}
