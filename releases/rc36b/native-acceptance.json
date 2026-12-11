@@ -1,0 +1,18 @@
+{
+  "candidate": "RC36B",
+  "release": "https://github.com/braydio/CUSTODIAN-POCKET/releases/tag/v1.0.0-rc36b",
+  "rom_sha256": "8379c59d3b621cff8b823c0a5a9d25e4a1f0ad01a410485c15c0d3484c840a01",
+  "emulator": "mGBA-Qt 0.10.5",
+  "fixture": "rc28/fixtures/disposable-v42-pinned.sav",
+  "fixture_sha256_before": "79d53428c16834a8667ea6b35f896dfb25bc646e83af21fc2c82385aae396c65",
+  "fixture_sha256_after": "79d53428c16834a8667ea6b35f896dfb25bc646e83af21fc2c82385aae396c65",
+  "persistent_save_touched": false,
+  "rom_launch": "pass: mGBA opened the ROM at 60 FPS",
+  "save_file_opened_by_emulator": true,
+  "continue_campaign": "blocked: title screen displayed Flash unavailable; Continue did not load the campaign",
+  "cold_save_reload": "not run: campaign could not be loaded",
+  "isolated_flash1m_override_attempted": true,
+  "result": "incomplete",
+  "emulator_closed": true,
+  "capture": "native-launch.png"
+}
