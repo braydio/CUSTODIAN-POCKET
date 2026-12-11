@@ -1,0 +1,5 @@
+# RC39C — Sustained campaign acceptance candidate
+
+Host-built full ROM and corrected source delivered in conversation; exact packed clean rebuild passed. Save v46. ROM 16777216 bytes; header revision 54. See SHA256SUMS. Corrected final ZIP restores exact archived v44 fixture and historical preview; test_rc21 writes generated outputs into disposable directory. Original uncorrected archive superseded.
+
+Power View warns of whole-cycle fixed-load generation deficit. Three-cycle host fixtures: undersized defense grid lost 900 turret-ticks; adequately powered grids lost none. Three scripted raid waves defeated without Operator combat input; protected concurrent missions reached targets; hazardous deployment lost scout. Industrial disruption/recovery and six archived migrations with independent host process reload and corrupt newest fallback passed. Finite factory buffers do not demonstrate indefinite throughput. Native execution and full regression/ natural campaign acceptance remain pending. No personal saves accessed. GitHub binary assets not published.

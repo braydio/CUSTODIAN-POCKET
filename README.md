@@ -2,7 +2,10 @@
 
 ## Development handoff
 
-- **[RC39B — Performance and Compatibility (latest delivered host candidate)](releases/rc39b/RELEASE.md)** — differential power optimizations, full ROM/source and exact rebuild; native timing and acceptance pending.
+- **[RC39D — Industrial Endurance and Operational Recovery (latest delivered host candidate)](releases/rc39d/RELEASE.md)** — paid operational recovery, three-cycle industrial throughput, actual scheduler fixture; exact full ROM/source rebuild. Native and GitHub binary publication pending.
+- [RC39C — Sustained Campaign Acceptance](releases/rc39c/RELEASE.md) — corrected archive, scripted campaign and six historical migrations.
+
+- **[RC39B — Performance and Compatibility](releases/rc39b/RELEASE.md)** — differential power optimizations, full ROM/source and exact rebuild; native timing and acceptance pending.
 - [RC39A — Campaign Consolidation](releases/rc39a/RELEASE.md) — current-route delivery proof, all-defense-grid readiness and v46 migration.
 
 - **[RC38E — Ascendancy Campaign](releases/rc38e/RELEASE.md)** — optional earned Charter, v45 migration and exact clean rebuild; full ROM/source delivered in chat; native acceptance and GitHub binary publication outstanding.

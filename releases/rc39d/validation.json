@@ -1,0 +1,62 @@
+{
+  "candidate": "RC39D",
+  "parent_rom_sha256": "aed5ddffe160c5d84464782ae78138c331c7fa73e2ebd5f54ae04d8f462d1037",
+  "parent_source_sha256": "0b19d3f62e46075ba2f4d521fed9abc5ca732d13438baeec5d01a89c9db7a4bd",
+  "rom_sha256": "354dc04c920f99d92505a500bf60e63454628a944a4ad865a678308c195bf314",
+  "source_sha256": "fa22e7a7fba18d2834555d2f162bd9101fbdce14f96cca83be8614d1661b5b24",
+  "rom_bytes": 16777216,
+  "source_bytes": 47106431,
+  "source_entries": 1476,
+  "save_version": 46,
+  "header_revision": 55,
+  "game_code": "CUDO",
+  "ewram_bytes": 250676,
+  "iwram_code_bytes": 21808,
+  "iwram_bss_bytes": 2356,
+  "iwram_safe_limit": 24576,
+  "zip_crc": true,
+  "clean_archive_rebuild_exact": true,
+  "historical_fixtures_unchanged": true,
+  "tests": [
+    "test_rc39d.py",
+    "test_rc39a.py",
+    "test_rc39b.py",
+    "test_rc39c.py",
+    "test_fracture.py"
+  ],
+  "industrial_delivery_cumulative": [
+    {
+      "cycle": 1,
+      "raw": 52,
+      "metal": 24
+    },
+    {
+      "cycle": 2,
+      "raw": 106,
+      "metal": 51
+    },
+    {
+      "cycle": 3,
+      "raw": 160,
+      "metal": 60
+    }
+  ],
+  "scheduler_seeded": {
+    "deployed": 2,
+    "reserve_before": 8,
+    "reserve_after": 6,
+    "duplicate_launch": false
+  },
+  "toolchain": {
+    "clang": "Swift LLVM 17.0.0 10999b6d034fe318f3d56c83bddb6572593a8bb0",
+    "clang_sha256": "aa7389d9766be7e61df76cf094ac4f1861fd067e12908d1e9fd5cd7eb2a078f4",
+    "lld_sha256": "5a87fb0aa6b15f972f76a51419ac5d1de8c7807e1a0fdd8dfba900f7d61bbbdd",
+    "objcopy_sha256": "a4577d2c3a86f4082010c2d49989dec25738c95d06d9beace1de382bfce45b2c",
+    "python": "3.13.5",
+    "pillow": "12.3.0"
+  },
+  "native_executed": false,
+  "full_acceptance": false,
+  "github_binary_publication": false,
+  "personal_save_used": false
+}
