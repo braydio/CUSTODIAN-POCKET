@@ -1,0 +1,7 @@
+Bastion armor, weight and heavy interruption passed
+raid windup=36
+raid impact at tick 36 damage=2
+Bastion double structural damage passed
+Bastion slow telegraph and exposed recovery passed
+stocked origin: raid=1 target=5 origin=0 count=3 reserves=5 stock=2
+Counteroffensive prefers a known reclaimed target, uses other sector reserves; no unknown-target attack

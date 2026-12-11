@@ -1,0 +1,109 @@
+{
+  "baseline": "RC40C",
+  "rom_sha256": "9bc33dbc19c1f8f4b46afe22fcc9c8dbec8a164a29720672fce596a41fc82855",
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "runtime_modified": false,
+  "bastion": {
+    "pass": true,
+    "player_windup": 14,
+    "raid_structure_windup": 36,
+    "damage_before_36": 0,
+    "damage_at_36": 2,
+    "documented_contract": "RC33E"
+  },
+  "retaliation": {
+    "pass": true,
+    "documented_contract": "RC34D",
+    "no_camp_rejected": true,
+    "empty_camp_rejected": true,
+    "reserves_before": 8,
+    "reserves_after": 5,
+    "stock_before": 3,
+    "stock_after": 2,
+    "attackers": 3,
+    "duplicate_charge": false,
+    "initial_probe_failed_due_to_ordinary_fallback": true
+  },
+  "natural_endurance": {
+    "ticks": 24300,
+    "raids_before": 2,
+    "raids_after": 5,
+    "player_hp": 100,
+    "sector": 10,
+    "influence": [
+      140,
+      200,
+      200,
+      200
+    ],
+    "owner": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "vanguard_hp": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "vanguard_charge": [
+      1127,
+      1127,
+      1127,
+      1127
+    ],
+    "extractor_hp": [
+      8,
+      8,
+      0,
+      0
+    ],
+    "metal_hp": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "electronics_hp": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "raw_stock": [
+      20,
+      20,
+      20,
+      20
+    ],
+    "metal_output": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "unattended_industry_pass": false,
+    "territorial_retention_pass": true,
+    "charter": {
+      "held": 2,
+      "industry": 0,
+      "night_ready": 0,
+      "links": 0,
+      "home_ready": 0,
+      "missions": 1,
+      "warden": 0,
+      "earned": false
+    }
+  },
+  "evidence_archive_sha256": "aebdfbac57ac413d08424466138ae5d08f89a219141f880a9beed40a3a638d12",
+  "probe_sha256": {
+    "bastion": "04873cbe0292f2d51f0f9207c1e8091c16e7d43f9128f6dbf10193235ce3ef37",
+    "counter": "3833678211ad5ee9171c0734236d0bc020b734dac737d0dd2ddbcee3f52a46c2",
+    "endurance": "2fb2ef0bce1416d50dad7483672606e456ec390cd0a08106c578006687ecb0e3"
+  },
+  "native_executed": false,
+  "full_acceptance": false,
+  "github_binary_publication": false
+}

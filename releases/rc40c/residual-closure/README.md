@@ -1,0 +1,11 @@
+# RC40C residual closure — 2026-12-11
+
+Fixed ROM and source pins verified before and after tests. Three focused host probes returned zero; no runtime modifications. Original full-suite failures remain preserved and cumulative inventory remains 34 pass, 42 fail, one timeout and two missing historical sources. These probes reconcile only the specified assertions.
+
+CE2B: Bastion player windup remains 14 ticks; structural raid windup is 36 under RC33E. Zero structure damage through tick 35, exactly two at tick 36; armor, interruption and recovery checks passed.
+
+RC19: RC34D requires a surviving stocked Dominion camp for retaliation. Direct launch rejected no-camp and empty-stock cases without spending reserves. Night scheduler with stocked camp launched three attackers against sector 5 from sector 0; reserve 8 to 5, stock 3 to 2, duplicate scheduling did not charge again. Initial negative scheduler assertion failed because it fell back to an ordinary raid against another remembered target; corrected test isolates retaliation admission. This does not waive other RC19 assertions.
+
+Natural production-input campaign rerun, earned Vanguard and territory cold restored. Three further cycles (24300 ticks), three additional automatic raids, full Operator HP. Sector 10 influence 140 to 200, friendly throughout sampled cycle boundaries, Vanguard HP 8 and charge 1127 retained. Unattended industrial endurance failed: electronics HP 2 to 0 in cycle one, extractor HP 8 to 0 in cycle two; metal input zero, output three, raw warehouse stock 20 throughout. Charter not earned. Final readiness held 2/3, industry 0/2, night-ready 0/3, links 0/2, home defense 0/1, missions 1/2, Warden Aegis 0/1. These are snapshots, not averaged production rates.
+
+Complete executable probes and transcripts including initial counter probe failure are in attached RC40C-residual-closure-evidence.tar.xz (SHA256 in validation.json), not yet committed as an archive. Next: naturally earn a protected home industrial chain with powered defenses, paid maintenance and automated replenishment before third-region expansion; test inventory throughput and all Charter requirements. Native mGBA, missing historical dependencies and GitHub binary release asset upload remain open. No authoring chat URL supplied.
