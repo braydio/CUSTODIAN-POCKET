@@ -1,0 +1,20 @@
+V6 INITIAL grid=8898 day=12 demand=9 night=6 charge=0 deficit=1
+V6 SCRATCH candidate=68,70 score=391
+V6 FUND 68,70 selection=2 costs 4/2/0/0
+V6 BUILT 68,70 type=11 hp=6 clock=68 inv=1/0/18/0
+V6 READINESS grid=8898 gen=16 demand=9 night=6 charge=16200 capacity=21600 rate=8 deficit=0 phase=0 alloc=2
+V6 LAUNCH tick=94050 target=9535 attackers=5 origin=5
+V6 TARGET tick=94381 phase=2 hp=1->0 stock=20->20 service=-1
+V6 TURRET tick=94392 cell=9656 enemy=4 raid=1 hp=1->0
+V6 TURRET tick=94464 cell=9656 enemy=3 raid=1 hp=1->0
+V6 OVERLAP cycle=1 metal_net=27 production=27 total_ship=0 dest=60 moves=0 target_min=0 target_final=0 workshop_stock=20 paid=0 target_off=0 fab=8 raids=1 owner=2 hp=100
+V6 replay exit=134 next admission assertion
+V6 SECOND units=0 moves=0 source=60 dest=19 links=1 proven=1
+V7 SECOND units=6 moves=15 source=0 dest=9 links=1 proven=3 charge=110 state=2 enabled=1 service=10164
+V8 LINK WAIT n=16200 links=2 route0 units=570 stock=6 charge=2047 state=2 route1 units=540 stock=51 charge=2048 state=0
+V8 LINK FINAL links=2 proven=3
+V7 THIRD search goal=12353 distance=432 charge=1127 unit=65,69
+V7 Vanguard arrived tick=67788 sector=14 influence=100 charge=542
+V7 territory result arrived=1 hp=8 sector=14 target_sector=14 influence=100->140 owner=2 charge=1127->535
+V7 THIRD held=3 owner9=2 owner10=2
+V8 THIRD COLD held=3 owners=2/2/2 unit=65,96 hp=8 charge=535 order=7

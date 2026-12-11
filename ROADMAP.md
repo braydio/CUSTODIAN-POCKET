@@ -44,6 +44,9 @@ Last recorded predecessor: RC35F.1 — The Operator's Quest Book (2026-12-10). E
 
 **Overlapping defense and regional throughput (2026-12-11):** [RC40C evidence](releases/rc40c/overlapping-defense-logistics/README.md). Natural paid physical route sector 10→9, 60 lifetime delivered (36 after cold reload), 72 newly manufactured in three cycles. Rewired controlled assault launches five attackers, western turret inflicts 12 damage, target unpowered 282 raid ticks and destroyed, no repair, 72 additional production and 12 delivered; destination full. Charge precondition failed. Next: real charge/readiness, overlapping fire, daylight repair, second supply link and third region, then Charter. No new cartridge or full acceptance. All regression/native/publication blockers remain.
 
+
+**Defensive readiness and third-region expansion (2026-12-11):** [RC40C qualification](releases/rc40c/defensive-readiness-regional/README.md). Paid solar and mandatory 16200 watt-tick gate pass. Actual raid: 20 turret damage events, two kills, target destroyed, no repairs, replay stopped on next readiness assertion. Separate natural branches establish two proven stocked links (recirculating shipments, not net consumption) and third friendly region 14 with independent cold recovery. Next: integrated campaign, effective firepower and paid combat repair, net output distribution and remaining Charter gates. Fixed RC40C; existing release blockers unchanged.
+
 ## Vision and working rules
 
 A native GBA ancient-industrial frontier civilization simulator: the Operator physically explores, fights, builds, maintains and commands an interconnected regional economy. Industry, logistics, power, territorial warfare and exploration must have meaningful consequences. Avoid cosmetic-only systems, central-screen routine alerts and unbounded world-sized simulation allocations.

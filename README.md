@@ -2,6 +2,8 @@
 
 ## Development handoff
 
+- **[RC40C defensive readiness and third-region expansion](releases/rc40c/defensive-readiness-regional/README.md)** — mandatory charge gate passed, actual raid still destroys target; two Charter-recognized stocked links and third friendly region passed in separate branches, third-region cold recovery passed.
+
 - **[RC40C overlapping defense and regional logistics](releases/rc40c/overlapping-defense-logistics/README.md)** — paid physical cargo route delivers 60 lifetime metal, 72 additional production across three cycles; rewired controlled raid also produces 72, but target destroyed and no repair. Full defensive acceptance open.
 
 - **[RC40C contested electrical qualification](releases/rc40c/contested-industrial/README.md)** — repaired disconnected grid through paid battery/solar construction; five scheduled attackers, seven actual defensive damage points, targeted turret disabled, no repair, 51 additional metal; full contested acceptance remains open. Complete executable evidence in verified private Drive archive.
