@@ -25,7 +25,9 @@
     "shared stair and water/bridge legality and crossing technology",
     "A recovery, guard refusal/clearance with fixture enemy removal, map recovery over legacy road, benefit effects, once-only rewards and v43 reset/load",
     "original v41/v42 serializers pinned/unpinned fixtures: four migrations, independent host process reloads and corrupted newest checkpoint fallback",
-    "focused RC36A, RC35F.1, RC35F, RC35E, RC34C, RC34B (some before footer-only refinement)"
+    "focused RC36A, RC35F.1, RC35F, RC35E, RC34C, RC34B (some before footer-only refinement)",
+    "owner-reported native mGBA-Qt 0.10.5 v42 Continue, alternate-bank v43 save and cold Continue with isolated FLASH1M profile; evidence commit 1da1e368423e50733f4223ebe8acb71874e3424c",
+    "published ROM/source/checksum assets; owner redownload verification and matching GitHub asset digests"
   ],
   "fixtures": {
     "v41_pinned": "f1d78aed26d52cf986c03d16c6f91e03f20fe030973907c48cacf88d332c1c15",
@@ -44,15 +46,29 @@
     }
   ],
   "pending": [
-    "native launch/audio/input and measured timing",
-    "native v41/v42 cold save/reload",
+    "native audio/input combat and measured timing",
+    "native v41 migration",
+    "native civic and quest detail",
+    "native ruin recovery and reward",
+    "automatic flash device detection compatibility (portable FLASH1M override verified)",
     "authentic campaign save unavailable",
     "natural expedition/combat balance",
     "full inherited regressions",
-    "new geographical crossing locations",
-    "binary asset publication"
+    "new geographical crossing locations"
   ],
-  "native_executed": false,
-  "binaries_uploaded": false,
-  "live_save_used": false
+  "native_executed": true,
+  "binaries_uploaded": true,
+  "live_save_used": false,
+  "native_evidence": {
+    "provenance": "owner execution, committed evidence independently retrieved; no independent native execution by orchestrator",
+    "commit": "1da1e368423e50733f4223ebe8acb71874e3424c",
+    "path": "releases/rc36b/native-acceptance.json",
+    "emulator": "mGBA-Qt 0.10.5",
+    "flash_id": "0x1362",
+    "profile": "isolated portable.ini + [override.CUDO] savetype=FLASH1M",
+    "native_disposable_persistence": "passed",
+    "full_native_gameplay": "incomplete",
+    "save_sha256_after": "c269db450ddfcf8aeefc4f53f7d948816fcc023a087b0ed130c881ce364842d6"
+  },
+  "candidate_gate": "approved for RC36C; no waiver of remaining native gameplay and RC37 acceptance"
 }
