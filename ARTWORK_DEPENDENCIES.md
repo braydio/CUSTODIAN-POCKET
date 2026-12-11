@@ -1,6 +1,6 @@
 # Artwork dependencies — CUSTODIAN: Outpost
 
-**Canonical cross-thread handoff | Gameplay baseline: RC36B published; RC39E delivered host candidate | Updated 2026-12-11**
+**Canonical cross-thread handoff | Gameplay baseline: RC36B published; RC40A delivered host candidate | Updated 2026-12-11**
 
 This is the live artwork request queue for the gameplay and artwork development threads. Feature development proceeds independently of artwork production; provisional sprites are permitted until approved replacements are integrated. The previous alternating-turn cadence is superseded by the two parallel threads. The detailed art-series specifications remain in force.
 
@@ -41,6 +41,9 @@ RC39C/D power warnings, service allocation and directed recovery are logic/UI ch
 
 
 RC39E release hardening adds integrated acceptance tests and version identity only; no change to existing production artwork contracts or approvals.
+
+
+RC40A qualification changes release identity and host tests only; no new artwork contracts or approvals.
 
 ## Active asset requests
 

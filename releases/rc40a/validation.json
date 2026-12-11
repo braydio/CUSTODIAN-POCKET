@@ -1,0 +1,38 @@
+{
+  "candidate": "RC40A",
+  "parent": "RC39E",
+  "rom_sha256": "5087f26a748eebe48f9c55e95ab31aa4d7e311dd9480172f0876686b439d757c",
+  "source_sha256": "8ca6048c401405a66a29a6525edecb5e2953b461b3e75bd5f22c66fed35ff209",
+  "rom_bytes": 16777216,
+  "source_bytes": 46683716,
+  "source_entries": 1515,
+  "header_revision": 57,
+  "save_version": 46,
+  "clean_archive_rebuild_exact": true,
+  "zip_crc": true,
+  "inherited_files_preserved": true,
+  "historical_saves_byte_identical": true,
+  "regression_inventory": 79,
+  "regression_counts": {
+    "pass": 5,
+    "fail": 8,
+    "timeout": 9,
+    "interrupted": 5,
+    "missing_exact_historical_source": 2,
+    "not_run": 50
+  },
+  "full_sweep_complete": false,
+  "unseeded": {
+    "relics": 4,
+    "cold_process_reload": true,
+    "continued_ticks": 24300,
+    "automatic_raids": 1,
+    "final_player_hp": 100,
+    "legacy_host_input_adapter": true
+  },
+  "prepared_integrated_retest": "pass",
+  "native_executed": false,
+  "github_binary_publication": false,
+  "full_acceptance": false,
+  "personal_save_used": false
+}

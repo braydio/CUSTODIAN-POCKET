@@ -2,7 +2,9 @@
 
 ## Development handoff
 
-- **[RC39E — Campaign Integration and Release Hardening (latest delivered host candidate)](releases/rc39e/RELEASE.md)** — integrated three-cycle host tests, seeded scheduler, checkpoint recovery and exact clean rebuild; native acceptance pending.
+- **[RC40A — Final Release Qualification (latest delivered host candidate)](releases/rc40a/RELEASE.md)** — unseeded early campaign and cold-process recovery; exact clean rebuild; full regression/native acceptance pending.
+
+- **[RC39E — Campaign Integration and Release Hardening](releases/rc39e/RELEASE.md)** — integrated three-cycle host tests, seeded scheduler, checkpoint recovery and exact clean rebuild; native acceptance pending.
 
 - **[RC39D — Industrial Endurance and Operational Recovery](releases/rc39d/RELEASE.md)** — paid operational recovery, three-cycle industrial throughput, actual scheduler fixture; exact full ROM/source rebuild. Native and GitHub binary publication pending.
 - [RC39C — Sustained Campaign Acceptance](releases/rc39c/RELEASE.md) — corrected archive, scripted campaign and six historical migrations.
