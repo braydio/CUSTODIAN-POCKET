@@ -8,6 +8,10 @@ A native GBA ancient-industrial frontier civilization simulator: the Operator ph
 
 Gameplay and 3D artwork proceed in parallel. Update [ARTWORK_DEPENDENCIES.md](ARTWORK_DEPENDENCIES.md) at every feature slice with real building/actor contracts. Keep stable asset IDs, provisional sprites where needed, editable masters, calibrated render settings, review evidence and explicit host/native integration state. Do not invent artwork-thread progress.
 
+## Mandatory playable cartridge delivery (owner direction, 2026-12-11)
+
+Every playable roadmap iteration, starting with RC36C, must deliver the actual complete built 16 MiB GBA cartridge to the local player, not just instructions, source, deltas or a progress report. Publish the versioned .gba and complete source ZIP as GitHub release assets with SHA256SUMS, release notes, build provenance and validation; redownload and verify size and hashes. Return the actual direct cartridge download URL and release URL to the owner. Never substitute a diagnostic ROM or previous version. A locally built candidate without accessible cartridge bytes is not a delivered iteration. Keep candidate publication and native gameplay acceptance distinct; retain existing release-specific safety and acceptance gates. If publication is blocked, explicitly identify the missing artifact or access and retain the iteration as undelivered.
+
 ## Established baseline
 
 RC27–29: physical ammunition convoys, local enemy interdiction, observed convoy intelligence and bounded raiding parties.
