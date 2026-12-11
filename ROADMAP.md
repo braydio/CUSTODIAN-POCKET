@@ -1,6 +1,6 @@
 # CUSTODIAN: Outpost — Master development roadmap
 
-Last recorded predecessor: RC35F.1 — The Operator's Quest Book (2026-12-10). Exact RC35F parent verified; final ARM packed build and Fracture checks passed; focused quest host fixture passed before minor heading/spacing refinement; v41 with v40 migration tested. Final host rerun timed out, native acceptance, advanced quest coverage, full regression, clean rebuild and natural campaign pending. RC36A is a built host-verified candidate pending owner acceptance; original RE1–RE5 and CE1–CE5 authoritative.
+Last recorded predecessor: RC35F.1 — The Operator's Quest Book (2026-12-10). Exact RC35F parent verified; final ARM packed build and Fracture checks passed; focused quest host fixture passed before minor heading/spacing refinement; v41 with v40 migration tested. Final host rerun timed out, native acceptance, advanced quest coverage, full regression, clean rebuild and natural campaign pending. RC36A is published and native-launch verified; approved as development baseline for RC36B with live campaign migration and full native acceptance outstanding; original RE1–RE5 and CE1–CE5 authoritative.
 
 ## Vision and working rules
 
@@ -44,7 +44,7 @@ RC35C.1: The Fracture opening cinematic, provisional authored procedural art, na
 
 ## Additive owner roadmap expansion (2026-12-09)
 
-[Detailed requirements and acceptance gates: Experience and Ascendancy](docs/roadmaps/ASCENDANCY_AND_EXPERIENCE.md). RC35D Combined Arms and RC35D.1 clarity first slices delivered; RC35E and RC35F first slices delivered; RC35F.1 Quest Book first slice delivered; RC36A is next gameplay milestone; existing RC35E/F, RC36 and RC37 scope stays intact. Cinematic remaster is parallel, not a gameplay dependency. RC35D.1 adds a dedicated clarity/flow pass; UX-11–15 become continuing acceptance requirements. RC38A–E are proposed endgame expansion labels, not a reason to delay existing acceptance gates.
+[Detailed requirements and acceptance gates: Experience and Ascendancy](docs/roadmaps/ASCENDANCY_AND_EXPERIENCE.md). RC35D Combined Arms and RC35D.1 clarity first slices delivered; RC35E and RC35F first slices delivered; RC35F.1 Quest Book first slice delivered; RC36A is published; RC36B is the next gameplay milestone; existing RC35E/F, RC36 and RC37 scope stays intact. Cinematic remaster is parallel, not a gameplay dependency. RC35D.1 adds a dedicated clarity/flow pass; UX-11–15 become continuing acceptance requirements. RC38A–E are proposed endgame expansion labels, not a reason to delay existing acceptance gates.
 
 - RC35C.2 / CIN-001 — The Fracture: Cinematic Remaster; camera-matched authored 3D city, actual Lattice, physical destruction, original soundscape, ~12 seconds, 240×160 export and native review.
 - RC35D.1 / UX-11–15 — Outpost Command: Clarity and Flow; exhaustive screen audit, task-oriented architecture, terminology, consistent native layouts, progressive disclosure, real chain diagnostics, beginner task tests and documentation.
@@ -100,8 +100,8 @@ RC35D, RC35D.1, RC35E and RC35F first slices delivered; RC35F.1 first slice deli
 
 ### RC36 — Living civilization, exploration and regional progression
 
-- RC36A ([candidate delivered](releases/rc36a/RELEASE.md); native acceptance and binary publication pending): four opt-in licensed civilian workshops, powered local logistics terminals, real stock-consuming dawn batches, route reserve protection, territorial risk, workforce capacity 1–3 batches/day, Civic status interface, Chapter V and v42 migration from original v41 serializer. Clean packed rebuild matched. Independent citizens, bespoke settlement construction/art, richer supply planning and natural balance remain follow-up scope. [Validation](releases/rc36a/validation.json).
-- RC36B: environmental diversity, ridge and crossing improvements, discoverable ruins, exclusive regional technology, exploration relics, unique research and guarded sites.
+- RC36A ([candidate delivered](releases/rc36a/RELEASE.md); [published prerelease](https://github.com/braydio/CUSTODIAN-POCKET/releases/tag/v1.0.0-rc36a), [native launch evidence](releases/rc36a/native-acceptance.json); actual campaign migration and native cold save/reload pending): four opt-in licensed civilian workshops, powered local logistics terminals, real stock-consuming dawn batches, route reserve protection, territorial risk, workforce capacity 1–3 batches/day, Civic status interface, Chapter V and v42 migration from original v41 serializer. Clean packed rebuild matched. Independent citizens, bespoke settlement construction/art, richer supply planning and natural balance remain follow-up scope. [Validation](releases/rc36a/validation.json).
+- RC36B ([implementation handoff](docs/roadmaps/RC36B_HANDOFF.md)): environmental diversity, ridge and crossing improvements, discoverable ruins, exclusive regional technology, exploration relics, unique research and guarded sites.
 - RC36C: Warden guardian progression with recognizable phases, telegraphs, recovery windows, distinctive art, guarded territory and exclusive rewards; deterministic boss status, exactly-once unlocks, defeat/reset/recovery and no permanent softlocks.
 - RC36D: regional operations dashboard with world map, routes, depots, vehicles, trade stations, risk, stocks, demand, throughput, priorities, restoration status and actionable management. 240x160 readability and consistent menu pause. Refine onboarding, economy, controls, camera, contextual sprint and punch responsiveness; keep routine notices outside central play area.
 
@@ -139,4 +139,4 @@ See [live queue](ARTWORK_DEPENDENCIES.md), [3D production roadmap](docs/art/3D_P
 - [RC33D release](releases/rc33d/RELEASE.md) and [validation](releases/rc33d/validation.json)
 - [Artwork dependencies](ARTWORK_DEPENDENCIES.md)
 
-Next: owner native launch and live-save acceptance of RC36A, plus binary asset publication; then RC36B environmental diversity and exploration. Continue Quest Book alongside regional, military and Ascendancy features, preserve outstanding industrial, logistics, equipment, combined-arms and UX-11–15 scope, RC36–38, parallel cinematic remaster and independent playtesting. Native acceptance remains pending.
+Next: RC36B environmental diversity and exploration from published RC36A; live v41 campaign unavailable, host migration and native fixture launch sufficient for candidate development only. Carry native cold-save/reload and live campaign migration as open gates. Continue Quest Book alongside regional, military and Ascendancy features, preserve outstanding industrial, logistics, equipment, combined-arms and UX-11–15 scope, RC36–38, parallel cinematic remaster and independent playtesting. Native acceptance remains pending.
