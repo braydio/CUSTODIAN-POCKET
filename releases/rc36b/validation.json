@@ -1,0 +1,58 @@
+{
+  "candidate": "RC36B",
+  "parent": "RC36A",
+  "parent_handoff": "bda5583c0500613581652da1ae93d1229f62dc37",
+  "save_version": 43,
+  "rom_bytes": 16777216,
+  "rom_sha256": "8379c59d3b621cff8b823c0a5a9d25e4a1f0ad01a410485c15c0d3484c840a01",
+  "source_bytes": 45792862,
+  "source_sha256": "17ea07d4f5bc79cdb3665365701f30d255ad93f98b317505df0addaaa2f21014",
+  "source_zip_entries": 1439,
+  "parent_source_sha256": "73683825d8d14405462087800e19240eb9c99c108de4788ca87b6c675d182a8d",
+  "parent_rom_sha256": "f039ad0c8a9a569968590b20ddb6c40a6f0acea87664fd48b177b90c744031c5",
+  "world_h_sha256_parent_and_candidate": "0552fd68679b4fa5c05f3fd781b28d84d9786f178857e610764f6b52bdeffd69",
+  "runtime_delta_sha256": "cb6d334420241528c45993c4eaa910434405fff49d8d8437b52cb74832423e17",
+  "runtime_delta_git_blob": "5e1d978d8bd1481510fe98be7974ad810e1649d4",
+  "ewram_bytes": 250676,
+  "iwram_code_bytes": 21656,
+  "iwram_bss_bytes": 2344,
+  "passed": [
+    "exact parent ZIP CRC and packed rebuild",
+    "final ARM packed build",
+    "ZIP CRC and byte-identical clean archive rebuild",
+    "Fracture and header",
+    "all four ruins reachable in initial courier graph",
+    "shared stair and water/bridge legality and crossing technology",
+    "A recovery, guard refusal/clearance with fixture enemy removal, map recovery over legacy road, benefit effects, once-only rewards and v43 reset/load",
+    "original v41/v42 serializers pinned/unpinned fixtures: four migrations, independent host process reloads and corrupted newest checkpoint fallback",
+    "focused RC36A, RC35F.1, RC35F, RC35E, RC34C, RC34B (some before footer-only refinement)"
+  ],
+  "fixtures": {
+    "v41_pinned": "f1d78aed26d52cf986c03d16c6f91e03f20fe030973907c48cacf88d332c1c15",
+    "v41_unpinned": "68e13d4a3e433555107dc47918da071b18fcb837d9e8e58c96501956e0c7e093",
+    "v42_pinned": "79d53428c16834a8667ea6b35f896dfb25bc646e83af21fc2c82385aae396c65",
+    "v42_unpinned": "946bad4ad408647d899a1899b0c3513eac066e7132997b5b4e9b74912c24c9ad"
+  },
+  "baseline_failures": [
+    {
+      "test": "test_regional.py",
+      "assertion": "menu_choice==8"
+    },
+    {
+      "test": "test_persistence.py",
+      "assertion": "mode==2&&snapshot(&len2)==hash&&len2==len"
+    }
+  ],
+  "pending": [
+    "native launch/audio/input and measured timing",
+    "native v41/v42 cold save/reload",
+    "authentic campaign save unavailable",
+    "natural expedition/combat balance",
+    "full inherited regressions",
+    "new geographical crossing locations",
+    "binary asset publication"
+  ],
+  "native_executed": false,
+  "binaries_uploaded": false,
+  "live_save_used": false
+}
