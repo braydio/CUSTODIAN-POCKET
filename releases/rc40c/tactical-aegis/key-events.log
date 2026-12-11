@@ -1,0 +1,8 @@
+V24 TACTICAL final hp=32->1 reward=0 tech=0 player=18 attacks=16 dodges=7 salvage=0 exit134
+V25 ATTACK n=417 phase=4 timer=28 dist=11 stamina=76
+V25 TRANS n=420 phase=4->0 timer=0 hp=1->0 player=18->18 dodge=0 stamina=68 pos=1405,580 salvage=0
+V25 TACTICAL final hp=32->0 reward=1 tech=1 player=18 attacks=17 dodges=8 salvage=0 exit0
+V25 sentinel pursuit start salvage=0 kills=3
+V25 second_mission assertion pursue_sentinel failed exit134
+V26 INTEGRATED held=4 industry=1 protected=4 night=3 links=2 home=1 missions=1 warden=1 charter=0 ready=0 clock=2485
+V26 AEGIS COLD hp=0 reward=1 tech=1 player=18 salvage=0 exit0

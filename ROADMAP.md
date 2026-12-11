@@ -195,3 +195,6 @@ See [live queue](ARTWORK_DEPENDENCIES.md), [3D production roadmap](docs/art/3D_P
 - [Artwork dependencies](ARTWORK_DEPENDENCIES.md)
 
 Historical next step: RC36C Relic Warden progression from published RC36B (superseded for candidate sequencing by the recovery and progression status above). Native disposable v42-to-v43 cold reload passed with isolated FLASH1M override; automatic detection, native civic/quest/ruin gameplay, native v41 and authentic campaign continuity remain open. Keep RC37 full native acceptance independent. Continue Quest Book alongside regional, military and Ascendancy features, preserve outstanding industrial, logistics, equipment, combined-arms and UX-11–15 scope, RC36–38, parallel cinematic remaster and independent playtesting. Native acceptance remains pending.
+
+
+**RC40C tactical Aegis qualification:** [Evidence](releases/rc40c/tactical-aegis/README.md). Recovery-window Warden victory and independent reward recovery passed; second mission still blocked by salvage, industrial readiness 1/2, Charter unclaimed. Fixed RC40C; remaining qualification blockers unchanged.
