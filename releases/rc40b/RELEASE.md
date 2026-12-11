@@ -1,0 +1,7 @@
+# RC40B — Regression Reconciliation
+
+Complete host-built ROM and source delivered as conversation attachments. Exact clean archive packed rebuild and header/cinematic tests passed. Save v46, revision 58. Runtime changes confined to release identity. All inherited files except build.py and release_version.h byte-identical. See SHA256SUMS. Source includes qualification/rc40b/reconciliation-record.json, seven batch logs, six current-contract probes and natural research campaign test.
+
+Thirty new inherited runs: 10 pass, 20 fail. Mixed RC40A/B latest results across 79 inherited scripts: 15 pass, 28 fail, 9 timeout, 4 interrupted, 2 missing historical sources, 21 not run. Six targeted probes passed for advanced fleet checkpoint, armored vehicle checkpoint, dispatch retry, vacant territory influence, raid strike timing and current command navigation. Original tests unchanged. Other snapshot, navigation, movement and hard-coded version failures remain unresolved; targeted probes do not waive whole-suite failures.
+
+Natural early campaign earns both research tiers through actual construction and resource costs, four relics, separate-process reload and 24300 subsequent gameplay ticks with one automatic raid and HP 100. Legacy host input adapter. Not full natural endgame. No native mGBA, full regression sweep or GitHub binary asset publication. No personal save accessed. No art contract change. Next RC40C qualification: acquire native runner, complete remaining regression work and natural campaign. Authoring chat backlink not supplied.

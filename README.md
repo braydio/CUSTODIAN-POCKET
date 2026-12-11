@@ -2,7 +2,9 @@
 
 ## Development handoff
 
-- **[RC40A — Final Release Qualification (latest delivered host candidate)](releases/rc40a/RELEASE.md)** — unseeded early campaign and cold-process recovery; exact clean rebuild; full regression/native acceptance pending.
+- **[RC40B — Regression Reconciliation (latest delivered host candidate)](releases/rc40b/RELEASE.md)** — six targeted probes, both research tiers earned, exact clean rebuild; broad regression and native acceptance open.
+
+- **[RC40A — Final Release Qualification](releases/rc40a/RELEASE.md)** — unseeded early campaign and cold-process recovery; exact clean rebuild; full regression/native acceptance pending.
 
 - **[RC39E — Campaign Integration and Release Hardening](releases/rc39e/RELEASE.md)** — integrated three-cycle host tests, seeded scheduler, checkpoint recovery and exact clean rebuild; native acceptance pending.
 

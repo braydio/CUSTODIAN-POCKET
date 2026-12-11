@@ -23,6 +23,9 @@ Last recorded predecessor: RC35F.1 — The Operator's Quest Book (2026-12-10). E
 
 **Release qualification (2026-12-11):** [RC40A](releases/rc40a/RELEASE.md) delivered complete ROM/source and exact clean rebuild. Unseeded early campaign and independent cold-process recovery passed, followed by 24,300 ticks and one automatic raid; prepared RC39E integrated regression passed again. Inherited sweep incomplete (79 inventoried, 5 pass, 8 fail, 9 timeout, 5 interrupted, 2 missing exact historical source, 50 not run). Latest delivered candidate RC40A; native runner and binary publication still blocked. Next: close sweep and classify failures, native compatibility and unseeded endgame qualification. No new expansion or final release claim.
 
+
+**Regression reconciliation (2026-12-11):** [RC40B](releases/rc40b/RELEASE.md) complete cartridge/source delivered and clean rebuild verified. Six current-contract probes passed; natural early campaign earns both research tiers and cold reload continues 24,300 ticks with one raid. Mixed RC40A/B inherited inventory: 15 pass, 28 fail, 9 timeout, 4 interrupted, 2 missing exact historical source, 21 not run. Latest candidate RC40B. Next RC40C native qualification and campaign completion; no final release claim. Native runner and binary publication blocked.
+
 ## Vision and working rules
 
 A native GBA ancient-industrial frontier civilization simulator: the Operator physically explores, fights, builds, maintains and commands an interconnected regional economy. Industry, logistics, power, territorial warfare and exploration must have meaningful consequences. Avoid cosmetic-only systems, central-screen routine alerts and unbounded world-sized simulation allocations.
