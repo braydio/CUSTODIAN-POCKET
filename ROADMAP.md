@@ -50,6 +50,9 @@ Last recorded predecessor: RC35F.1 — The Operator's Quest Book (2026-12-10). E
 
 **Integrated Charter home qualification (2026-12-11):** [RC40C evidence](releases/rc40c/charter-home/README.md). Combined regional campaign, exact disposable checkpoint, paid home-sector 12 acquisition and connected solar/turret/battery; four friendly regions, charge 8101 and independent recovery. Readiness 4 held, 1 productive, 2 night-ready, 2 links, 0 home units, 1 mission, no Aegis or Charter. Two failed charge attempts preserved. Next complete remaining Charter gates from home.sav and contested defense. Fixed RC40C; native, historical, regression and binary publication blockers unchanged.
 
+
+**Charter military qualification (2026-12-11):** [RC40C evidence](releases/rc40c/charter-military/README.md). Paid home barracks and Vanguard, independent home readiness, two productive regions at daylight snapshot, third night-ready region and cold recovery. Latest remote checkpoint holds four regions, night3, home1, links2, industry0, missions1, no Aegis. Warden combat 32→12 HP but player 90→18, failure retained; second mission blocked by absent reachable Sentinel salvage. Next: earn additional unit, tactical Warden victory, synchronize production/readiness, contested repairs and UI Charter. Fixed RC40C, original regression and native/historical/binary blockers unchanged.
+
 ## Vision and working rules
 
 A native GBA ancient-industrial frontier civilization simulator: the Operator physically explores, fights, builds, maintains and commands an interconnected regional economy. Industry, logistics, power, territorial warfare and exploration must have meaningful consequences. Avoid cosmetic-only systems, central-screen routine alerts and unbounded world-sized simulation allocations.

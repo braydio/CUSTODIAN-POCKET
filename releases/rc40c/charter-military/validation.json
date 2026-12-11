@@ -1,0 +1,170 @@
+{
+  "baseline": "RC40C",
+  "runtime_modified": false,
+  "rom_sha256": "9bc33dbc19c1f8f4b46afe22fcc9c8dbec8a164a29720672fce596a41fc82855",
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "variants": [
+    {
+      "probe": 15,
+      "compile": 0,
+      "execute": 134,
+      "reason": "inaccessible terminal"
+    },
+    {
+      "probe": 16,
+      "compile": 0,
+      "execute": 0,
+      "scope": "diagnostic and funded fixture only"
+    },
+    {
+      "probe": 17,
+      "compile": 0,
+      "execute": 0,
+      "scope": "paid barracks and Vanguard"
+    },
+    {
+      "probe": 18,
+      "compile": 0,
+      "execute": 0,
+      "scope": "cold load and home readiness"
+    },
+    {
+      "probe": 19,
+      "compile": 0,
+      "execute": 0,
+      "scope": "two productive regions"
+    },
+    {
+      "probe": 20,
+      "compile": 0,
+      "execute": 0,
+      "scope": "third night-ready region"
+    },
+    {
+      "probe": 21,
+      "compile": 0,
+      "execute": 134,
+      "scope": "Warden combat"
+    },
+    {
+      "probe": 22,
+      "compile": 0,
+      "execute": [
+        134,
+        134
+      ],
+      "reason": "no reachable Sentinel"
+    },
+    {
+      "probe": 23,
+      "compile": 0,
+      "execute": 0,
+      "scope": "independent remote checkpoint recovery"
+    }
+  ],
+  "home_military": {
+    "sentinel_salvage_earned": 1,
+    "barracks": [
+      25,
+      98
+    ],
+    "solar": [
+      23,
+      98
+    ],
+    "paid_local_stock": {
+      "raw": 3,
+      "metal": 4,
+      "electronic": 2,
+      "sentinel": 1
+    },
+    "unit_slot": 1,
+    "hp": 8,
+    "charge": 1200,
+    "sector": 12,
+    "home_ready": 1
+  },
+  "industry": {
+    "solar": [
+      19,
+      99
+    ],
+    "fabricator": [
+      21,
+      99
+    ],
+    "new_metal": 1,
+    "simultaneous_productive_regions": 2
+  },
+  "remote_defense": {
+    "sector": 14,
+    "solar": [
+      [
+        66,
+        99
+      ],
+      [
+        68,
+        96
+      ]
+    ],
+    "turret": [
+      68,
+      99
+    ],
+    "battery": [
+      68,
+      100
+    ],
+    "generation": 8,
+    "night_load": 3,
+    "charge": 8100,
+    "allocation": 2
+  },
+  "latest_cold_readiness": {
+    "held": 4,
+    "industry": 0,
+    "night_ready": 3,
+    "links": 2,
+    "home": 1,
+    "missions": 1,
+    "warden": 0,
+    "charter": 0
+  },
+  "warden_attempt": {
+    "initial_hp": 32,
+    "final_hp": 12,
+    "player_initial_hp": 90,
+    "player_final_hp": 18,
+    "strikes": 6,
+    "reward": 0
+  },
+  "second_mission": false,
+  "new_contested_combat_repair": false,
+  "fixtures": {
+    "home": "4bbdaf8aad68228af21165a8785d290c9bcb0cdac127041977f841968071d633",
+    "funded": "887a4699a2d662a8a4b04b76daa66ec89fe5f31857f0b0069ae9fe392e9409da",
+    "unit": "5942660b99577739eb1189941dec9e34042e0dbbcb742e1006515a8d28582f57",
+    "home_ready": "32bf8f9a48692c3207f51e0f01deaaabcc7005e1e4e1019c0e64c58c36620843",
+    "industry": "7e001d21cdb7b6c6b64b513190fd6774e6a60801acfe7474766d6c7c0a2d373c",
+    "remote": "b4caaa545e2a30a12f0562ca0da8bc1799cce1a8e568c2e1b3aaba11ec42d914"
+  },
+  "evidence": {
+    "url": "https://drive.google.com/file/d/16EuTazkAOyl9W0aPOY-HvYcUyZjVjq5y/view",
+    "sha256": "05299b5a0eaf6976591e1261926bbabc6dc66ece62047973e43e13b75301d1d3",
+    "bytes": 23344,
+    "files": 36,
+    "drive_metadata_sha256_verified": true,
+    "private": true,
+    "archive_in_git": false
+  },
+  "regressions": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "dependency_blocked": 2
+  },
+  "native_executed": false,
+  "github_binary_publication": false,
+  "personal_save_used": false
+}

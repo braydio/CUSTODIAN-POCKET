@@ -1,0 +1,21 @@
+V15 sentinel pursuit end salvage=1 kills=3
+V15 assertion interact(62,68,0) failed exit134
+V16 STATION ACCESS reachable=13670; tile (62,69) building0 reachable0
+V17 BARRACKS inputs 4/4/2 salvage=1 power=2
+V17 BARRACKS order result=1 job=1 slot=1
+V17 BARRACKS unit slot=1 hp=8 charge=1200 sector=12
+V18 HOME CHECK clock=849 root=12316 gen=12 demand=5 night=3 charge=7000 rate=4 offer=4 short=1100 deficit=0 home=0 night_ready=0 unit=1200 returning=0 order=0 home_sector=12
+V18 INTEGRATED held=4 industry=1 protected=3 night=2 links=2 home=1 missions=1 warden=0 charter=0 ready=0 clock=1124
+V19 INDUSTRY output=1 maxindustry=2 local_hp=8 local_power=2 input=6
+V19 INTEGRATED held=4 industry=2 protected=3 night=2 links=2 home=1 missions=1 warden=0 charter=0 ready=0 clock=2664
+V20 REMOTE grid=12356 gen=8 night=3 charge=8100 alloc=2
+V20 INTEGRATED held=4 industry=0 protected=4 night=3 links=2 home=1 missions=1 warden=0 charter=0 ready=0 clock=1799
+V21 WARDEN strike=0 hp=32->29 player=90->74 phase=2 engaged=1 stamina=70
+V21 WARDEN strike=1 hp=29->25 player=74->74 phase=2 engaged=1 stamina=48
+V21 WARDEN strike=2 hp=25->22 player=74->74 phase=1 engaged=1 stamina=24
+V21 WARDEN strike=3 hp=22->19 player=58->58 phase=1 engaged=1 stamina=62
+V21 WARDEN strike=4 hp=19->15 player=58->42 phase=2 engaged=1 stamina=40
+V21 WARDEN strike=5 hp=15->12 player=42->18 phase=2 engaged=1 stamina=20
+V21 WARDEN final hp=32->12 reward=0 tech=0 player=18 exit134
+V22 No reachable sentinel exit134
+V23 REMOTE COLD PASS hp=90 salvage=0 WardenHP=32
