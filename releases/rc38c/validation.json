@@ -1,0 +1,22 @@
+{
+  "candidate": "RC38C",
+  "parent_rom_sha256": "eb464b927a124e136c31e732d81ed0a6df30142ba2b78122c2928278315aadfa",
+  "rom_sha256": "154aebeae1b18e015ad49e5598791d338acb9f73c1391ccee14f22af1b892114",
+  "rom_bytes": 16777216,
+  "source_sha256": "2140bbe4b0b4840f357a5780b0665a8d3db52f00517e7c7d63b03a8fe8367d4b",
+  "source_bytes": 47046430,
+  "source_entries": 1456,
+  "save_version": 44,
+  "ewram_bytes": 250676,
+  "iwram_code_bytes": 21808,
+  "iwram_bss_bytes": 2352,
+  "iwram_safe_limit": 24576,
+  "zip_crc": true,
+  "clean_archive_rebuild_exact": true,
+  "focused_tests": "test_rc38c.py: paid service regression, independent missions, low charge/ammo rejection, empty slot rejection, actual A input, no assignment teleport or charge mutation, persisted orders and recall.",
+  "fracture_header_pass": true,
+  "native_executed": false,
+  "full_acceptance": false,
+  "github_binary_publication": false,
+  "personal_save_used": false
+}

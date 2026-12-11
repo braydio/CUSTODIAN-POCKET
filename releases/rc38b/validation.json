@@ -1,0 +1,22 @@
+{
+  "candidate": "RC38B",
+  "parent_rom_sha256": "30c18d23d88caad010d07d8f2ced30c8e44f423c7d6f8703132602350f6d646f",
+  "rom_sha256": "eb464b927a124e136c31e732d81ed0a6df30142ba2b78122c2928278315aadfa",
+  "rom_bytes": 16777216,
+  "source_sha256": "c2cfec30ae54e519b410e64be82714cffd225b28ca0ab9d7b83301dececcca59",
+  "source_bytes": 47040035,
+  "source_entries": 1453,
+  "save_version": 44,
+  "ewram_bytes": 250676,
+  "iwram_code_bytes": 21808,
+  "iwram_bss_bytes": 2348,
+  "iwram_safe_limit": 24576,
+  "zip_crc": true,
+  "clean_archive_rebuild_exact": true,
+  "focused_tests": "test_rc38b.py: concurrent paid jobs, replacement, materials/salvage conservation, sector target, v39/v40 migration, paid assembly servicing and reserve/energy guards.",
+  "fracture_header_pass": true,
+  "native_executed": false,
+  "full_acceptance": false,
+  "github_binary_publication": false,
+  "personal_save_used": false
+}

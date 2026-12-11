@@ -2,9 +2,12 @@
 
 ## Development handoff
 
+- **[RC38C — Theater Command (latest delivered host candidate)](releases/rc38c/RELEASE.md)** — full ROM and source delivered in chat; clean rebuild verified; native acceptance and GitHub asset upload outstanding.
+- [RC38B — Military-Industrial Complex](releases/rc38b/RELEASE.md) — paid distributed servicing and arsenal report, full ROM/source delivered; native acceptance pending.
+
 - **[RC36B — Frontier Exploration (latest published release)](https://github.com/braydio/CUSTODIAN-POCKET/releases/tag/v1.0.0-rc36b)** — native disposable persistence passed; full gameplay acceptance remains open.
 - **[RC36C — Relic Warden Progression (recovered candidate)](releases/rc36c/RECOVERY.md)** — exact owner cartridge and complete source verified; independent clean builds and Warden host tests pass; GitHub binary publication and native confirmation pending.
-- [RC36D — Regional Operations Dashboard (planned)](docs/roadmaps/RC36D_HANDOFF.md) — gated on RC36C native confirmation.
+- [RC36D — Regional Operations Dashboard (historical plan)](docs/roadmaps/RC36D_HANDOFF.md) — subsequently delivered as a chat candidate; native gate still open.
 
 - **[RC35F.1 — The Operator's Quest Book](releases/rc35f1/RELEASE.md)** — 16 guided achievements, persistent rewards, v41 with v40 migration.
 

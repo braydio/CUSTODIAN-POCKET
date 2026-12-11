@@ -5,6 +5,9 @@ Last recorded predecessor: RC35F.1 — The Operator's Quest Book (2026-12-10). E
 
 **2026-12-11 recovery:** RC36C complete owner cartridge and archive verified; independent dual-copy packed build and focused Warden tests passed, but independent compiler output differs from owner binary. Native confirmation and release assets remain outstanding. See [recovery](releases/rc36c/RECOVERY.md) and [RC36D gated plan](docs/roadmaps/RC36D_HANDOFF.md). No claim of published RC36C or completed RC36D.
 
+
+**Playable candidate progression (2026-12-11):** RC36D, RC37 and RC38A were delivered as host-built chat candidates; RC38B and RC38C now have complete ROM and source attachments, exact clean-archive rebuilds, focused host evidence and committed fingerprints. [RC38B](releases/rc38b/RELEASE.md) / [RC38C](releases/rc38c/RELEASE.md). These first slices do not complete all ASC requirements. Native gates and GitHub binary publication remain outstanding. Next proposed candidate: RC38D Integrated Defense and Deterrence; RC37 full acceptance still independent.
+
 ## Vision and working rules
 
 A native GBA ancient-industrial frontier civilization simulator: the Operator physically explores, fights, builds, maintains and commands an interconnected regional economy. Industry, logistics, power, territorial warfare and exploration must have meaningful consequences. Avoid cosmetic-only systems, central-screen routine alerts and unbounded world-sized simulation allocations.
@@ -146,4 +149,4 @@ See [live queue](ARTWORK_DEPENDENCIES.md), [3D production roadmap](docs/art/3D_P
 - [RC33D release](releases/rc33d/RELEASE.md) and [validation](releases/rc33d/validation.json)
 - [Artwork dependencies](ARTWORK_DEPENDENCIES.md)
 
-Next: RC36C Relic Warden progression from published RC36B. Native disposable v42-to-v43 cold reload passed with isolated FLASH1M override; automatic detection, native civic/quest/ruin gameplay, native v41 and authentic campaign continuity remain open. Keep RC37 full native acceptance independent. Continue Quest Book alongside regional, military and Ascendancy features, preserve outstanding industrial, logistics, equipment, combined-arms and UX-11–15 scope, RC36–38, parallel cinematic remaster and independent playtesting. Native acceptance remains pending.
+Historical next step: RC36C Relic Warden progression from published RC36B (superseded for candidate sequencing by the recovery and progression status above). Native disposable v42-to-v43 cold reload passed with isolated FLASH1M override; automatic detection, native civic/quest/ruin gameplay, native v41 and authentic campaign continuity remain open. Keep RC37 full native acceptance independent. Continue Quest Book alongside regional, military and Ascendancy features, preserve outstanding industrial, logistics, equipment, combined-arms and UX-11–15 scope, RC36–38, parallel cinematic remaster and independent playtesting. Native acceptance remains pending.

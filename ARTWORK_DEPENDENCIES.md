@@ -1,6 +1,6 @@
 # Artwork dependencies — CUSTODIAN: Outpost
 
-**Canonical cross-thread handoff | Gameplay baseline: RC36B published; RC36C recovered candidate | Updated 2026-12-11**
+**Canonical cross-thread handoff | Gameplay baseline: RC36B published; RC38C delivered host candidate | Updated 2026-12-11**
 
 This is the live artwork request queue for the gameplay and artwork development threads. Feature development proceeds independently of artwork production; provisional sprites are permitted until approved replacements are integrated. The previous alternating-turn cadence is superseded by the two parallel threads. The detailed art-series specifications remain in force.
 
@@ -26,6 +26,9 @@ RC35F.1 Quest Book uses existing UI typography and no new model or sprite contra
 
 
 RC36C source inspection confirms existing anchored 40×40 Warden, center anchor (20,20), three generated provisional poses, 112 px locked beam lane, radial perimeter, HP and phase overlay. No new actor, palette bank, footprint or production art approval. See [RC36C provisional Warden art contract](docs/art/RC36C_ART_REQUIREMENTS.md). RC36D planned UI-only first slice requires no new art family.
+
+
+RC38B/C first slices reuse existing assembly plants, service structures, Vanguard/Siege and tactical movement; new Arms/Ops UI only. No new footprint, sprite family, production art approval or animation contract. Preserve existing requests and separate native acceptance. Broader Ascendancy structures remain planned, not asset contracts.
 
 ## Active asset requests
 
