@@ -1,0 +1,19 @@
+{
+  "candidate": "RC36A",
+  "rom_sha256": "f039ad0c8a9a569968590b20ddb6c40a6f0acea87664fd48b177b90c744031c5",
+  "source_zip_sha256": "73683825d8d14405462087800e19240eb9c99c108de4788ca87b6c675d182a8d",
+  "emulator": "mGBA-Qt 0.10.5",
+  "launch": "passed",
+  "observed_window_title": "mGBA - CUSTODIAN (60 fps) - 0.10.5",
+  "observed_game_screen": "Build catalogue in-game menu",
+  "persistent_save_directory": "$HOME/.local/share/custodian-outpost/persistent",
+  "save_fixture": "legacy-v090.sav from the RC36A source archive",
+  "save_bytes": 131072,
+  "save_sha256_before": "4d07b26c2da686fba2cd89ddd017489bd32a8d5dad219953fd9f81c126a47f24",
+  "save_sha256_after": "4d07b26c2da686fba2cd89ddd017489bd32a8d5dad219953fd9f81c126a47f24",
+  "backup_created": true,
+  "emulator_closed_after_check": true,
+  "live_campaign_save_available": false,
+  "live_campaign_migration": "not verified; the local workspace had only older 64 KiB RC14/RC3 saves, not a current v41 campaign save",
+  "capture": "native-launch.png"
+}
