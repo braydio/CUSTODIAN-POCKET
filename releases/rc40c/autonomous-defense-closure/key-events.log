@@ -1,0 +1,19 @@
+V34 stock assertion exit134
+V35 STOCK 10 reserve 0
+V35 ADMISSION clock=1124 gen=8 demand=3 night=3 charge=8100 grid=12356 service=12356 budget=1 stock=10
+V35 REQUEST 4->5 active=1 target=12740
+V35 RESULT start=8 min=8 end=8 damage=0 restored=0 paid=0 off=0 active_ticks=440 raid_active=0 charter=1 exit134
+V36 SCHEDULED tick=126450 target=12740 size=5 origin=6
+V36 RESULT start=8 min=0 end=0 damage=8 restored=0 paid=0 off=279 active_ticks=600 raid_active=0 charter=1 exit134
+V37 construct(65,95,2) failed exit134
+V38 ADMISSION clock=2048 gen=12 demand=6 night=6 charge=16202 grid=11969 service=11969 budget=2 stock=10
+V38 RESULT start=8 min=0 end=0 damage=8 restored=0 paid=0 off=0 active_ticks=600 raid_active=0 charter=1 exit134
+V39 ACTOR tick=134550 slot=3 kind=2 hp=8 xy=88,99 raytarget=1 raysecond=0
+V40 ADMISSION clock=2048 gen=12 demand=6 night=6 charge=16202 grid=12356 service=12356 budget=2 stock=10
+V40 SCHEDULED tick=134550 target=12740 size=5 origin=6
+V40 TARGET tick=134824 phase=2 hp=4->3 stock=10->10 service=-1 alloc=2
+V40 REPAIR tick=139050 workshop=12869 target=12740 hp=3->6 stock=10->9
+V40 REPAIR tick=139080 workshop=12869 target=12740 hp=6->8 stock=9->8
+V40 RESULT start=8 min=3 end=8 damage=5 restored=5 paid=2 off=0 active_ticks=1102 raid_active=0 charter=1 exit0
+V41 DEFENSE COLD target=8 support=8 stock=8 charter=1 raid=0 alloc=2/2
+V41 INTEGRATED held=3 industry=0 protected=3 night=2 links=0 home=1 missions=2 warden=1 charter=1 ready=0 clock=2194 exit0

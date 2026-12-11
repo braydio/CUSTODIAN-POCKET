@@ -1,0 +1,182 @@
+{
+  "baseline": "RC40C",
+  "runtime_modified": false,
+  "rom_sha256": "9bc33dbc19c1f8f4b46afe22fcc9c8dbec8a164a29720672fce596a41fc82855",
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "parent_charter_sha256": "5b4bb940bedc60c3ffe97968c0a0079085b00582330197349a084e0300055b30",
+  "defense_fixture_sha256": "ec7e130d239cf937b6fc175f9a00de9ed37309b1927bfc295c0cebc754be0058",
+  "variants": [
+    {
+      "probe": 34,
+      "compile": 0,
+      "execute": 134,
+      "reason": "workshop stock below arbitrary 12 threshold"
+    },
+    {
+      "probe": 35,
+      "compile": 0,
+      "execute": 134,
+      "reason": "no damage or repair; manual raid survival passed"
+    },
+    {
+      "probe": 36,
+      "compile": 0,
+      "execute": 134,
+      "reason": "five-attacker target destroyed"
+    },
+    {
+      "probe": 37,
+      "compile": 0,
+      "execute": 134,
+      "reason": "second solar construction failed"
+    },
+    {
+      "probe": 38,
+      "compile": 0,
+      "execute": 134,
+      "reason": "northern turret no effective fire; target destroyed"
+    },
+    {
+      "probe": 39,
+      "compile": 0,
+      "execute": 134,
+      "reason": "actor trajectory confirms east approach and blocked northern ray"
+    },
+    {
+      "probe": 40,
+      "compile": 0,
+      "execute": 0,
+      "scope": "five-attacker survival and paid repair"
+    },
+    {
+      "probe": 41,
+      "compile": 0,
+      "execute": 0,
+      "scope": "independent defense checkpoint reload"
+    }
+  ],
+  "manual": {
+    "attackers": 3,
+    "turret_events": 12,
+    "kills": 3,
+    "target_hp": 8,
+    "damage": 0,
+    "repair": 0,
+    "raid_ticks": 440
+  },
+  "scheduled": {
+    "controlled_intelligence": true,
+    "direct_spawn": false,
+    "player_parked": [
+      31,
+      96
+    ],
+    "idle_only": true,
+    "launch_tick": 134550,
+    "attackers": 5,
+    "origin": 6,
+    "target": [
+      68,
+      99
+    ],
+    "support": [
+      70,
+      98
+    ],
+    "battery": [
+      70,
+      97
+    ],
+    "solar": [
+      71,
+      96
+    ],
+    "workshop": [
+      69,
+      100
+    ],
+    "day_generation": 12,
+    "night_load": 6,
+    "charge": 16202,
+    "service_budget": 2,
+    "stock_before": 10,
+    "reserve": 0,
+    "target_events": 8,
+    "support_events": 11,
+    "min_hp": 3,
+    "final_hp": 8,
+    "operational_target_offline_ticks": 0,
+    "actual_damage": 5,
+    "actual_restored": 5,
+    "materials_consumed": 2,
+    "repairs": [
+      {
+        "tick": 139050,
+        "hp": [
+          3,
+          6
+        ],
+        "stock": [
+          10,
+          9
+        ],
+        "phase": 0,
+        "service_grid": 12356
+      },
+      {
+        "tick": 139080,
+        "hp": [
+          6,
+          8
+        ],
+        "stock": [
+          9,
+          8
+        ],
+        "phase": 0,
+        "service_grid": 12356
+      }
+    ],
+    "replay_ticks": 16200,
+    "total_active_raid_ticks": 1102,
+    "additional_raid_elsewhere": true,
+    "global_endurance_pass": false
+  },
+  "cold": {
+    "target_hp": 8,
+    "support_hp": 8,
+    "stock": 8,
+    "allocations": [
+      2,
+      2
+    ],
+    "charter": 1,
+    "raid_active": 0,
+    "held": 3,
+    "industry": 0,
+    "night": 2,
+    "links": 0,
+    "home": 1,
+    "missions": 2,
+    "warden": 1,
+    "ready": 0,
+    "both_routes_enabled_and_proven": true
+  },
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1osUces9w5ORXNsM89F_arW2M3uhqqlKP/view",
+    "sha256": "7353483f8810a6226ee9ee3dee6102c350ae4622c81933c01bcd12c47e15aedb",
+    "bytes": 28612,
+    "files": 44,
+    "drive_metadata_sha256_verified": true,
+    "private": true
+  },
+  "regressions": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "dependency_blocked": 2
+  },
+  "native_executed": false,
+  "github_binary_publication": false,
+  "personal_save_used": false
+}
