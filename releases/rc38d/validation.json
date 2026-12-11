@@ -1,0 +1,39 @@
+{
+  "candidate": "RC38D",
+  "parent_rom_sha256": "154aebeae1b18e015ad49e5598791d338acb9f73c1391ccee14f22af1b892114",
+  "parent_source_sha256": "2140bbe4b0b4840f357a5780b0665a8d3db52f00517e7c7d63b03a8fe8367d4b",
+  "rom_sha256": "5b942c5118995a21b65444785b7b057b7db09a140ae547b9f38fcbad81daad05",
+  "rom_bytes": 16777216,
+  "source_sha256": "1f5025f0057df40cb9d15fa73f5c547b34030891546d5d500aa4d3dbd45f9ac6",
+  "source_bytes": 47054660,
+  "source_entries": 1460,
+  "save_version": 44,
+  "header_revision": 50,
+  "game_code": "CUDO",
+  "ewram_bytes": 250676,
+  "iwram_code_bytes": 21808,
+  "iwram_bss_bytes": 2352,
+  "iwram_safe_limit": 24576,
+  "iwram_safe_headroom": 416,
+  "zip_crc": true,
+  "clean_archive_rebuild_exact": true,
+  "clean_archive_rebuild_command": "python3 build.py --packed",
+  "focused_tests": [
+    "RC38B paid local assembly service, selection independence, no free energy, manual off, regional report passed",
+    "RC38C two independent orders, admission rejection, actual input, no teleport, save/load and recall passed",
+    "RC38D reserve response, real ammo/charge, bounded contact, observed deterrence, retaliation, actual reserve menu input and persistence passed"
+  ],
+  "fracture_header_pass": true,
+  "toolchain": {
+    "clang": "Swift LLVM 17.0.0, 10999b6d034fe318f3d56c83bddb6572593a8bb0",
+    "clang_sha256": "aa7389d9766be7e61df76cf094ac4f1861fd067e12908d1e9fd5cd7eb2a078f4",
+    "lld_sha256": "5a87fb0aa6b15f972f76a51419ac5d1de8c7807e1a0fdd8dfba900f7d61bbbdd",
+    "objcopy_sha256": "a4577d2c3a86f4082010c2d49989dec25738c95d06d9beace1de382bfce45b2c",
+    "python": "3.13.5",
+    "pillow": "12.3.0"
+  },
+  "native_executed": false,
+  "full_acceptance": false,
+  "github_binary_publication": false,
+  "personal_save_used": false
+}

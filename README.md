@@ -2,7 +2,10 @@
 
 ## Development handoff
 
-- **[RC38C — Theater Command (latest delivered host candidate)](releases/rc38c/RELEASE.md)** — full ROM and source delivered in chat; clean rebuild verified; native acceptance and GitHub asset upload outstanding.
+- **[RC38E — Ascendancy Campaign (latest delivered host candidate)](releases/rc38e/RELEASE.md)** — optional earned Charter, v45 migration and exact clean rebuild; full ROM/source delivered in chat; native acceptance and GitHub binary publication outstanding.
+- [RC38D — Integrated Defense and Deterrence](releases/rc38d/RELEASE.md) — bounded reserve response and observed deterrence; full ROM/source delivered, exact clean rebuild verified.
+
+- **[RC38C — Theater Command](releases/rc38c/RELEASE.md)** — full ROM and source delivered in chat; clean rebuild verified; native acceptance and GitHub asset upload outstanding.
 - [RC38B — Military-Industrial Complex](releases/rc38b/RELEASE.md) — paid distributed servicing and arsenal report, full ROM/source delivered; native acceptance pending.
 
 - **[RC36B — Frontier Exploration (latest published release)](https://github.com/braydio/CUSTODIAN-POCKET/releases/tag/v1.0.0-rc36b)** — native disposable persistence passed; full gameplay acceptance remains open.

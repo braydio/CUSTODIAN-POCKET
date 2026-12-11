@@ -6,7 +6,10 @@ Last recorded predecessor: RC35F.1 — The Operator's Quest Book (2026-12-10). E
 **2026-12-11 recovery:** RC36C complete owner cartridge and archive verified; independent dual-copy packed build and focused Warden tests passed, but independent compiler output differs from owner binary. Native confirmation and release assets remain outstanding. See [recovery](releases/rc36c/RECOVERY.md) and [RC36D gated plan](docs/roadmaps/RC36D_HANDOFF.md). No claim of published RC36C or completed RC36D.
 
 
-**Playable candidate progression (2026-12-11):** RC36D, RC37 and RC38A were delivered as host-built chat candidates; RC38B and RC38C now have complete ROM and source attachments, exact clean-archive rebuilds, focused host evidence and committed fingerprints. [RC38B](releases/rc38b/RELEASE.md) / [RC38C](releases/rc38c/RELEASE.md). These first slices do not complete all ASC requirements. Native gates and GitHub binary publication remain outstanding. Next proposed candidate: RC38D Integrated Defense and Deterrence; RC37 full acceptance still independent.
+**Playable candidate progression (2026-12-11):** RC36D, RC37 and RC38A were delivered as host-built chat candidates; RC38B and RC38C now have complete ROM and source attachments, exact clean-archive rebuilds, focused host evidence and committed fingerprints. [RC38B](releases/rc38b/RELEASE.md) / [RC38C](releases/rc38c/RELEASE.md). These first slices do not complete all ASC requirements. Native gates and GitHub binary publication remain outstanding. RC37 full acceptance remains independent.
+
+
+**Ascendancy first-slice milestone (2026-12-11):** RC38D and RC38E delivered as complete ROM/source conversation attachments; exact clean archive rebuilds and focused host tests passed, including RC38E v44-to-v45 migration of the archived Warden fixture and checkpoint recovery. [RC38D](releases/rc38d/RELEASE.md) / [RC38E](releases/rc38e/RELEASE.md). All five first playable ASC slices have now been delivered. This does not complete the original multi-day, multi-region campaign scenario or native/full release acceptance. Latest candidate RC38E; published GitHub binary baseline remains RC36B. Next priority: preserve standalone release assets, native profiling/compatibility and completion of unmet ASC requirements rather than declare v1.0.0 or invent a new milestone.
 
 ## Vision and working rules
 
