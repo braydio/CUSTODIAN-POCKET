@@ -207,3 +207,6 @@ Historical next step: RC36C Relic Warden progression from published RC36B (super
 
 
 **RC40C inherited persistence regressions:** [Nine supplementary host passes](releases/rc40c/regression-persistence/README.md). Original inventory preserved; 33 failed suites still unclosed, timeout and historical sources unresolved. No runtime correction; broader regional endurance, native and binary publication remain open.
+
+
+**RC40C regression interface batch:** [Evidence](releases/rc40c/regression-interface/README.md). Persistence and courier supplementary passes; 11 cumulative, 31 remaining original failures. Presentation cadence passed, attack-camera assertion unresolved. Historical source retrieval, timeout, broader endurance, native and binary publication remain open. Original inventory unchanged.

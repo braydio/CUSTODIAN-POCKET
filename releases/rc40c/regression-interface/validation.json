@@ -1,0 +1,45 @@
+{
+  "baseline": "RC40C",
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "additional_pass": [
+    "test_persistence.py",
+    "test_courier.py"
+  ],
+  "cumulative_supplementary_pass": 11,
+  "remaining_original_failures": 31,
+  "executions": {
+    "persistence": 1,
+    "courier": 1,
+    "presentation_initial": "interrupted_no_receipt",
+    "presentation_retry": 1,
+    "persistence_identity": 0,
+    "courier_navigation": 1,
+    "courier_current": 0,
+    "presentation_diagnostic": 1,
+    "presentation_speed": 1
+  },
+  "cadence": {
+    "hz": [
+      15,
+      30,
+      60
+    ],
+    "steps": 30,
+    "walk_px": 135,
+    "run_px": 240
+  },
+  "presentation_remaining": "attack-camera assertion",
+  "runtime_modified": false,
+  "migration_archives_retrieved": 0,
+  "migration_executed": 0,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1iBmykB_t0xMFMhFyDBubjwCdou9btDeb/view",
+    "sha256": "8bdcac49221a442753e468323369e1811eb99ed973f7e3eb9d577a1896a3182e",
+    "bytes": 14392
+  }
+}
