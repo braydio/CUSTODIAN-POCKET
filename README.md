@@ -2,6 +2,8 @@
 
 ## Development handoff
 
+- **[RC40C qualification closure](releases/rc40c/qualification-closure/README.md)** — fixed cartridge; naturally earned Vanguard and friendly territory, independent cold restore, 24,300 further ticks and three additional raids; regression execution backlog closed, acceptance still open.
+
 - **[RC40C — Native Qualification and Campaign Completion (latest delivered host candidate)](releases/rc40c/RELEASE.md)** — natural electronics manufacture after paid industrial recovery, all remaining inherited suites attempted, exact clean rebuild; native and full regression acceptance open.
 
 - **[RC40B — Regression Reconciliation](releases/rc40b/RELEASE.md)** — six targeted probes, both research tiers earned, exact clean rebuild; broad regression and native acceptance open.

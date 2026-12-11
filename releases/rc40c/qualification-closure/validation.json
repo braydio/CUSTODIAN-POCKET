@@ -1,0 +1,106 @@
+{
+  "baseline": "RC40C",
+  "rom_sha256": "9bc33dbc19c1f8f4b46afe22fcc9c8dbec8a164a29720672fce596a41fc82855",
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "runtime_modified": false,
+  "exact_archive_retest": true,
+  "natural_campaign": {
+    "production_input": true,
+    "raw_resource_grants": false,
+    "research_tiers": 2,
+    "relics": 4,
+    "additional_metal_collected": 9,
+    "manual_raw_replenishment": true,
+    "sentinel_salvage_earned": 1,
+    "factory_repaired_hp": [
+      0,
+      8
+    ],
+    "retrofit_paid": {
+      "raw": 3,
+      "metal": 3,
+      "electronics": 2
+    },
+    "vanguard_paid": {
+      "raw": 3,
+      "metal": 4,
+      "electronics": 2,
+      "sentinel_salvage": 1
+    },
+    "vanguard_spawn_hp": 8,
+    "vanguard_spawn_charge": 1200,
+    "deployment": {
+      "origin_sector": 9,
+      "destination_sector": 10,
+      "destination_tile": [
+        65,
+        69
+      ],
+      "initial_influence": 94,
+      "final_influence": 140,
+      "owner": 2,
+      "final_charge": 1127,
+      "final_unit_hp": 8
+    },
+    "cold_process_restore": true,
+    "raids_at_checkpoint": 2,
+    "raids_after_continuation": 5,
+    "additional_raids": 3,
+    "continuation_ticks": 24300,
+    "player_hp": 100,
+    "indefinite_unattended_throughput_verified": false,
+    "territory_after_continuation_verified": false
+  },
+  "host_persistence": {
+    "reconciled_probe_pass": true,
+    "interruption_boundaries": 6768
+  },
+  "production_combat_camera": {
+    "eight_inputs_pass": true,
+    "cardinal_attack_families": 4,
+    "steps_per_attack": 7,
+    "max_sampled_camera_lag_px": 2
+  },
+  "regression_inventory": {
+    "scripts": 79,
+    "mixed_candidate_results": true,
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "interrupted": 0,
+    "blocked_missing_exact_historical_sources": 2,
+    "not_run": 0
+  },
+  "latest_retry_results": {
+    "pass": [
+      "test_ce1.py",
+      "test_ce2.py",
+      "test_collision_alignment.py",
+      "test_manufacturing.py",
+      "test_rc2.py"
+    ],
+    "fail": [
+      "test_rc1.py",
+      "test_ce2b.py",
+      "test_courier.py",
+      "test_rc19.py",
+      "test_rc20.py",
+      "test_rc3_campaign.py"
+    ],
+    "timeout": [
+      "test_acceptance.py"
+    ],
+    "earlier_raw_fail": [
+      "test_persistence.py",
+      "test_presentation.py"
+    ]
+  },
+  "native_executed": false,
+  "full_acceptance": false,
+  "github_release_binary_publication": false,
+  "personal_save_used": false,
+  "evidence_archive_sha256": "4c2dd69c0acdffd63a081975b14d3076c11f67adf0e300a036e4ab6dff642999",
+  "executed_probe_sha256": "4db05c91b83f8ef2e16f09257303a8c89fecb00b1465fbb6ee8b8ebfda55573b",
+  "final_transcript_sha256": "e4f75c691ac8283a39de8f43381832d96555ab8ef93f6fd48b135788417cf868",
+  "full_inventory_sha256": "0f47bffa39a1d5f05a9824ac466a5a24d7337e7235217179e28ed70c97b5e314"
+}

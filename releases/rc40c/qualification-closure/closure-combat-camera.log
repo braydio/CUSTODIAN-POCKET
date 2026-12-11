@@ -1,0 +1,8 @@
+input_dir=0 attack_dir=0 steps=7 peak_displacement=2 peak_camera_lag=0 final_offset=0,0 settled=1
+input_dir=1 attack_dir=2 steps=7 peak_displacement=3 peak_camera_lag=0 final_offset=0,0 settled=1
+input_dir=2 attack_dir=2 steps=7 peak_displacement=3 peak_camera_lag=0 final_offset=0,0 settled=1
+input_dir=3 attack_dir=4 steps=7 peak_displacement=3 peak_camera_lag=2 final_offset=0,0 settled=1
+input_dir=4 attack_dir=4 steps=7 peak_displacement=3 peak_camera_lag=2 final_offset=0,0 settled=1
+input_dir=5 attack_dir=6 steps=7 peak_displacement=3 peak_camera_lag=0 final_offset=0,0 settled=1
+input_dir=6 attack_dir=6 steps=7 peak_displacement=3 peak_camera_lag=0 final_offset=0,0 settled=1
+input_dir=7 attack_dir=0 steps=7 peak_displacement=2 peak_camera_lag=0 final_offset=0,0 settled=1

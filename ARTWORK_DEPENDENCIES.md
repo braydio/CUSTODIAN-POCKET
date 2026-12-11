@@ -45,6 +45,9 @@ RC39E release hardening adds integrated acceptance tests and version identity on
 
 RC40A qualification changes release identity and host tests only; no new artwork contracts or approvals.
 
+
+RC40C qualification closure changes tests/evidence only; runtime and artwork contracts unchanged. Native visual review remains open.
+
 ## Active asset requests
 
 | ID | Asset | Introduced | Runtime footprint | Priority | Status | Specification / handoff |

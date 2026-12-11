@@ -1,0 +1,13 @@
+menus: disabled Continue on blank flash, explicit New Game confirm/cancel, saving feedback, Resume, return-to-title confirm/cancel, Continue passed
+payload: 7887 bytes, CRC 0fd3b983
+mode=2 hash=0fd3b983 expected=0fd3b983 len=7887 expected=7887
+round trip: all packed arrays/scalars/active enemies, 600-tick deterministic continuation passed
+active attack: stance drift, exact animation phase and recovery round trip passed
+corruption: magic, version, schema, generation, length, CRC, payload, CRC-correct truncated RLE, both banks invalid passed
+interruption test: 6768 erase/program operations
+interrupted writes: all 6768 fault boundaries preserved prior bank, successful retry selected new bank
+dense synthetic state: 77126 bytes
+capacity: oversized synthetic state rejected before any erase/program; both banks unchanged
+flash guards: aliased bank and unsupported chip refused before writes, cached checkpoint corruption rechecked before erase
+generation rollover ordering passed
+cold process: saved 128 KiB flash image restored after independent process start

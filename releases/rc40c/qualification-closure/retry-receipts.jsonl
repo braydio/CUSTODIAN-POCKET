@@ -1,0 +1,14 @@
+{"test":"test_persistence.py","status":"fail","exit_code":1,"seconds":21.43,"batch":"earlier closure"}
+{"test":"test_presentation.py","status":"fail","exit_code":1,"seconds":21.48,"batch":"earlier closure"}
+{"test":"test_ce1.py","status":"pass","exit_code":0,"seconds":22.89,"source":"exact RC40C archive","timeout_seconds":75}
+{"test":"test_collision_alignment.py","status":"pass","exit_code":0,"seconds":22.33,"source":"exact RC40C archive","timeout_seconds":32}
+{"test":"test_ce2.py","status":"pass","exit_code":0,"seconds":23.1,"source":"exact RC40C archive","timeout_seconds":32}
+{"test":"test_rc1.py","status":"fail","exit_code":1,"seconds":22.2,"source":"exact RC40C archive","timeout_seconds":32}
+{"test":"test_ce2b.py","status":"fail","exit_code":1,"seconds":23.31,"source":"exact RC40C archive","timeout_seconds":32}
+{"test":"test_manufacturing.py","status":"pass","exit_code":0,"seconds":22.11,"source":"exact RC40C archive","timeout_seconds":32}
+{"test":"test_courier.py","status":"fail","exit_code":1,"seconds":23.78,"source":"exact RC40C archive","timeout_seconds":32}
+{"test":"test_rc2.py","status":"pass","exit_code":0,"seconds":20.91,"source":"exact RC40C archive","timeout_seconds":32}
+{"test":"test_rc19.py","status":"fail","exit_code":1,"seconds":23.21,"source":"exact RC40C archive","timeout_seconds":32}
+{"test":"test_rc20.py","status":"fail","exit_code":1,"seconds":20.58,"source":"exact RC40C archive","timeout_seconds":32}
+{"test":"test_rc3_campaign.py","status":"fail","exit_code":1,"seconds":20.68,"source":"exact RC40C archive","timeout_seconds":32}
+{"test":"test_acceptance.py","status":"timeout","exit_code":null,"seconds":33.17,"source":"exact RC40C archive","timeout_seconds":32}
