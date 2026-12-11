@@ -3,16 +3,37 @@
   "release": "https://github.com/braydio/CUSTODIAN-POCKET/releases/tag/v1.0.0-rc36b",
   "rom_sha256": "8379c59d3b621cff8b823c0a5a9d25e4a1f0ad01a410485c15c0d3484c840a01",
   "emulator": "mGBA-Qt 0.10.5",
+  "save_profile": "portable.ini plus [override.CUDO] savetype=FLASH1M in an isolated disposable configuration",
+  "diagnostic_flash_id": "0x1362",
+  "diagnostic_checkpoint": "available",
   "fixture": "rc28/fixtures/disposable-v42-pinned.sav",
   "fixture_sha256_before": "79d53428c16834a8667ea6b35f896dfb25bc646e83af21fc2c82385aae396c65",
-  "fixture_sha256_after": "79d53428c16834a8667ea6b35f896dfb25bc646e83af21fc2c82385aae396c65",
-  "persistent_save_touched": false,
-  "rom_launch": "pass: mGBA opened the ROM at 60 FPS",
-  "save_file_opened_by_emulator": true,
-  "continue_campaign": "blocked: title screen displayed Flash unavailable; Continue did not load the campaign",
-  "cold_save_reload": "not run: campaign could not be loaded",
-  "isolated_flash1m_override_attempted": true,
-  "result": "incomplete",
-  "emulator_closed": true,
-  "capture": "native-launch.png"
+  "native_save_sha256_after_v43_save": "c269db450ddfcf8aeefc4f53f7d948816fcc023a087b0ed130c881ce364842d6",
+  "cold_reload_save_sha256": "c269db450ddfcf8aeefc4f53f7d948816fcc023a087b0ed130c881ce364842d6",
+  "banks_after_cold_reload": [
+    {"slot": 0, "version": 42, "generation": 1, "payload_bytes": 7728, "crc_valid": true, "committed_valid": true},
+    {"slot": 1, "version": 43, "generation": 2, "payload_bytes": 7761, "crc_valid": true, "committed_valid": true}
+  ],
+  "result": {
+    "rom_launch": "pass",
+    "v42_checkpoint_detected": "pass",
+    "continue_into_gameplay": "pass",
+    "native_v42_to_v43_save": "pass",
+    "mgbA_closed_before_cold_reopen": true,
+    "cold_reopen_checkpoint_detected": "pass",
+    "continue_after_cold_reopen": "pass",
+    "civic_and_quest_details_checked_natively": false,
+    "ruin_recovery_and_reward_checked_natively": false,
+    "authentic_campaign_available": false,
+    "persistent_user_save_touched": false,
+    "emulator_closed_after_test": true,
+    "full_native_acceptance": "incomplete"
+  },
+  "captures": {
+    "initial_flash_unavailable": "native-launch.png",
+    "diagnostic_raw_id": "native-flash-id.png",
+    "cold_reload_title": "native-cold-reload-title.png",
+    "cold_reload_gameplay": "native-cold-reload-field.png"
+  },
+  "disposable_run_directory": "/tmp/rc36b-test-home/.local/share/custodian-outpost/rc36b-flash-tests/acceptance-CVflgvwH"
 }
