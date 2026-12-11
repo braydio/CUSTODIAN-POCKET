@@ -1,0 +1,65 @@
+{
+  "candidate": "RC39E",
+  "parent_rom_sha256": "354dc04c920f99d92505a500bf60e63454628a944a4ad865a678308c195bf314",
+  "parent_source_sha256": "fa22e7a7fba18d2834555d2f162bd9101fbdce14f96cca83be8614d1661b5b24",
+  "rom_sha256": "79bd9557f0b1faf81c186f86ccb54fbfe914cc3d851233039b4b6eac423ad91e",
+  "source_sha256": "79bb29413cc302fa34f4e41af228d535365a9d33a47509bdb199a2f9460a7dfb",
+  "rom_bytes": 16777216,
+  "source_bytes": 46659548,
+  "source_entries": 1479,
+  "header_revision": 56,
+  "save_version": 46,
+  "ewram_bytes": 250676,
+  "iwram_code_bytes": 21808,
+  "iwram_bss_bytes": 2356,
+  "iwram_safe_limit": 24576,
+  "zip_crc": true,
+  "clean_archive_rebuild_exact": true,
+  "historical_fixtures_unchanged": true,
+  "tests": [
+    "test_rc39e.py passed standalone",
+    "test_fracture.py passed initial and clean rebuild"
+  ],
+  "scenario": {
+    "ticks_per_run": 24300,
+    "seeded_intel_and_reserves_each_night": true,
+    "checkpoint_reset_load": true,
+    "unprotected": {
+      "raw": [
+        52,
+        106,
+        160
+      ],
+      "metal": [
+        24,
+        45,
+        45
+      ],
+      "scheduled_launches": 3,
+      "depot_disabled": true,
+      "missions_arrived": 2,
+      "turret_hp": 8,
+      "defeated": 5
+    },
+    "protected": {
+      "raw": [
+        52,
+        106,
+        160
+      ],
+      "metal": [
+        24,
+        51,
+        60
+      ],
+      "scheduled_launches": 3,
+      "missions_arrived": 2,
+      "turret_hp": 8,
+      "defeated": 2
+    }
+  },
+  "native_executed": false,
+  "full_acceptance": false,
+  "github_binary_publication": false,
+  "personal_save_used": false
+}
