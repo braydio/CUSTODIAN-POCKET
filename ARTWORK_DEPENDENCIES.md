@@ -1,6 +1,6 @@
 # Artwork dependencies — CUSTODIAN: Outpost
 
-**Canonical cross-thread handoff | Gameplay baseline: RC35F.1 | Updated 2026-12-10**
+**Canonical cross-thread handoff | Gameplay baseline: RC36B candidate | Updated 2026-12-10**
 
 This is the live artwork request queue for the gameplay and artwork development threads. Feature development proceeds independently of artwork production; provisional sprites are permitted until approved replacements are integrated. The previous alternating-turn cadence is superseded by the two parallel threads. The detailed art-series specifications remain in force.
 
@@ -110,6 +110,10 @@ Status vocabulary: queued → requested → modeling → review → approved →
 - Base exports match existing footprints and palette constraints; taller visual layers need explicit depth/occlusion support. Preserve anchors, transparent background, ports and collision. Animation follows the simulation.
 - Use the detailed [ART-S01 manifest](docs/art/ART-S01_MANIFEST.md) for asset specifications and measured acceptance gates. Retain editable masters and generated exports in GitHub or a durable linked store; never treat a chat-only preview as the master.
 - Full source checkout and binary backup are still incomplete; current release records are delta-based. Native mGBA acceptance remains pending.
+
+## RC36A / RC36B frontier additions
+
+RC36A reuses four existing commercial relic tiles with runtime population dots; no new independent civilian actor or structure family. RC36B adds four provisional non-blocking frontier ruin markers, recovered/guarded visual states, sparse regional ground detail, and existing stair/bridge wayfinding. [Concrete RC36B art contracts](docs/art/RC36B_ART_REQUIREMENTS.md). Host captures only; editable masters and native review pending. Preserve prior approval and production statuses.
 
 ## Reference links
 
