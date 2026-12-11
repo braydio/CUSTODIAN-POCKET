@@ -1,0 +1,16 @@
+V27 REQUEST target=12573 raid=3->3 active=0 hp=100 exit134
+V28 interact(63,74,0) failed exit134
+V29 REQUEST target=12740 raid=3->4 active=1 hp=100
+V29 HUNT n=0 actor=5 hp=0 player=100->73 salvage=3 active=0
+V29 SALVAGE 0->3 targetHP=8 exit0
+V29 MISSION stock=5/4/2 salvage=3
+V29 MISSION unit=2 charge=1200 target=32,95 distance=192
+V29 MISSION result sector=9 hp=8 charge=1016 order=7 exit0
+V30 ascendancy_ready assertion failed exit134
+V31 ascendancy_ready assertion failed exit134
+V32 interact(60,70,L) failed exit134
+V33 NEW FAB a=12108 raw=8 out=0 power=2 b=12364 raw=8 out=0 power=2
+V33 INTEGRATED held=4 industry=3 protected=4 night=3 links=2 home=1 missions=2 warden=1 charter=0 ready=1 clock=1787
+V33 CLAIM UI flag=1 tab=8 page=10 exit0
+V33 INTEGRATED held=4 industry=3 protected=4 night=3 links=2 home=1 missions=2 warden=1 charter=1 ready=1 clock=1789
+V33 CHARTER COLD PASS exit0

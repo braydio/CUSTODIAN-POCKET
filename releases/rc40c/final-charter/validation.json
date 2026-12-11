@@ -1,0 +1,162 @@
+{
+  "baseline": "RC40C",
+  "runtime_modified": false,
+  "rom_sha256": "9bc33dbc19c1f8f4b46afe22fcc9c8dbec8a164a29720672fce596a41fc82855",
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "variants": [
+    {
+      "probe": 27,
+      "compile": 0,
+      "raid": 134,
+      "reason": "no raid admission",
+      "recovered_hp": 100
+    },
+    {
+      "probe": 28,
+      "compile": 0,
+      "raid": 134,
+      "reason": "central turret interaction inaccessible"
+    },
+    {
+      "probe": 29,
+      "compile": 0,
+      "raid": 0,
+      "mission": 0
+    },
+    {
+      "probe": 30,
+      "compile": 0,
+      "claim": 134,
+      "reason": "readiness"
+    },
+    {
+      "probe": 31,
+      "compile": 0,
+      "claim": 134,
+      "reason": "readiness"
+    },
+    {
+      "probe": 32,
+      "compile": 0,
+      "claim": 134,
+      "reason": "legacy fab interaction inaccessible"
+    },
+    {
+      "probe": 33,
+      "compile": 0,
+      "claim": 0,
+      "reload": 0
+    }
+  ],
+  "raid": {
+    "requested_turret": [
+      68,
+      99
+    ],
+    "production_context_action": 5,
+    "raid_number": [
+      3,
+      4
+    ],
+    "player_hp": [
+      18,
+      100,
+      73
+    ],
+    "sentinel_salvage": [
+      0,
+      3
+    ],
+    "kills": [
+      3,
+      6
+    ],
+    "target_hp": 8,
+    "player_assisted": true,
+    "autonomous_survival_pass": false,
+    "paid_combat_repair_pass": false
+  },
+  "second_mission": {
+    "unit_slot": 2,
+    "sector": 9,
+    "destination": [
+      32,
+      95
+    ],
+    "hp": 8,
+    "charge": 1016,
+    "order": 7,
+    "missions": 2
+  },
+  "paid_industry": [
+    {
+      "sector": 10,
+      "solar": [
+        74,
+        94
+      ],
+      "fab": [
+        76,
+        94
+      ],
+      "raw_input": 8
+    },
+    {
+      "sector": 14,
+      "solar": [
+        74,
+        96
+      ],
+      "fab": [
+        76,
+        96
+      ],
+      "raw_input": 8
+    }
+  ],
+  "claim": {
+    "held": 4,
+    "industry": 3,
+    "protected": 4,
+    "night": 3,
+    "links": 2,
+    "home": 1,
+    "missions": 2,
+    "warden": 1,
+    "ready": 1,
+    "clock": 1787,
+    "production_ui": {
+      "page": 10,
+      "tab": 8,
+      "key": "A"
+    },
+    "flag": 1,
+    "cold_flag": 1,
+    "cold_ready": 1,
+    "cold_clock": 1789
+  },
+  "fixtures": {
+    "aegis": "d61071b6ffbe9f01059d1dece87e8f33a0fecde190f6382274c38fc76bb4e67c",
+    "salvage": "fa443b7564bdd599075cf151e440bbbb743996cd5db955e9be64bbcc1932ac31",
+    "mission": "b6fb073030836a284116c4d2960cf3915ad9426c245ada0d408448174117513e",
+    "charter": "5b4bb940bedc60c3ffe97968c0a0079085b00582330197349a084e0300055b30"
+  },
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1Cwba8unA4ZnPGGW_Ayx8URv6r36WqQ9m/view",
+    "sha256": "5cb266a2968b840486fee67d16ae3ed17da6069a487c7550c89d10c21bb01b26",
+    "bytes": 23864,
+    "files": 45,
+    "drive_metadata_sha256_verified": true,
+    "private": true,
+    "archive_in_git": false
+  },
+  "regressions": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "dependency_blocked": 2
+  },
+  "native_executed": false,
+  "github_binary_publication": false,
+  "personal_save_used": false
+}

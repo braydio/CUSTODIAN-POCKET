@@ -198,3 +198,6 @@ Historical next step: RC36C Relic Warden progression from published RC36B (super
 
 
 **RC40C tactical Aegis qualification:** [Evidence](releases/rc40c/tactical-aegis/README.md). Recovery-window Warden victory and independent reward recovery passed; second mission still blocked by salvage, industrial readiness 1/2, Charter unclaimed. Fixed RC40C; remaining qualification blockers unchanged.
+
+
+**RC40C Ascendancy Charter — host milestone complete:** [Final qualification](releases/rc40c/final-charter/README.md). All seven requirements simultaneously passed, production UI claim and independent cold recovery verified. Naturally earned three Sentinel salvage and second remote mission; player-assisted requested raid target survived. Autonomous contested survival and paid combat repairs remain open, as do inherited regression, historical dependency, native mGBA and binary publication gates. Fixed RC40C. Do not repeat completed Charter progression.
