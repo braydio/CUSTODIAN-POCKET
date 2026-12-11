@@ -20,6 +20,19 @@ The exact RC36B archive already contains RC21's anchored Warden in territory.h, 
 4. Add readable HP/phase/guard status and provisional distinct phase visuals; register real native art/animation contracts in ARTWORK_DEPENDENCIES.md. No production art approval claim. Optional Quest Book Chapter VII goals only if supported by real actions; retain IDs 0–23 and claims; verify 32-bit quest mask capacity and unpinned sentinel mapping. Do not make optional achievements prerequisites.
 5. Preserve v43 if all state semantics truly fit. A changed persistent layout or meaning requires v44 and explicit v43/older migrations, with active legacy windup/recovery, existing reward, ruin mask, civic and quests preserved. Do not silently reinterpret six historical Warden bytes. Keep FLASH1M detection safeguard, header code and redundant checkpoint protocol; ship working isolated override instructions; automatic detection compatibility remains independent follow-up.
 
+## Authorized baseline alternative — LLVM 17.0.6 (2026-12-11)
+
+Owner authorized controlled reconstruction in lieu of exact historical binary reproduction. This section supersedes only the exact-parent output-hash gate below; all other scope, safety, regression, packaging and native acceptance gates remain. Prefer the exact historical environment if recovered; its compiler revision and executable bundle are not currently pinned in the release records. Do not modify RC36B release assets or use the diagnostic ROM.
+
+1. Verify the downloaded parent ROM and complete source ZIP against the immutable hashes above, ZIP CRC and entry count. Extract two independent clean copies. Preserve the archive and published ROM untouched.
+2. Pin the working clang/LLD 17.0.6 bundle, including actual llvm-objcopy, compiler resource directory, Python/Pillow versions, host architecture, executable paths, binary SHA256s and toolchain archive/package identities. Record actual build command, flags, environment and linker map/section sizes. Use the same environment for all parent and candidate builds. Never disable the inherited IWRAM safe-stack assertion.
+3. Build both clean parent copies with python3 build.py --packed. Require identical 16 MiB outputs, valid GBA header/CUDO and unchanged FLASH1M safety, and passing inherited memory assertions. Owner-reported initial reconstruction SHA256 is 74afcda79070918e35df40584a4969a7f4f05334d155a4de3533a980defeee6a (7,758,340 differing byte positions versus published ROM); reproduce this fingerprint or explicitly investigate and document any difference before accepting another reconstruction. The published ROM is still the historical reference. Record both hashes, code/data/padding differences where ascertainable, and the reconstructed baseline as a separate artifact, not a replacement release.
+4. Run test_fracture.py and the focused parent regressions listed below on the clean reconstructed baseline, including original serializer/migration and checkpoint fallback fixtures. Native boot/Continue/save/cold Continue on an isolated disposable profile must pass on the reconstructed parent before candidate publication; preferably before source edits. Record pre-existing failures with exact assertions; do not excuse new failures as compiler drift. No personal saves. Keep known historical failures separate from new regressions.
+5. Once clean deterministic reconstruction, memory/header and focused host gates pass, proceed autonomously with CE5 source implementation in the separate implementation copy; no additional owner authorization is required. Keep the baseline native gate outstanding until executed, and do not publish the candidate until it passes. Rebuild candidate twice (including fresh complete ZIP extraction), require byte-identical candidate ROM output and all applicable candidate host gates. Native candidate acceptance remains separate and required before RC36D.
+6. Publish the complete playable 16 MiB RC36C ROM, full source ZIP, SHA256SUMS, validation.json, release notes and pinned build provenance (including how to obtain/reconstruct the exact toolchain and dependency versions). Preserve the runtime delta for audit, not as a substitute for either deliverable. Tag exact release-record commit, redownload and verify all assets. No partial/diagnostic cartridge may be named or released as RC36C.
+
+Current chat backlink: not yet supplied. Original report: system LLVM 23 fails the inherited IWRAM assertion; temporary LLVM 17.0.6 passes parent build and fracture test, but has not yet passed this full revised baseline gate. This is authorization to execute, not a validation receipt or claim of completed RC36C.
+
 ## Reproduce exact parent, then build
 From an authenticated workstation with gh, Python 3, clang (ARM target), ld.lld, llvm-objcopy, Pillow, unzip and zip available. Prior build environment clang 17.0.0; record actual compiler/linker/objcopy versions; if different output do not proceed as if byte-identical. Use a new directory, not the persistent workspace:
 ```bash
@@ -35,6 +48,8 @@ cd parent/rc28
 python3 build.py --packed
 echo '8379c59d3b621cff8b823c0a5a9d25e4a1f0ad01a410485c15c0d3484c840a01  custodian.gba' | sha256sum -c -
 cd "$work/implementation/rc28"
+# Exact hash check above is for the historical reproduction route only.
+# For the authorized alternative, complete the reconstruction gates above instead.
 # Implement and test RC36C here, not in parent/rc28.
 # After implementation:
 python3 build.py --packed
