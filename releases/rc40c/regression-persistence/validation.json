@@ -1,0 +1,40 @@
+{
+  "baseline": "RC40C",
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "supplemental_pass": [
+    "RC27",
+    "RC28",
+    "RC29",
+    "RC30",
+    "RC31",
+    "RC32",
+    "RC33B",
+    "RC33C",
+    "RC33D"
+  ],
+  "remaining_original_failures": 33,
+  "runtime_modified": false,
+  "rc29": {
+    "original_assertion_retained": true,
+    "visible_no_credit_assertion_added": true,
+    "exit": 0
+  },
+  "rc31": {
+    "compiler_optimization": "O0",
+    "exit": 0
+  },
+  "migration": {
+    "archives_retrieved": 0,
+    "executed": 0
+  },
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1T9lm_yli7qinr0OR0J-uMPXv84Ux4R5A/view",
+    "sha256": "37466f57bf9a6fe954a31a59985beae15eaf10779010f57abbc754916a9443d2",
+    "bytes": "15652"
+  }
+}

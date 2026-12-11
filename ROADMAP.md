@@ -204,3 +204,6 @@ Historical next step: RC36C Relic Warden progression from published RC36B (super
 
 
 **RC40C autonomous defense closure:** [Evidence](releases/rc40c/autonomous-defense-closure/README.md). Actual scheduled five-attacker raid; overlapping turrets 19 damage events, target survives at 3/8 HP, automatic daylight maintenance consumes two raw and restores 8/8 HP; independent cold recovery passed. Later raid elsewhere reduces broader readiness, not a global endurance pass. Original Charter preserved. Next inherited regression classification and release validation; fixed RC40C, native/historical/binary blockers unchanged.
+
+
+**RC40C inherited persistence regressions:** [Nine supplementary host passes](releases/rc40c/regression-persistence/README.md). Original inventory preserved; 33 failed suites still unclosed, timeout and historical sources unresolved. No runtime correction; broader regional endurance, native and binary publication remain open.
