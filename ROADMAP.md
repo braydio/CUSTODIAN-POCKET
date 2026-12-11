@@ -210,3 +210,6 @@ Historical next step: RC36C Relic Warden progression from published RC36B (super
 
 
 **RC40C regression interface batch:** [Evidence](releases/rc40c/regression-interface/README.md). Persistence and courier supplementary passes; 11 cumulative, 31 remaining original failures. Presentation cadence passed, attack-camera assertion unresolved. Historical source retrieval, timeout, broader endurance, native and binary publication remain open. Original inventory unchanged.
+
+
+**RC40C presentation and raid regression batch:** [Evidence](releases/rc40c/regression-presentation-raid/README.md). Presentation reconciled under documented camera tracking contract; 12 supplemental passes, 30 original failures unresolved. RC1 current UI passes but raid assertion fails; RC3 executes three cycles with two raids, retains failed three-raid assertion. Original 34/42/1/2 unchanged. Next scheduler ingress/eligibility; historical archive retrieval, broader endurance, native and binary publication remain open.

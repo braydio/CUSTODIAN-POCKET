@@ -1,0 +1,63 @@
+{
+  "baseline": "RC40C",
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "supplementary_new": [
+    "test_presentation.py"
+  ],
+  "supplementary_total": 12,
+  "remaining_original_failures": 30,
+  "executions": {
+    "rc1_original": 1,
+    "rc1_current": 1,
+    "rc3_original": 124,
+    "rc3_O0": 1,
+    "attack_diagnostic": 1,
+    "attack_current": 0
+  },
+  "rc1": {
+    "current_physical_input": true,
+    "ui_pass": true,
+    "full_pass": false,
+    "remaining": "scheduled raid assertion"
+  },
+  "rc3": {
+    "ticks": 24356,
+    "raids": 2,
+    "expected": 3,
+    "metal": 48,
+    "hp": 100,
+    "full_pass": false
+  },
+  "presentation": {
+    "legacy_input": true,
+    "camera_hold_superseded": "RC33E_RELEASE_NOTES.md",
+    "attack_duration_and_recovery_retained": true,
+    "foreground_cache_pixel_decisions": 2615040,
+    "optional_historical_renderer_parity": false
+  },
+  "migration": {
+    "alternate_tags_404": [
+      "v1.0.0-rc35f1",
+      "v1.0.0-rc35f-1",
+      "v1.0.0-rc35f",
+      "rc35f.1"
+    ],
+    "archives_retrieved": 0,
+    "executed": 0
+  },
+  "runtime_modified": false,
+  "rom_sha256": "9bc33dbc19c1f8f4b46afe22fcc9c8dbec8a164a29720672fce596a41fc82855",
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "evidence": {
+    "url": "https://drive.google.com/file/d/19KlXkhB0gYpxacXb-vLGj7dEGFNs2AkQ/view",
+    "sha256": "61040e4b6a1e2f590ba2b15f2c52d72dce11c4ddedcc49800e84beb25fef9e5c",
+    "bytes": 19484
+  },
+  "native_executed": false,
+  "github_binary_publication": false
+}
