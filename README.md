@@ -2,6 +2,8 @@
 
 ## Development handoff
 
+- **[RC40C overlapping defense and regional logistics](releases/rc40c/overlapping-defense-logistics/README.md)** — paid physical cargo route delivers 60 lifetime metal, 72 additional production across three cycles; rewired controlled raid also produces 72, but target destroyed and no repair. Full defensive acceptance open.
+
 - **[RC40C contested electrical qualification](releases/rc40c/contested-industrial/README.md)** — repaired disconnected grid through paid battery/solar construction; five scheduled attackers, seven actual defensive damage points, targeted turret disabled, no repair, 51 additional metal; full contested acceptance remains open. Complete executable evidence in verified private Drive archive.
 
 - **[RC40C Protected Industrial Sovereignty](releases/rc40c/protected-industrial/README.md)** — 65 naturally produced metal over three idle cycles, both turrets continuously powered, paid autonomous maintenance, friendly territory retained; no new raids in continuation. Fixed cartridge.

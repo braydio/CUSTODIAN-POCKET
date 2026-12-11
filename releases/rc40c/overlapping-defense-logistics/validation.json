@@ -1,0 +1,115 @@
+{
+  "baseline": "RC40C",
+  "rom_sha256": "9bc33dbc19c1f8f4b46afe22fcc9c8dbec8a164a29720672fce596a41fc82855",
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "runtime_modified": false,
+  "variant_exit_codes": [
+    {
+      "compile": 0,
+      "build": 134
+    },
+    {
+      "compile": 0,
+      "build": 134
+    },
+    {
+      "compile": 0,
+      "build": 0,
+      "replay": 0
+    },
+    {
+      "compile": 0,
+      "build": 134
+    },
+    {
+      "compile": 0,
+      "build": 0,
+      "replay": 0
+    }
+  ],
+  "route": {
+    "source": [
+      66,
+      75
+    ],
+    "destination": [
+      55,
+      79
+    ],
+    "sectors": [
+      10,
+      9
+    ],
+    "vehicle": "paid light",
+    "quantity": 6,
+    "production_menu": true
+  },
+  "variant3": {
+    "checkpoint_sha256": "f394acc7cb9bcc5342226177ee6adc1790c2e0859c42812ab65b272add4e9512",
+    "ticks": 24300,
+    "production": [
+      24,
+      24,
+      24
+    ],
+    "delivered_before": 24,
+    "delivered_after": 36,
+    "dest_delta": 36,
+    "outbound_cell_transitions": 90,
+    "raids": 0,
+    "repair_stock": 20,
+    "repair_consumed": 0,
+    "target_grid_isolated": true
+  },
+  "variant5": {
+    "checkpoint_sha256": "c23573b9c55175d5433119fce170e417cd436a34dd7442148ca84594c801c9f7",
+    "ticks": 24300,
+    "controlled_intelligence": true,
+    "direct_spawn": false,
+    "grid": 8898,
+    "day_generation": 12,
+    "night_demand": 6,
+    "battery_capacity": 21600,
+    "discharge_rate": 8,
+    "charge_at_checkpoint": 0,
+    "precharge_gate_met": false,
+    "launch_tick": 94050,
+    "attackers": 5,
+    "origin": 5,
+    "raid_ticks": 500,
+    "target_unpowered_raid_ticks": 282,
+    "west_turret_damage": 12,
+    "target_final_hp": 0,
+    "repair_consumed": 0,
+    "production": [
+      31,
+      27,
+      14
+    ],
+    "delivered_after": 12,
+    "dest_delta": 12,
+    "final_dest_stock": 60,
+    "fabricator_hp": 8,
+    "sector10_owner": 2,
+    "player_hp": 100
+  },
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1H1PSTe_9RCFgyyQOojx8yZ-KTJmI8XAn/view",
+    "sha256": "cd35e293f5f1045164d51eaf0c1c6ffa255d28124b7445c42e58a7952e0f6165",
+    "bytes": 19984,
+    "files": 23,
+    "drive_sha256_verified": true,
+    "private": true,
+    "full_archive_in_git": false
+  },
+  "full_defensive_acceptance": false,
+  "third_region_acquired": false,
+  "native_executed": false,
+  "github_binary_publication": false,
+  "regressions": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "dependency_blocked": 2
+  }
+}

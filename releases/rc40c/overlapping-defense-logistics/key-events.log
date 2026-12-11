@@ -1,0 +1,9 @@
+V3 OVERLAP cycle=1 metal_net=24 production=24 total_ship=24 dest=48 moves=60 target_min=8 target_final=8 workshop_stock=20 paid=0 target_off=0 fab=8 raids=0 owner=2 hp=100
+V3 OVERLAP cycle=2 metal_net=24 production=24 total_ship=36 dest=60 moves=30 target_min=8 target_final=8 workshop_stock=20 paid=0 target_off=0 fab=8 raids=0 owner=2 hp=100
+V3 OVERLAP cycle=3 metal_net=24 production=24 total_ship=36 dest=60 moves=0 target_min=8 target_final=8 workshop_stock=20 paid=0 target_off=0 fab=8 raids=0 owner=2 hp=100
+V5 REWIRE FINAL ingress=0 grid=8898 day=12 night=6 cap=21600 rate=8 charge=0 target_power=2 west_power=2
+V5 LAUNCH tick=94050 target=9535 attackers=5 origin=5
+V5 OVERLAP cycle=1 metal_net=31 production=31 total_ship=12 dest=60 moves=30 target_min=0 target_final=0 workshop_stock=20 paid=0 target_off=282 fab=8 raids=1 owner=2 hp=100
+V5 OVERLAP cycle=2 metal_net=27 production=27 total_ship=12 dest=60 moves=0 target_min=0 target_final=0 workshop_stock=20 paid=0 target_off=0 fab=8 raids=1 owner=2 hp=100
+V5 OVERLAP cycle=3 metal_net=14 production=14 total_ship=12 dest=60 moves=0 target_min=0 target_final=0 workshop_stock=20 paid=0 target_off=0 fab=8 raids=1 owner=2 hp=100
+V5 FINAL raids=1 raidticks=500 production=72 delivered=12 dest_delta=12 repairs=0 target=0
