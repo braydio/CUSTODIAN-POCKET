@@ -1,6 +1,6 @@
 # CUSTODIAN: Outpost — Master development roadmap
 
-Baseline: RC35F.1 — The Operator's Quest Book (2026-12-10). Exact RC35F parent verified; final ARM packed build and Fracture checks passed; focused quest host fixture passed before minor heading/spacing refinement; v41 with v40 migration tested. Final host rerun timed out, native acceptance, advanced quest coverage, full regression, clean rebuild and natural campaign pending. RC36A next; original RE1–RE5 and CE1–CE5 authoritative.
+Last recorded predecessor: RC35F.1 — The Operator's Quest Book (2026-12-10). Exact RC35F parent verified; final ARM packed build and Fracture checks passed; focused quest host fixture passed before minor heading/spacing refinement; v41 with v40 migration tested. Final host rerun timed out, native acceptance, advanced quest coverage, full regression, clean rebuild and natural campaign pending. RC36A is a built host-verified candidate pending owner acceptance; original RE1–RE5 and CE1–CE5 authoritative.
 
 ## Vision and working rules
 
@@ -100,7 +100,7 @@ RC35D, RC35D.1, RC35E and RC35F first slices delivered; RC35F.1 first slice deli
 
 ### RC36 — Living civilization, exploration and regional progression
 
-- RC36A: living outposts/settlements, regional activity and population presentation; meaningful reasons to build, supply and defend each region. Bounded simulation, no decorative claims of autonomous settlement economy.
+- RC36A ([candidate delivered](releases/rc36a/RELEASE.md); native acceptance and binary publication pending): four opt-in licensed civilian workshops, powered local logistics terminals, real stock-consuming dawn batches, route reserve protection, territorial risk, workforce capacity 1–3 batches/day, Civic status interface, Chapter V and v42 migration from original v41 serializer. Clean packed rebuild matched. Independent citizens, bespoke settlement construction/art, richer supply planning and natural balance remain follow-up scope. [Validation](releases/rc36a/validation.json).
 - RC36B: environmental diversity, ridge and crossing improvements, discoverable ruins, exclusive regional technology, exploration relics, unique research and guarded sites.
 - RC36C: Warden guardian progression with recognizable phases, telegraphs, recovery windows, distinctive art, guarded territory and exclusive rewards; deterministic boss status, exactly-once unlocks, defeat/reset/recovery and no permanent softlocks.
 - RC36D: regional operations dashboard with world map, routes, depots, vehicles, trade stations, risk, stocks, demand, throughput, priorities, restoration status and actionable management. 240x160 readability and consistent menu pause. Refine onboarding, economy, controls, camera, contextual sprint and punch responsiveness; keep routine notices outside central play area.
@@ -139,4 +139,4 @@ See [live queue](ARTWORK_DEPENDENCIES.md), [3D production roadmap](docs/art/3D_P
 - [RC33D release](releases/rc33d/RELEASE.md) and [validation](releases/rc33d/validation.json)
 - [Artwork dependencies](ARTWORK_DEPENDENCIES.md)
 
-Next: RC36A Living Civilization; extend Quest Book alongside regional, military and Ascendancy features, preserve outstanding industrial, logistics, equipment, combined-arms and UX-11–15 scope, RC36–38, parallel cinematic remaster and independent playtesting. Native acceptance remains pending.
+Next: owner native launch and live-save acceptance of RC36A, plus binary asset publication; then RC36B environmental diversity and exploration. Continue Quest Book alongside regional, military and Ascendancy features, preserve outstanding industrial, logistics, equipment, combined-arms and UX-11–15 scope, RC36–38, parallel cinematic remaster and independent playtesting. Native acceptance remains pending.
