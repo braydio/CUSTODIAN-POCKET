@@ -1,0 +1,11 @@
+V10 HOME=12 WARDEN sector=6 hp=32 phase=0 reward=0 salvage=0
+V10 SECTOR 12 owner=0 influence=100 camp=0
+V11 HOME result owner=2 influence=200 grid=12571 gen=4 night=3 charge=705 alloc=2
+V11 exit=134
+V12 HOME result owner=2 influence=200 grid=12571 gen=4 night=3 charge=1183 alloc=2
+V12 exit=134
+V13 HOME scratch solar=28,96
+V13 BUILT 28,96 type=11 hp=6 clock=1183 inv=0/2/11/0
+V13 HOME result owner=2 influence=200 grid=12316 gen=8 night=3 charge=8101 alloc=2
+V13 INTEGRATED held=4 industry=1 protected=3 night=2 links=2 home=0 missions=1 warden=0 charter=0 ready=0 clock=3085
+V14 HOME COLD owner=2 influence=200 charge=8101 alloc=2

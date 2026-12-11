@@ -1,0 +1,114 @@
+{
+  "baseline": "RC40C",
+  "runtime_modified": false,
+  "rom_sha256": "9bc33dbc19c1f8f4b46afe22fcc9c8dbec8a164a29720672fce596a41fc82855",
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "integrated_fixture_sha256": "bff9e82e39dfefae92f7e8dc1c01ed78f86b1f0343b709eb1689a10cb538b0e9",
+  "home_fixture_sha256": "4bbdaf8aad68228af21165a8785d290c9bcb0cdac127041977f841968071d633",
+  "home_sector": 12,
+  "variants": [
+    {
+      "probe": 10,
+      "compile": 0,
+      "execute": 0,
+      "scope": "full cycle observation"
+    },
+    {
+      "probe": 11,
+      "compile": 0,
+      "execute": 134,
+      "charge": 705
+    },
+    {
+      "probe": 12,
+      "compile": 0,
+      "execute": 134,
+      "charge": 1183
+    },
+    {
+      "probe": 13,
+      "compile": 0,
+      "execute": 0,
+      "charge": 8101
+    },
+    {
+      "probe": 14,
+      "compile": 0,
+      "execute": 0,
+      "scope": "independent home checkpoint reload"
+    }
+  ],
+  "paid_builds": [
+    {
+      "type": "solar",
+      "xy": [
+        27,
+        98
+      ]
+    },
+    {
+      "type": "turret",
+      "xy": [
+        29,
+        98
+      ]
+    },
+    {
+      "type": "battery",
+      "xy": [
+        29,
+        99
+      ]
+    },
+    {
+      "type": "solar",
+      "xy": [
+        28,
+        96
+      ]
+    }
+  ],
+  "home": {
+    "owner": 2,
+    "influence": 200,
+    "grid": 12316,
+    "day_generation": 8,
+    "night_demand": 3,
+    "charge": 8101,
+    "allocation": 2
+  },
+  "readiness": {
+    "held": 4,
+    "industry": 1,
+    "protected": 3,
+    "night": 2,
+    "links": 2,
+    "home": 0,
+    "missions": 1,
+    "warden": 0,
+    "charter": 0,
+    "clock": 3085
+  },
+  "warden": {
+    "sector": 6,
+    "hp": 32
+  },
+  "new_combat_test": false,
+  "personal_save_used": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1n5OEeHptbqGGJ7RmnIiTLF5H_FU-6C7S/view",
+    "sha256": "9b25a5c37e5d5267a6a8d11df74ad4585821851828c521458e506fb71a7db5da",
+    "bytes": 19716,
+    "files": 36,
+    "drive_metadata_sha256_verified": true,
+    "archive_in_git": false
+  },
+  "native_executed": false,
+  "github_binary_publication": false,
+  "regressions": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "dependency_blocked": 2
+  }
+}
