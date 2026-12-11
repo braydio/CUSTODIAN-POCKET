@@ -2,7 +2,11 @@
 
 ## Development handoff
 
-- **[RC35F.1 — The Operator's Quest Book (latest candidate)](releases/rc35f1/RELEASE.md)** — 16 guided achievements, persistent rewards, v41 with v40 migration.
+- **[RC36B — Frontier Exploration (latest published release)](https://github.com/braydio/CUSTODIAN-POCKET/releases/tag/v1.0.0-rc36b)** — native disposable persistence passed; full gameplay acceptance remains open.
+- **[RC36C — Relic Warden Progression (recovered candidate)](releases/rc36c/RECOVERY.md)** — exact owner cartridge and complete source verified; independent clean builds and Warden host tests pass; GitHub binary publication and native confirmation pending.
+- [RC36D — Regional Operations Dashboard (planned)](docs/roadmaps/RC36D_HANDOFF.md) — gated on RC36C native confirmation.
+
+- **[RC35F.1 — The Operator's Quest Book](releases/rc35f1/RELEASE.md)** — 16 guided achievements, persistent rewards, v41 with v40 migration.
 
 - [RC35F — Industrial Management](releases/rc35f/RELEASE.md) — standing unit orders, sector stock targets, v40 with v39 migration.
 

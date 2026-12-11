@@ -2,6 +2,9 @@
 
 Last recorded predecessor: RC35F.1 — The Operator's Quest Book (2026-12-10). Exact RC35F parent verified; final ARM packed build and Fracture checks passed; focused quest host fixture passed before minor heading/spacing refinement; v41 with v40 migration tested. Final host rerun timed out, native acceptance, advanced quest coverage, full regression, clean rebuild and natural campaign pending. RC36A is published and native-launch verified; RC36B is published, host-verified and native disposable v42-to-v43 save/cold-reload verified with isolated FLASH1M override; approved as RC36C development baseline; full gameplay and authentic campaign acceptance outstanding; original RE1–RE5 and CE1–CE5 authoritative.
 
+
+**2026-12-11 recovery:** RC36C complete owner cartridge and archive verified; independent dual-copy packed build and focused Warden tests passed, but independent compiler output differs from owner binary. Native confirmation and release assets remain outstanding. See [recovery](releases/rc36c/RECOVERY.md) and [RC36D gated plan](docs/roadmaps/RC36D_HANDOFF.md). No claim of published RC36C or completed RC36D.
+
 ## Vision and working rules
 
 A native GBA ancient-industrial frontier civilization simulator: the Operator physically explores, fights, builds, maintains and commands an interconnected regional economy. Industry, logistics, power, territorial warfare and exploration must have meaningful consequences. Avoid cosmetic-only systems, central-screen routine alerts and unbounded world-sized simulation allocations.

@@ -1,0 +1,63 @@
+{
+  "candidate": "RC36C",
+  "status": "recovered_host_verified_not_published_native_acceptance_pending",
+  "source": {
+    "name": "CUSTODIAN-GBA-v1.0.0-rc36c-source.zip",
+    "bytes": 46631945,
+    "entries": 1505,
+    "sha256": "69fb1bb0d3e95b424afbe14cec4d835c654e360f3c25357d3f42129d64bfa01a",
+    "zip_crc": "pass"
+  },
+  "rom": {
+    "name": "CUSTODIAN-GBA-v1.0.0-rc36c.gba",
+    "bytes": 16777216,
+    "sha256": "edae0020d3db9ac0e894f164151d63a66b45331107d339fe54d692fe158cf9f6",
+    "game_code": "CUDO",
+    "header_revision": 44,
+    "header_checksum": "pass",
+    "provenance": "owner upload"
+  },
+  "independent_rebuild": {
+    "command": "python3 build.py --packed",
+    "compiler": "Swift LLVM 17.0.0 revision 10999b6d034fe318f3d56c83bddb6572593a8bb0",
+    "linker": "LLD 17.0.0 same revision",
+    "clang_sha256": "aa7389d9766be7e61df76cf094ac4f1861fd067e12908d1e9fd5cd7eb2a078f4",
+    "lld_sha256": "5a87fb0aa6b15f972f76a51419ac5d1de8c7807e1a0fdd8dfba900f7d61bbbdd",
+    "objcopy_sha256": "a4577d2c3a86f4082010c2d49989dec25738c95d06d9beace1de382bfce45b2c",
+    "python": "3.13.5",
+    "pillow": "12.3.0",
+    "sha256": "5cd9eec080693b2e40c2aabb9c8bb66d4ffb436841b4ddf84a1943cc494eb3b1",
+    "clean_copy_builds": 2,
+    "clean_copy_binary_match": true,
+    "uploaded_binary_match": false,
+    "differing_byte_positions": 7869804,
+    "bytes": 16777216,
+    "ewram_bytes": 250676,
+    "iwram_code_bytes": 21656,
+    "iwram_bss_bytes": 2348,
+    "iwram_safe_headroom": 572
+  },
+  "tests": {
+    "test_fracture": "passed",
+    "test_rc21": "passed including locked beam, dodge, cover, military, physical input, v44 mid-beam load, Aegis, legacy winner migration, redundant bank recovery and real-world formation",
+    "test_rc20": "failed historical menu_choice==9 assertion after passing sector stock, recipe rate, blocked/starved/blackout, route readiness and disabled/stranded cases"
+  },
+  "synthetic_beam_fixture": {
+    "path": "rc28/fixtures/disposable-v44-beam.sav",
+    "bytes": 131072,
+    "sha256": "c0f2dd27ee53a375e925ec1ef7098159d2d8730a9eb1f4e0f23b126c541fdeb2",
+    "regeneration_matches_archive": true
+  },
+  "archive_drift": "rc28/validation.json records an old 4 MiB build, not this candidate. RC36C_RELEASE.md is a template, not acceptance evidence.",
+  "reported_original_toolchain": "LLVM 17.0.6; exact original toolchain binary/dependency pins not present in supplied RC36C-specific records",
+  "native_executed": false,
+  "owner_native_confirmation": false,
+  "release_assets_uploaded": false,
+  "personal_save_used": false,
+  "remaining": [
+    "Original LLVM 17.0.6 exact source-to-uploaded-ROM rebuild/provenance receipt",
+    "Native candidate combat and disposable migration/save/cold Continue evidence",
+    "Upload exact complete cartridge and source release assets, redownload verify",
+    "Owner RC36C native confirmation before RC36D implementation"
+  ]
+}
