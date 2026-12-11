@@ -1,6 +1,6 @@
 # Artwork dependencies — CUSTODIAN: Outpost
 
-**Canonical cross-thread handoff | Gameplay baseline: RC36B published; RC38E delivered host candidate | Updated 2026-12-11**
+**Canonical cross-thread handoff | Gameplay baseline: RC36B published; RC39B delivered host candidate | Updated 2026-12-11**
 
 This is the live artwork request queue for the gameplay and artwork development threads. Feature development proceeds independently of artwork production; provisional sprites are permitted until approved replacements are integrated. The previous alternating-turn cadence is superseded by the two parallel threads. The detailed art-series specifications remain in force.
 
@@ -32,6 +32,9 @@ RC38B/C first slices reuse existing assembly plants, service structures, Vanguar
 
 
 RC38D/E first slices reuse current units, surveillance, defenses and regional command. Reserve response and Asc charter are logic/UI changes; no new sprite family, actor footprint, production art approval or animation contract. Preserve parallel art and outstanding native review.
+
+
+RC39A/B consolidation and power optimization change logic, telemetry and save proof only. Existing artwork contracts and approvals unchanged; native visual acceptance remains open.
 
 ## Active asset requests
 

@@ -2,7 +2,10 @@
 
 ## Development handoff
 
-- **[RC38E — Ascendancy Campaign (latest delivered host candidate)](releases/rc38e/RELEASE.md)** — optional earned Charter, v45 migration and exact clean rebuild; full ROM/source delivered in chat; native acceptance and GitHub binary publication outstanding.
+- **[RC39B — Performance and Compatibility (latest delivered host candidate)](releases/rc39b/RELEASE.md)** — differential power optimizations, full ROM/source and exact rebuild; native timing and acceptance pending.
+- [RC39A — Campaign Consolidation](releases/rc39a/RELEASE.md) — current-route delivery proof, all-defense-grid readiness and v46 migration.
+
+- **[RC38E — Ascendancy Campaign](releases/rc38e/RELEASE.md)** — optional earned Charter, v45 migration and exact clean rebuild; full ROM/source delivered in chat; native acceptance and GitHub binary publication outstanding.
 - [RC38D — Integrated Defense and Deterrence](releases/rc38d/RELEASE.md) — bounded reserve response and observed deterrence; full ROM/source delivered, exact clean rebuild verified.
 
 - **[RC38C — Theater Command](releases/rc38c/RELEASE.md)** — full ROM and source delivered in chat; clean rebuild verified; native acceptance and GitHub asset upload outstanding.

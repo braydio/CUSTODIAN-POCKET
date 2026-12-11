@@ -1,0 +1,35 @@
+{
+  "candidate": "RC39A",
+  "parent_rom_sha256": "e29b469950fd2105beb8e297c2975bd6fd8b8895ae116467076ad873b3ff8be2",
+  "parent_source_sha256": "d389e6bdbdf29c7761aa065091989230d08801cd933fec0f549bccdd860cbe96",
+  "rom_sha256": "c4bf6526fc5253a124e06d6954518a520e34e61c2c403bbc4b71b7a0599d9ea7",
+  "source_sha256": "0dd7d404dec0f961721ae37d2f65e0c79a88b5606aac864f3fd48122f1562131",
+  "rom_bytes": 16777216,
+  "source_bytes": 47074417,
+  "source_entries": 1466,
+  "header_revision": 52,
+  "save_version": 46,
+  "ewram_bytes": 250676,
+  "iwram_code_bytes": 21808,
+  "iwram_bss_bytes": 2356,
+  "iwram_safe_limit": 24576,
+  "zip_crc": true,
+  "clean_archive_rebuild_exact": true,
+  "focused_tests": [
+    "RC39A actual unload and route proof, endpoint edits and demolition, all defensive grids",
+    "v45 earned charter migration, v46 proof persistence and archived v44 mid-beam fixture alternate bank/corruption fallback",
+    "Inherited RC38B/C/D/E tests passed"
+  ],
+  "toolchain": {
+    "clang": "Swift LLVM 17.0.0 10999b6d034fe318f3d56c83bddb6572593a8bb0",
+    "clang_sha256": "aa7389d9766be7e61df76cf094ac4f1861fd067e12908d1e9fd5cd7eb2a078f4",
+    "lld_sha256": "5a87fb0aa6b15f972f76a51419ac5d1de8c7807e1a0fdd8dfba900f7d61bbbdd",
+    "objcopy_sha256": "a4577d2c3a86f4082010c2d49989dec25738c95d06d9beace1de382bfce45b2c",
+    "python": "3.13.5",
+    "pillow": "12.3.0"
+  },
+  "native_executed": false,
+  "full_acceptance": false,
+  "github_binary_publication": false,
+  "personal_save_used": false
+}
