@@ -216,3 +216,6 @@ Historical next step: RC36C Relic Warden progression from published RC36B (super
 
 
 **RC40C scheduler intelligence regression:** [Evidence](releases/rc40c/regression-scheduler-intelligence/README.md). RC3 night-two deferral explained by intel TTL expiration and night-three reacquisition; original three-raid failure retained. RC1 focused legacy retry and current strategic invalid/valid target plus visible/offscreen withdrawal-refund checks passed; full suite reconciliation pending. Original 34/42/1/2, 12 complete supplementary passes, 30 unresolved. No runtime change.
+
+
+**RC40C full scheduler and military regression batch:** [Evidence](releases/rc40c/regression-full-scheduler/README.md). RC1 and RC22 complete supplementary passes, 14 cumulative, 28 unresolved. RC3 fresh campaign reconciled but maintained fixture fails 12-raid/54-kill contract (3 raids, 1 kill, zero outage); RC23 tactical selection still fails. RC35F.1 original source checksum and unpublished binary handoff located, exact archive retrieval unresolved. Original inventory 34/42/1/2 retained; fixed RC40C.

@@ -1,0 +1,52 @@
+{
+  "baseline": "RC40C",
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "additional_full_pass": [
+    "test_rc1.py",
+    "test_rc22.py"
+  ],
+  "supplementary_total": 14,
+  "remaining_original_failures": 28,
+  "executions": {
+    "rc1_current": 0,
+    "rc1_legacy": 0,
+    "rc3_first": 1,
+    "rc3_second": 1,
+    "rc22": 0,
+    "rc23": 1
+  },
+  "rc3": {
+    "fresh_contract_pass": true,
+    "advanced_checkpoint_pass": true,
+    "maintained": {
+      "nights": 12,
+      "raids": 3,
+      "kills": 1,
+      "cleared": 12,
+      "outages": 0,
+      "repairs": 9,
+      "stored_sum": 240,
+      "original_assertion_retained": true,
+      "deterministic_continuation_executed": false
+    }
+  },
+  "rc23_failure": "tac_unit==MIL_MAX",
+  "historical": {
+    "rc35f1_source_sha256": "e189f711f9dadd73478f35530b75426657d3f27196cb4d260f7165e414b7b400",
+    "rc35f1_published": false,
+    "rc35f_parent_sha256": "f9cece97cbbc5916804a6e80421489aa59406ecdd43bac181bf708ecc2726707",
+    "archives_retrieved": 0,
+    "migration_executed": 0
+  },
+  "runtime_modified": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1zD5HUxxvqxChwNf8BCSJNPecOhdDwBFq/view",
+    "sha256": "ea5a0d95046de9f5003593936839b9529bbce6794fc2ddb5e9ee9bd266a2a65e",
+    "bytes": 19844
+  }
+}
