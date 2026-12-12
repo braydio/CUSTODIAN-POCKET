@@ -1,0 +1,137 @@
+{
+  "baseline_commit": "10e19a677d4ae3674809972cc8574f68949aa2fa",
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "supplementary_nonpass_reconciled": 45,
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "rom_sha256": "9bc33dbc19c1f8f4b46afe22fcc9c8dbec8a164a29720672fce596a41fc82855",
+  "rom_bytes": 16777216,
+  "source_crc": true,
+  "runtime_files_compared": 57,
+  "root_test_files_compared": 83,
+  "runtime_mismatches": 0,
+  "test_mismatches": 0,
+  "runtime_modified": false,
+  "production_change_needed": false,
+  "parent_save_sha256": "7b7200c6ad4ee7809133a35bb937d166903682aab20b51803bd1988ba8174a06",
+  "paid_placements": 17,
+  "paid_construction_costs": {
+    "raw": 67,
+    "stone": 36,
+    "metal": 22,
+    "electronics": 12
+  },
+  "military_logistics_commission_cost": {
+    "raw": 4,
+    "metal": 4,
+    "electronics": 2
+  },
+  "synthetic_grants": false,
+  "controlled_intelligence": false,
+  "forced_raids": false,
+  "measured_cycles": 60,
+  "measured_ticks": 486000,
+  "ammo": {
+    "cycles": 12,
+    "existing_units": 3,
+    "unit_capacity": 3,
+    "starting_crates": 1,
+    "crates_after_first_window": 6,
+    "crates_after_second_paid_deposit": 8,
+    "crate_capacity": 8,
+    "sector14_metal_delivery": 6,
+    "sector14_new_fabrication": 6,
+    "raw_electronics_exhausted": true,
+    "ammo_combat_consumption": 0,
+    "cold_crc": "1a6454f1"
+  },
+  "natural": {
+    "initial_window": {
+      "cycles": 12,
+      "raids": 0,
+      "cold_crc": "04da0e10"
+    },
+    "closer_window": {
+      "cycles": 12,
+      "raids": 0,
+      "cold_crc": "d8da17ff",
+      "target": [
+        77,
+        19
+      ],
+      "origin": 6,
+      "in_bounds_candidates": 35,
+      "open_candidates": 32,
+      "legal_ingress": 0
+    },
+    "exposed_window": {
+      "cycles": 12,
+      "raids": 1,
+      "raid_size": 5,
+      "target": [
+        79,
+        19
+      ],
+      "origin": 7,
+      "legal_ingress": 9,
+      "extractor_hp_final": 0,
+      "extractor_hp_initial": 8,
+      "turret_hp_final": 8,
+      "solar_hp_final": 6,
+      "defeated_counter_delta": 1,
+      "cold_crc": "48c43848"
+    }
+  },
+  "balanced": {
+    "cycles": 12,
+    "initial_raw": 5,
+    "initial_metal": 16,
+    "initial_electronics": 0,
+    "positive_cycles": 12,
+    "new_electronics": 21,
+    "trade_electronics_dispatched": 4,
+    "trade_shipments": 2,
+    "sector10_metal_delivery": 36,
+    "sector14_metal_delivery": 0,
+    "final_raw": 21,
+    "final_metal": 2,
+    "final_electronics": 17,
+    "final_inventory": 40,
+    "full_ready_samples": 0,
+    "samples": 3241,
+    "night_bad": 0,
+    "night_samples": 1081,
+    "final": {
+      "held": 6,
+      "industry": 0,
+      "night": 3,
+      "links": 2,
+      "home": 1,
+      "missions": 2,
+      "warden": 1
+    },
+    "cold_crc": "2045f8ea"
+  },
+  "receipts": {
+    "total": 28,
+    "exit0": 28
+  },
+  "broader_regional_endurance_pass": false,
+  "paid_repeated_contested_endurance_pass": false,
+  "recurring_military_consumption_pass": false,
+  "native_executed": false,
+  "github_binary_publication": false,
+  "full_acceptance": false,
+  "personal_save_used": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/15OkPHlNpS3s3LVe0lBQndDKxDoYSqMUY/view",
+    "sha256": "f1642bd36a83face419b1c734df5e21fb58106ff0e2a5e64b07e2f8b87826c5b",
+    "bytes": 54540,
+    "payload_files": 84,
+    "execution_receipts": 28
+  }
+}
