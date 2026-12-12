@@ -35,5 +35,5 @@ No campaign .sav file was accessed or modified. RC40R ROM/source were moved to r
 
 - [Complete ROM](https://drive.google.com/file/d/1Lj9ybpgUp6Cb7tQf8_v73zcS2jWuSmIo/view) — 16,777,216 bytes; SHA-256 `5ec85b878ad83cdbf5984c650058f0489a7b2649f0f3fd89528b7443c6255d53`.
 - [Complete source ZIP](https://drive.google.com/file/d/1yfTNIQSr6yncuOE15BwnVHEVr3_TUT3L/view) — 54,373,069 bytes; SHA-256 `70f0b6727fef6c958cd46135c5be4c15fc7047bd2b2dd0318b69a62961083170`.
-- [SHA256SUMS.txt](https://drive.google.com/file/d/1xGzETfYZP895GNHXBadEy3jlulXJr_1U/view).
+- [SHA256SUMS.txt](https://drive.google.com/file/d/1SvZxyLUFEYfa3YmjMzbY2yC5zIgeS-d3/view).
 - [Transfer folder](https://drive.google.com/drive/folders/1l9Auuf_ftPY-7xCEqa3ykXI0KPujv7bQ).
