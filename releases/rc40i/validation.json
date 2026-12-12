@@ -1,0 +1,238 @@
+{
+  "candidate": "RC40I",
+  "baseline_commit": "6d1e243d3500d1e6d62b47bbe5fd07ef17eceb8d",
+  "cartridge_count": 22,
+  "save_version": 51,
+  "header_revision": 65,
+  "parent_source_sha256": "9f013d393ed6846c777e773b3f5388b98bceaa32055ebb6d14fbd71a4eb83d71",
+  "parent_rom_sha256": "9b77511a008c51cb1df2736346ffe27ab281a81180a3bbd2ea6abccc47128588",
+  "verified_missing_capability": true,
+  "verified_runtime_defect": false,
+  "changed_production_build_tool_files": [
+    "approachability.h",
+    "build.py",
+    "command_rc20.h",
+    "controls_rc3.h",
+    "courier.h",
+    "game.c",
+    "inspect_save.py",
+    "persistence.h",
+    "release_version.h",
+    "settlement.h",
+    "ui_rc4.h"
+  ],
+  "original_root_tests_unchanged": 83,
+  "clean_rebuild_byte_identical": true,
+  "source_crc": true,
+  "policy": {
+    "opt_in": true,
+    "slots": 16,
+    "raw_metal_electronics_fraction": 0.3,
+    "stone_remainder": true,
+    "quota20": [
+      6,
+      6,
+      6,
+      2
+    ],
+    "quota40": [
+      12,
+      12,
+      12,
+      4
+    ],
+    "quota60": [
+      18,
+      18,
+      18,
+      6
+    ],
+    "old_default_shared": true,
+    "over_quota_preserved": true,
+    "custom_inflight_reservations": true,
+    "manual_belt": true,
+    "civic_output": true,
+    "trade_return": true,
+    "recall": true,
+    "demolition_cleanup": true,
+    "munitions_unchanged": true,
+    "configurable_numeric_limits": false
+  },
+  "baseline": {
+    "parent_crc": "30e811f5",
+    "original_saturation_crc": "1f57079f",
+    "candidate_disabled_legacy_crc": "1f57079f",
+    "cleared_crc": "07cd9092",
+    "parent_cleared_endpoint": "0b080300",
+    "candidate_shared_legacy_endpoint": "0b080300"
+  },
+  "paired_paid_campaign": {
+    "cycles_each": 12,
+    "ticks_each": 97200,
+    "identical_cleared_start": true,
+    "controlled_policy_toggle": true,
+    "all_four_routes_retained": true,
+    "manual_deposits_during_run": 0,
+    "shared": {
+      "deliveries": [
+        40,
+        6,
+        2,
+        0
+      ],
+      "fabrication": [
+        40,
+        8
+      ],
+      "civic_net_dawn_lower_bound": 22,
+      "crates_produced": 2,
+      "warehouse": [
+        14,
+        6,
+        0,
+        0
+      ],
+      "terminal": [
+        19,
+        2,
+        19,
+        0
+      ],
+      "final_crates": 7,
+      "cold_crc": "208a89bc"
+    },
+    "balanced": {
+      "deliveries": [
+        42,
+        6,
+        6,
+        0
+      ],
+      "fabrication": [
+        42,
+        8
+      ],
+      "civic_net_dawn_lower_bound": 18,
+      "crates_produced": 3,
+      "warehouse": [
+        6,
+        5,
+        3,
+        0
+      ],
+      "terminal": [
+        12,
+        12,
+        12,
+        0
+      ],
+      "final_crates": 8,
+      "cold_crc": "51f2ef81"
+    },
+    "both_full_ready_samples": 0,
+    "both_samples": 3240,
+    "both_night_bad": 0,
+    "both_night_samples": 1080,
+    "both_natural_raids": 0
+  },
+  "physical_ui_branch": {
+    "no_inventory_clearing": true,
+    "cycles": 12,
+    "deliveries": [
+      10,
+      6,
+      6,
+      0
+    ],
+    "fabrication": [
+      10,
+      4
+    ],
+    "crates_produced": 3,
+    "warehouse": [
+      6,
+      5,
+      3,
+      0
+    ],
+    "terminal": [
+      21,
+      7,
+      12,
+      0
+    ],
+    "final_crates": 8,
+    "configured_crc": "80b772c6",
+    "cold_crc": "118e4a10"
+  },
+  "migration": {
+    "fixtures": 1063,
+    "passed": 1063,
+    "legacy_inputs": 528,
+    "migrated_v50": 528,
+    "additional_v50": 7,
+    "process_receipts": 3189,
+    "append_bytes": 32,
+    "old_bank_byte_identical": true,
+    "parent_crc_equal": true,
+    "cold": true,
+    "corrupt_newest_fallback": true,
+    "policy_save_fallback_crc": "65f48e07"
+  },
+  "focused_regression": {
+    "distinct": 29,
+    "first_pass": 23,
+    "first_compiler_killed": 6,
+    "successful_unchanged_retries": 6,
+    "executions": 35,
+    "interrupted_flash_boundaries": 6923,
+    "full_candidate_sweep": false
+  },
+  "memory": {
+    "ewram": 252876,
+    "ewram_free": 9268,
+    "iwram_code": 21660,
+    "iwram_bss": 2400,
+    "iwram_safe_free": 516
+  },
+  "native_mgba": false,
+  "github_binary_publication": false,
+  "integrated_endurance": false,
+  "powered_repeated_natural_contest": false,
+  "full_release_acceptance": false,
+  "personal_save_used": false,
+  "artifacts": {
+    "rom": {
+      "name": "CUSTODIAN-GBA-v1.0.0-rc40i.gba",
+      "bytes": 16777216,
+      "sha256": "a057fe8caff16896c44092607b37585023e44bcab781d2455477d4aef28ac491",
+      "url": "https://drive.google.com/file/d/12MTE5UXNb0HcwnmjalMt4tVmYxC8sT4r/view"
+    },
+    "source": {
+      "name": "CUSTODIAN-GBA-v1.0.0-rc40i-source.zip",
+      "bytes": 54453795,
+      "entries": 1763,
+      "sha256": "26476151d179b427da3e9d8700c5421926108796ca1e7cde5f94582ddd3b4c3d",
+      "url": "https://drive.google.com/file/d/1yShstTVfqWIEruJD5LMHjoYnyV7bYlGr/view"
+    },
+    "evidence": {
+      "name": "RC40I-balanced-storage-evidence.tar.xz",
+      "bytes": 295852,
+      "payload_files": 2333,
+      "sha256": "9a46b9b8c7424f29cc3a08f4e249afc84265d967a848bd8d3565dc51fba89bc8",
+      "url": "https://drive.google.com/file/d/1Ym10p4EqRAkT1QzXVMOXGIO_DQN5v9qu/view"
+    },
+    "checksums": {
+      "name": "RC40I-SHA256SUMS.txt",
+      "bytes": 306,
+      "sha256": "fef11f531102c11364f59bf7d12c73c1c37e34ed7097c66db91ecefc6f53e6dd",
+      "url": "https://drive.google.com/file/d/1x3r-6uD4DC2I612v1pcHDWDgRgS8a0be/view"
+    },
+    "preview": {
+      "name": "RC40I-balanced-storage.png",
+      "bytes": 14701,
+      "sha256": "c1c1671e9dc48ec9df7eaf05f8af3c5f4685258351fdad2242937b1b9b7ac7ce",
+      "url": "https://drive.google.com/file/d/1j_dTrUhrUlv2PRGvdsDshFZsR8Q1MVXA/view"
+    }
+  }
+}
