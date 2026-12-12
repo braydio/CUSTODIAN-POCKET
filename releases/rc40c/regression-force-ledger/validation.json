@@ -1,0 +1,47 @@
+{
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "supplementary_total": 17,
+  "remaining": 25,
+  "execution": {
+    "exit": 1,
+    "deployed": 54,
+    "raid_deaths": 11,
+    "returns": 43,
+    "refunds": 36,
+    "capped": 7,
+    "unresolved": 0,
+    "turret_hits": 30,
+    "hp_lost": 53,
+    "retreat_events": 5760,
+    "move_calls": 5717,
+    "visible_retreat_events": 0,
+    "late": {
+      "nights": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "goal": 7736,
+      "phase": 3,
+      "structure_hits": 42,
+      "undamaged_returns": 35
+    },
+    "monitored_outage_ticks": 0,
+    "original_assertion_retained": true
+  },
+  "runtime_modified": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1HrxYYqPsauutDDRyqiaP9CmXnj35wn9E/view",
+    "sha256": "282c26ad9ca777ab8426dfd7ae978dd161fd02fb17380c38f61e365710ab451a",
+    "bytes": 33732
+  }
+}

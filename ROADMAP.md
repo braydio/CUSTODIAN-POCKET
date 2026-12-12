@@ -225,3 +225,6 @@ Historical next step: RC36C Relic Warden progression from published RC36B (super
 
 
 **RC40C sustained reconnaissance:** [Evidence](releases/rc40c/regression-sustained-recon/README.md). Synthetic observer exposure enables 12/12 raids, 54 deployments, 33 kills, zero industrial outage ticks. Original 54-kill assertion still fails; no additional complete pass. Supplementary 17, unresolved 25, original inventory unchanged. Next reconcile full casualty/withdrawal ledger.
+
+
+**RC40C force-ledger qualification:** [Evidence](releases/rc40c/regression-force-ledger/README.md). Supersedes any interpretation of twelve cleared operations as twelve defensive victories: nights 6–12 disable the exposed solar generator without attacker damage, then withdraw. 54/54 actors accounted for, zero monitored industrial outage ticks, RC3 unresolved. Original 34/42/1/2 and 17 supplementary passes unchanged. Next qualify protected generator and target-level defense; no runtime defect proven.
