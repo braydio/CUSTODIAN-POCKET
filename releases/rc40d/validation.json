@@ -1,0 +1,131 @@
+{
+  "release": "RC40D",
+  "parent_commit": "2b21561a61b53541a477cd8a46fbbfa0e9a97feb",
+  "parent_source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "parent_rom_sha256": "9bc33dbc19c1f8f4b46afe22fcc9c8dbec8a164a29720672fce596a41fc82855",
+  "cartridge_count": 17,
+  "save_version": 47,
+  "header_revision": 60,
+  "flash_schema": "0x52463031",
+  "route_count": 4,
+  "new_slots_empty_and_paid": true,
+  "production_changed_files": [
+    "courier.h",
+    "persistence.h",
+    "ui_rc4.h",
+    "command_ui_rc20.h",
+    "release_version.h",
+    "build.py"
+  ],
+  "production_patch_sha256": "0ba4b73993f022caaef5a6d03b8b38c28c55f1767e761741b8f081990184d559",
+  "original_root_tests_unchanged": 83,
+  "clean_rebuild_byte_identical": true,
+  "source_zip_crc": true,
+  "memory": {
+    "ewram": 252844,
+    "ewram_limit": 262144,
+    "ewram_free": 9300,
+    "iwram_code": 21544,
+    "iwram_bss": 2384,
+    "iwram_safe_limit": 24576,
+    "iwram_safe_free": 648
+  },
+  "isolated_four_flow": {
+    "deliveries": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "proof_mask": 15,
+    "deterministic_ticks": 2000,
+    "physical_menu_navigation": true,
+    "priority_reserve_recall": true,
+    "all_pair_docks": true,
+    "fair_dispatch": true,
+    "new_slot_metadata": true,
+    "corrupt_newest_fallback": true
+  },
+  "migration": {
+    "fixtures": 63,
+    "pass": 63,
+    "generated_versions_1_46": 46,
+    "generated_inflight_v46": 1,
+    "archived_historical": 6,
+    "paid_v46": 10,
+    "process_receipts": 189,
+    "old_bank_byte_identical": true,
+    "legacy_crc_equal": true,
+    "cold_reload": true,
+    "corrupt_newest_fallback": true
+  },
+  "affected_regressions": {
+    "distinct": 54,
+    "first_pass": 53,
+    "pass_after_retry": 54,
+    "executions": 55,
+    "retry": "test_rc18.py: earlier obsolete influence assertion; replay exact prior reconciled variant",
+    "retry_script_sha256": "908fe8e4c5a1ca258817725bb95c105971d09c46fb9e0134435b4d29faa58ed7",
+    "retry_log_sha256": "a4964375bad9382f7aa0233cb533ed2e36eb3552f0111aeb2e60d47f7ae7c346",
+    "full_candidate_inherited_regression": false
+  },
+  "original_parent_inventory": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2,
+    "supplementary": 45
+  },
+  "paid_campaign": {
+    "original_two_metal_routes_preserved": true,
+    "all_four_enabled": true,
+    "paid_new_light_vehicles": 2,
+    "paid_munitions_retrofit": true,
+    "cycles": 12,
+    "delivery_delta": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "first_combined_assertion_exit": 134,
+    "replay_exit": 0,
+    "cold_crc": "94144568",
+    "electronics_blockers": [
+      "destination full",
+      "source vehicle uncharged"
+    ],
+    "integrated_endurance_pass": false
+  },
+  "native_mgba": false,
+  "github_binary_publication": false,
+  "full_acceptance": false,
+  "artifacts": {
+    "rom": {
+      "name": "CUSTODIAN-GBA-v1.0.0-rc40d.gba",
+      "bytes": 16777216,
+      "sha256": "94d026f719fe443d73fbe4e1e4704f69fdad1173572c9bac4f3009dc24d37dba",
+      "url": "https://drive.google.com/file/d/19BPlSBqyKmhU4KFKUlVe7uhdweIjeRTY/view"
+    },
+    "source": {
+      "name": "CUSTODIAN-GBA-v1.0.0-rc40d-source.zip",
+      "bytes": 46924183,
+      "sha256": "da4fff1846a1c99044cb5aaa3a9a1750714b03207ff8757e3448fb86909146d2",
+      "url": "https://drive.google.com/file/d/17elZPRLQTE3bQCdog6sDHVEtsLrxMTzO/view",
+      "entries": 1670
+    },
+    "evidence": {
+      "name": "RC40D-route-expansion-evidence.tar.xz",
+      "bytes": 134908,
+      "sha256": "b1f458bb03d270e6e3c6faf2f930fe6a4e65d0968cf5492b83bae5f4e6343673",
+      "url": "https://drive.google.com/file/d/1-SdE3OXNMa6o101o_end1OzKFgpG-HJA/view",
+      "payload_files": 403
+    },
+    "checksums": {
+      "name": "RC40D-SHA256SUMS.txt",
+      "bytes": 305,
+      "sha256": "87d9a5b38b348d192a5fbfa35956d0ae6962b7dce23dc6d71330358531441054",
+      "url": "https://drive.google.com/file/d/1-XD9kt1eOh44ZDOSHy5kMv3QmfaAbBoC/view"
+    }
+  }
+}
