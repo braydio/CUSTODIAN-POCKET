@@ -1,0 +1,121 @@
+{
+  "baseline_commit": "ef143622b52f42631697201278c28d029069459f",
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "supplementary_nonpass_reconciled": 45,
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "rom_sha256": "9bc33dbc19c1f8f4b46afe22fcc9c8dbec8a164a29720672fce596a41fc82855",
+  "rom_bytes": 16777216,
+  "source_crc": true,
+  "runtime_files_compared": 57,
+  "root_test_files_compared": 83,
+  "runtime_mismatches": 0,
+  "test_mismatches": 0,
+  "runtime_modified": false,
+  "production_change_needed": false,
+  "civic": {
+    "synthetic_setup": true,
+    "positive_cycles": 12,
+    "cycles": 12,
+    "raw_delivered": 244,
+    "metal_delivered": 50,
+    "electronics_produced": 24,
+    "terminal_raw_initial": 28,
+    "terminal_raw_final": 4,
+    "terminal_metal_final": 2,
+    "initial_exit": 134,
+    "retry_exit": 0,
+    "cold_crc": "7fc17d55"
+  },
+  "defense": {
+    "synthetic_setup": true,
+    "reinforced": {
+      "cycles": 12,
+      "raids": 1,
+      "ready_samples": 0,
+      "cold_crc": "1cf5b9cf"
+    },
+    "controlled_intelligence_old_target": {
+      "raids": 1,
+      "cold_crc": "9380bafd"
+    },
+    "finite_stock": {
+      "cycles": 12,
+      "raids": 11,
+      "damage_hp": 66,
+      "restored_hp": 60,
+      "target_hp_final": 0,
+      "workshop_raw_initial": 20,
+      "workshop_raw_final": 0,
+      "cold_crc": "03a10a3c"
+    },
+    "renewable_repair": {
+      "cycles": 12,
+      "raids": 12,
+      "damage_hp": 72,
+      "restored_hp": 72,
+      "target_hp_final": 6,
+      "workshop_raw_initial": 2,
+      "workshop_raw_final": 20,
+      "sector10_extracted": 48,
+      "night_bad_samples": 90,
+      "night_samples": 1080,
+      "cold_crc": "7718565e"
+    },
+    "heavier_variant": {
+      "cycles": 12,
+      "raids": 12,
+      "damage_hp": 6,
+      "restored_hp": 6,
+      "other_station_destroyed": true,
+      "night_bad_samples": 1080,
+      "night_samples": 1080,
+      "cold_crc": "d16b7160"
+    }
+  },
+  "integrated": {
+    "synthetic_setup_on_earned_checkpoint": true,
+    "cycles": 12,
+    "raw_delivered": 254,
+    "metal_delivered": 55,
+    "electronics_produced": 24,
+    "raids": 12,
+    "extractor_damage_hp": 96,
+    "extractor_restored_hp": 96,
+    "extractor_final_hp": 8,
+    "sector10_extracted": 60,
+    "held": 6,
+    "industry": 0,
+    "night": 3,
+    "links": 1,
+    "home": 1,
+    "missions": 2,
+    "warden": 1,
+    "ready_samples": 0,
+    "samples": 3241,
+    "night_bad_samples": 90,
+    "night_samples": 1080,
+    "cold_crc": "a910a523"
+  },
+  "broader_regional_endurance_pass": false,
+  "native_executed": false,
+  "github_binary_publication": false,
+  "full_acceptance": false,
+  "personal_save_used": false,
+  "receipts": {
+    "total": 25,
+    "exit0": 23,
+    "exit134": 2
+  },
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1AC-Pc9KHLYp1Dl95_t86Gv1VZm8IwUXP/view",
+    "sha256": "22a01dbc62ac531842bd9bd60b5a8878576a686ac4b92ad2b6fe061fd29245bf",
+    "bytes": 49264,
+    "payload_files": 90,
+    "execution_receipts": 25
+  }
+}
