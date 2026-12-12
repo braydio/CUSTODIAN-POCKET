@@ -1,0 +1,12 @@
+# RC40C structural timing and strategic admission regression
+
+Pinned source and prior evidence archives both independently SHA-256 verified; source ZIP CRC and 1606 entries verified. 57 runtime C/H and 11 original test files byte-identical to the archive. Seven bounded host executions at clang 17 -O0, five full supplementary passes, two failed first attempts retained, no timeout. Original 34/42/1/2 remains immutable; supplementary 38/42, four unreconciled.
+
+- CE2B: heavy structural windup 36 ticks under RC33E, player windup remains 14; no early damage, locked objective, double damage and recovery. Full derivative passed.
+- Hostile Frontier: legacy input adapter retained, 60-tick mobilization and 27-tick structural windup, no early turret damage, exact hit/destruction and objective-lost notice. Full derivative passed; defended wave three kills and turret 8/8.
+- RC19: RC34D counteroffensive requires surviving stocked hostile base. Absent/unstocked base rejected without spending; synthetic valid stocked camp admitted three actors, spent three reserves and one stock. Full derivative passed including deterministic save/fallback, migration, original-map stronghold.
+- RC16/17: physical dawn withdrawal, no immediate despawn or reserve refund, complete return. First attempts failed hash comparison before production save's quest_refresh. Retry explicitly refreshes quest ledger before taking expected hash and asserts exact committed/restored state: 90ec029d pre-refresh, 5a227411 committed/restored. Both complete suites passed, including continuation, migration, corruption fallback and real-map scouting.
+
+All original assertions and previous failed receipts preserved. Derivatives and logs in [executable evidence](https://drive.google.com/file/d/1vTCoJv4j2N7Utyg7pjzYyQXFrBUXk8rJ/view) (20008 bytes, 50 manifest payloads; SHA256 3f5525ec134ed38d8d4db02186cb94abb9781bdff0174123bd682d2ba75d0f8d). Use exact source archive and copy sources/closure_*.py into rc28 to rerun. Hostile uses RC3_LEGACY_INPUT. RC19 camp and strategic fixtures synthetic, not natural campaign acceptance. No runtime changes, no RC40D. ROM not independently re-retrieved this slice; prior verified cartridge retained. Native, binary publication, historical timeout and two migration dependencies, broader endurance remain open.
+
+Remaining original failures: test_ui_rc4.py, test_ui_rc5.py, test_rc3_campaign.py, test_rc38e.py. Next interface contract and Charter route-delivery readiness reconciliation; keep focused RC3 campaign separate from prior integrated RC3 reconciliation.

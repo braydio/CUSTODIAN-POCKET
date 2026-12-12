@@ -1,0 +1,65 @@
+[
+  {
+    "suite": "ce2b",
+    "exit_code": 0,
+    "source_sha256": "0d1dba09b58e51040ee63af87730ab0fa0d7df1e3766e560044a47192d21d3f7",
+    "log_sha256": "f505c7af676f92e97c637702e36c2ff3cd7058c909b69d03a7046456991c8f65",
+    "source": "closure_ce2b.py",
+    "log": "ce2b.log",
+    "command": "timeout 90s python closure_ce2b.py"
+  },
+  {
+    "suite": "rc19",
+    "exit_code": 0,
+    "source_sha256": "f2505f892414d8f9be685e27a3af827fd7422681652a0fd9e309e2058f36d679",
+    "log_sha256": "915f3da0bd1c3c844aebc530d294856abd10002dceda4f080c7fae19feddbefc",
+    "source": "closure_rc19.py",
+    "log": "rc19.log",
+    "command": "timeout 90s python closure_rc19.py"
+  },
+  {
+    "suite": "hostile",
+    "exit_code": 0,
+    "source_sha256": "973f68eb12798c7cc0e8af56abfa8a09f0e6fddbf17dbdcbfb907c7af71a829c",
+    "log_sha256": "4e952706a05bab872a15026d12f94f0fb77c84376e1bba5db166a5b686588f44",
+    "source": "closure_hostile.py",
+    "log": "hostile.log",
+    "command": "timeout 90s python -u closure_hostile.py"
+  },
+  {
+    "suite": "rc16",
+    "exit_code": 1,
+    "source_sha256": "2f065fc740ebe5a89fa5127d9d6418a87fafe1e3e731ee030afb9d6bb6566505",
+    "log_sha256": "553b0e755442856d55451bd93adadca1eca29254b1cb99217c7c8a068c103244",
+    "source": "closure_rc16.py",
+    "log": "rc16.log",
+    "command": "timeout 90s python -u closure_rc16.py"
+  },
+  {
+    "suite": "rc17",
+    "exit_code": 1,
+    "source_sha256": "3dd9e9725da3351fee26a8608ef3f6dc9db82539684be3bbaf6bfec727cf709f",
+    "log_sha256": "3df7acd481db02ba5be1f962fd23dd9b5359f3f91f31325b1fb2c0e4dcb0533c",
+    "source": "closure_rc17.py",
+    "log": "rc17.log",
+    "command": "timeout 90s python -u closure_rc17.py"
+  },
+  {
+    "suite": "rc16.retry",
+    "exit_code": 0,
+    "source_sha256": "f6f6f7d044d445a252f606a3dfeece44866a76b028dc8588c945843229456ae2",
+    "log_sha256": "16ad422b87bbbb21ddb4cce53392c55be288e0858763b2c8f265016a65afc9ee",
+    "source": "closure_rc16_retry.py",
+    "log": "rc16.retry.log",
+    "command": "timeout 90s python -u closure_rc16_retry.py"
+  },
+  {
+    "suite": "rc17.retry",
+    "exit_code": 0,
+    "source_sha256": "9630b54e2c64b2d38f8091dc00338db0721e62be1bd28684698db2e7bfb8c194",
+    "log_sha256": "9e06aa66bb9c996a0ce22fa8c3cf38fea3d1858464fc2fed41f019ae428ce91d",
+    "source": "closure_rc17_retry.py",
+    "log": "rc17.retry.log",
+    "command": "timeout 90s python -u closure_rc17_retry.py"
+  }
+]

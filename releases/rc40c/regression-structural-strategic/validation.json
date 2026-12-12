@@ -1,0 +1,49 @@
+{
+  "baseline_commit": "292c0afca36b33733ea8049df8d230ba6a87d4c4",
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "additional_full_pass": [
+    "test_ce2b.py",
+    "test_hostile.py",
+    "test_rc16.py",
+    "test_rc17.py",
+    "test_rc19.py"
+  ],
+  "supplementary_total": 38,
+  "remaining": 4,
+  "remaining_tests": [
+    "test_ui_rc4.py",
+    "test_ui_rc5.py",
+    "test_rc3_campaign.py",
+    "test_rc38e.py"
+  ],
+  "executions": {
+    "total": 7,
+    "pass": 5,
+    "fail": 2,
+    "timeout": 0
+  },
+  "runtime_files_byte_compared": 57,
+  "original_tests_byte_compared": 11,
+  "runtime_mismatches": 0,
+  "original_test_mismatches": 0,
+  "runtime_modified": false,
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "source_bytes": 47199278,
+  "source_zip_entries": 1606,
+  "source_zip_crc": true,
+  "prior_evidence_sha256": "34aed2e4ac33ae10fd0d91db2b8a89f9a5725b80845a83bb51c7f68743b47cc4",
+  "rom_reverified_this_slice": false,
+  "native_executed": false,
+  "github_binary_publication": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1vTCoJv4j2N7Utyg7pjzYyQXFrBUXk8rJ/view",
+    "sha256": "3f5525ec134ed38d8d4db02186cb94abb9781bdff0174123bd682d2ba75d0f8d",
+    "bytes": 20008,
+    "payload_files": 50
+  }
+}
