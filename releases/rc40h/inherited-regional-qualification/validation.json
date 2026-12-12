@@ -1,0 +1,137 @@
+{
+  "candidate": "RC40H",
+  "baseline_commit": "4574c35a1eb45d2978dbaf4bd5823eda1483a52b",
+  "cartridge_count": 21,
+  "save_version": 50,
+  "source_sha256": "9f013d393ed6846c777e773b3f5388b98bceaa32055ebb6d14fbd71a4eb83d71",
+  "rom_sha256": "9b77511a008c51cb1df2736346ffe27ab281a81180a3bbd2ea6abccc47128588",
+  "archive_entries": 1730,
+  "source_crc": true,
+  "root_runtime_c_h_compared": 59,
+  "root_tests_compared": 83,
+  "root_runtime_test_mismatches": 0,
+  "original_rc40c_inventory": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2,
+    "supplementary_reconciled": 45
+  },
+  "root_sweep": {
+    "distinct": 83,
+    "initial_pass": 78,
+    "initial_fail": 5,
+    "successful_retries": 5,
+    "total_executions": 88,
+    "current_contract_pass": 83,
+    "raw_original_suite_claim": false,
+    "retries": [
+      "presentation: previously accepted tracking contract",
+      "RC1: previously accepted UI and scheduler contract",
+      "RC22: previously accepted shipping menu and lifecycle contract",
+      "Fracture: exact ROM present, current schema assertion",
+      "RC40B reconciliation: live fleet completion before save, unchanged committed CRC"
+    ],
+    "historical_migration_scripts": 2,
+    "persistence_interruption_boundaries": 6891,
+    "rc39b_allocation_comparisons": 320,
+    "rc39b_report_comparisons": 4640
+  },
+  "campaign": {
+    "exact_prior_replays": 2,
+    "replayed_ticks": 194400,
+    "new_extension_ticks": 194400,
+    "supply_replay_crc": "1f57079f",
+    "defense_replay_crc": "130ef96f",
+    "both_saves_byte_identical": true,
+    "paid_turret": {
+      "position": [
+        28,
+        95
+      ],
+      "cost": {
+        "raw": 4,
+        "stone": 2,
+        "metal": 2,
+        "electronics": 1
+      },
+      "crc": "09889764"
+    },
+    "operations": {
+      "initial_face_failure_exit": 134,
+      "alternate_request_admitted": 0,
+      "paid_initial_exit": 134,
+      "retry_requested_admitted": 3,
+      "successful_service_cycles": 2,
+      "shots": 16,
+      "rounds_reloaded": 12,
+      "crates_spent": 2,
+      "crates_replaced": 2,
+      "unit_lost": 1,
+      "target_hp": 8,
+      "deliveries": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "manual_deposits": 0,
+      "cold_crc": "6bb57e63"
+    },
+    "post_operation": {
+      "cycles": 12,
+      "new_fabrication": [
+        0,
+        0
+      ],
+      "deliveries": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "new_crates": 0,
+      "full_ready_samples": 0,
+      "samples": 3240,
+      "night_bad_samples": 1080,
+      "night_samples": 1080,
+      "night_ready_final": 2,
+      "cold_crc": "870cd08c"
+    },
+    "powered_natural_extension": {
+      "cycles": 12,
+      "min_charge": 17100,
+      "unpowered_ticks": [
+        0,
+        0,
+        0
+      ],
+      "target_hp": 8,
+      "natural_raids": 0,
+      "intel_samples": 3240,
+      "remembered_samples": 0,
+      "eligible_samples": 0,
+      "cold_crc": "99312f72"
+    },
+    "cold_receipts": 8,
+    "unique_cold_checkpoint_crcs": 7,
+    "old_bank_preserved_first_outputs": 6
+  },
+  "prior_migration_matrix_528_retained_not_repeated": true,
+  "full_host_root_current_contract_sweep": true,
+  "full_integrated_endurance": false,
+  "powered_natural_contested_survival": false,
+  "verified_runtime_defect": false,
+  "runtime_modified": false,
+  "new_cartridge": false,
+  "native_mgba": false,
+  "github_binary_publication": false,
+  "full_release_acceptance": false,
+  "personal_save_used": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1OTnToA3m6QBrxw53O333sK_spYBHKbB6/view",
+    "sha256": "3dcc666a4715012df252c8305d2410a4a56d4da462e2c639816a9d052fe26ff1",
+    "bytes": 185180,
+    "payload_files": 273
+  }
+}
