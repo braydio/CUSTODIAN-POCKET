@@ -8,11 +8,14 @@ Final RC40V same-input 12 natural/0 requested,34 observed downward ammo incremen
 
 Packed ARM build/header, 12 inherited RC40U controlled tests, source CRC/preservation (1817 parent entries retained,3 changed military_rc22.h/build.py/release_version.h,13 added,1830 total), exact repeat campaign replay pass. Independent clean final archive rebuild not executed; full inherited reconciliation (last original inventory RC40N 34 pass/46 fail/1 timeout/2 blocked), missing exact RC35F.1/RC36A serializer archives, continuous feeder power, fully covered service withdrawal, actual moving carrier destruction and native gameplay/performance/FLASH1M cold-save acceptance remain open. No personal campaign saves accessed or changed.
 
-## Delivery — partial
+## Delivery — complete source in ChatGPT Library; external upload blocked
 
 - [ROM](https://drive.google.com/file/d/117NdXOOlAi08lMdBML_tBR31qTP6L4fz/view) — 16777216 bytes; SHA256 c5e62081724f83c93acea88371f32f82e34a9dc87936c92ccb4b130e50cdee6d. Drive metadata verified.
-- Complete source ZIP CUSTODIAN-GBA-v1.0.0-rc40v-source.zip — 54585898 bytes; SHA256 07482fd0d871d9da0f1ab58ea1f3793a3f8349bd44bae0e6bedc395ca67b41c8. Complete local CRC-verified artifact delivered in chat; Drive upload rejected HTTP403 in two transfer destinations and direct upload. No Drive source link claimed.
+- Complete source ZIP: `CUSTODIAN-GBA-v1.0.0-rc40v-source.zip` — 54585898 bytes; SHA256 07482fd0d871d9da0f1ab58ea1f3793a3f8349bd44bae0e6bedc395ca67b41c8. Local SHA-256 and full ZIP CRC verified.
+- Persistent ChatGPT Library location: `/CUSTODIAN_GENERATED/CUSTODIAN-GBA-v1.0.0-rc40v-source.zip`; direct download: `sandbox:/mnt/data/CUSTODIAN-GBA-v1.0.0-rc40v-source.zip`.
 - [Checksums](https://drive.google.com/file/d/1EKkj5BkTLOzImW0bZuRgMl1bxJsWPNRN/view) — contents verified against both local artifacts.
-- [RC40V folder](https://drive.google.com/drive/folders/1GTy6RzNIn81kLz1hA0SAAqTtGvbs9pku)
+- [RC40V Drive folder](https://drive.google.com/drive/folders/1GTy6RzNIn81kLz1hA0SAAqTtGvbs9pku)
 
-RC40U ROM and source remain intact in Drive pending successful replacement source upload and SHA verification. GitHub binary Release publication remains outstanding. Next: complete archive delivery, test covered access under repeated direct threats, restore continuous feeder power, then qualify an actually dispatched moving carrier.
+Dropbox upload was not possible through the connected upload action: its file-parameter schema rejected the exact generated archive reference. Google Drive rejected the source ZIP with HTTP 403 in both the RC40V transfer folder and a newly created My Drive transfer folder. The exact archive is therefore available as a persistent ChatGPT Library file and direct conversation download, not a Dropbox/Drive source link. The ROM remains in Drive. RC40U ROM and source are intentionally retained until the owner confirms the in-app Library transfer location satisfies replacement-transfer requirements or an external upload succeeds.
+
+GitHub binary Release publication remains outstanding.
