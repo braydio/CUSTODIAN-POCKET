@@ -1,0 +1,126 @@
+{
+  "candidate": "RC40K",
+  "parent_commit": "4271023f096a2c51aa62a1fdf4eb857cd2c72cf4",
+  "cartridge_count": 24,
+  "save_version": 51,
+  "header_revision": 67,
+  "parent_source_sha256": "ea03a6c9311a22440071a79d969caa28394a14b36771a8b8a1dc99c1cc99952f",
+  "parent_rom_sha256": "65ee0ac8bc9348a575559986b32bba1f7a3dd8bbe262fd9b0141fa7d88099949",
+  "owner_feedback": "RC40J slower timing more readable; persistent white looks slow; brief flashes and particle trail; simplify L dodge",
+  "body_source_preserved": true,
+  "body_frames": 216,
+  "manifest_entries_verified": 219,
+  "alpha_mask_mismatches": 0,
+  "packed_body_sha256": "66fcc94ebf44a0fc8753a19e0b5ba612e5e25b41b0f1a95543fe15d46dd19b5b",
+  "neutral_grade": [
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    135,
+    136,
+    137,
+    137,
+    138,
+    139
+  ],
+  "visual_ticks": 27,
+  "held_direction_ticks": 18,
+  "dodge_ticks": 4,
+  "cooldown_ticks": 16,
+  "stamina_cost": 24,
+  "greaves_cost": 16,
+  "trail_max_position_samples": 5,
+  "trail_age_max": 13,
+  "contact_ages": [
+    2,
+    3,
+    17,
+    18
+  ],
+  "white_accent_ages": [
+    2,
+    17
+  ],
+  "effects_separate": true,
+  "existing_quest_combat_fx_retained": true,
+  "reduced_motion_existing_persisted_bit": true,
+  "input": {
+    "neutral_tap_on_release": true,
+    "utility_hold_ticks": 8,
+    "directional_chord_immediate": true,
+    "release_direction": true,
+    "repeat": false,
+    "cooldown_queue": false
+  },
+  "save_payload_unchanged": true,
+  "comparison": {
+    "exact_chord_observations": 461,
+    "actual_v51_crc": "365e9c25",
+    "eight_direction_input_and_fx_pass": true,
+    "active_save_and_motion_preference_pass": true,
+    "trace_reset_on_load": true,
+    "host_captures": 96
+  },
+  "source_crc": true,
+  "clean_rebuild_byte_identical": true,
+  "original_root_tests_unchanged": 83,
+  "full_inherited_sweep": false,
+  "memory": {
+    "ewram": 252876,
+    "iwram_code": 21756,
+    "iwram_bss": 2420,
+    "iwram_safe_headroom": 400
+  },
+  "native_rc40j_owner_feedback": true,
+  "native_rc40k_retest": false,
+  "integrated_endurance": false,
+  "repeated_natural_survival": false,
+  "github_binary_publication": false,
+  "full_release_acceptance": false,
+  "personal_save_used": false,
+  "artifacts": {
+    "rom": {
+      "name": "CUSTODIAN-GBA-v1.0.0-rc40k.gba",
+      "bytes": 16777216,
+      "sha256": "3c21a0dcc2a9db72a75e47628c1517bd593190c0998c69beceb793766805975a",
+      "url": "https://drive.google.com/file/d/1KuQQdH2iNmViQCEO8DxeVfIX6Tjm5gc-/view"
+    },
+    "source": {
+      "name": "CUSTODIAN-GBA-v1.0.0-rc40k-source.zip",
+      "bytes": 54453851,
+      "entries": 1768,
+      "sha256": "341beeb91d8f86828e9a7f29394ca4ba7079824d583a1417f97aa7a80764d2cf",
+      "url": "https://drive.google.com/file/d/1v06N1j-xdX9m7ry-KfTMHc-a6MXtnx_z/view"
+    },
+    "evidence": {
+      "name": "RC40K-evade-controls-fx-evidence.tar.xz",
+      "bytes": 279324,
+      "payload_files": 127,
+      "sha256": "c79fe448e12d7dd7c20d71e2e5a41e6c3002de21f00c37aad443f60ee92865b8",
+      "url": "https://drive.google.com/file/d/1MAVkbqcc6bP7vzpHvkzPl7ZnV1dSatQo/view"
+    },
+    "preview": {
+      "name": "RC40K-evade-fx.png",
+      "bytes": 115537,
+      "sha256": "93b5dd9e35f9772aa9053efe1bf2227cbffc2530c8b7e16efc6db546b94976be",
+      "url": "https://drive.google.com/file/d/14fI_-l50oC-DyhgJzcdxqSUFlcWUfbbl/view"
+    },
+    "detail": {
+      "name": "RC40K-evade-fx-detail.png",
+      "bytes": 48747,
+      "sha256": "65b879b63f0d56d9fcc61a8970f089ba7bee5186531d863d7bbeb36fc4800838",
+      "url": "https://drive.google.com/file/d/1DenljwB6TjkBuwfwag6vNqHf_s7whWTe/view"
+    },
+    "checksums": {
+      "name": "RC40K-SHA256SUMS.txt",
+      "bytes": 484,
+      "sha256": "79444470c8de3801fced2ea53e34cb4090bfb8801dee9e0bbbab6b6f3230b55b",
+      "url": "https://drive.google.com/file/d/1kMgcxFPwlzGM2b_m0PLQGw-N11CbQqlP/view"
+    }
+  }
+}
