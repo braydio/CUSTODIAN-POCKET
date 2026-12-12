@@ -1,0 +1,32 @@
+{
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "supplementary_total": 17,
+  "remaining": 25,
+  "execution": {
+    "exit": 1,
+    "cycles": 12,
+    "admitted": 12,
+    "cleared": 12,
+    "deployed": 54,
+    "deployed_unit_cost_sum": 83,
+    "kills": 33,
+    "expected_kills": 54,
+    "outage_ticks": 0,
+    "repairs": 21,
+    "stored_sum": 240,
+    "scrap": 9,
+    "synthetic_observer_relocation": true,
+    "original_assertion_retained": true
+  },
+  "evidence": {
+    "url": "https://drive.google.com/file/d/16FLjQRqIuNjXFREoptsAGFAdOkMcaZFf/view",
+    "sha256": "4003b2b26fa5e70f936a0a47f2da20ebbee076a359aca8f85ba186b6c1f43110",
+    "bytes": 13928
+  },
+  "runtime_modified": false
+}

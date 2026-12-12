@@ -222,3 +222,6 @@ Historical next step: RC36C Relic Warden progression from published RC36B (super
 
 
 **RC40C command regression batches:** [Seven execution records](releases/rc40c/regression-command-batches/README.md). RC23/25/26 full supplementary passes, 17 cumulative, 25 unreconciled. RC3 deterministic continuation passes, sustained-hostility assertion still fails. Original 34/42/1/2 unchanged.
+
+
+**RC40C sustained reconnaissance:** [Evidence](releases/rc40c/regression-sustained-recon/README.md). Synthetic observer exposure enables 12/12 raids, 54 deployments, 33 kills, zero industrial outage ticks. Original 54-kill assertion still fails; no additional complete pass. Supplementary 17, unresolved 25, original inventory unchanged. Next reconcile full casualty/withdrawal ledger.
