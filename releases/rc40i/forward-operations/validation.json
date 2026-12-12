@@ -1,0 +1,207 @@
+{
+  "candidate": "RC40I",
+  "baseline_commit": "fec3a358c45f4b25a0430c034378f57d7014d6d4",
+  "cartridge_count": 22,
+  "save_version": 51,
+  "source_sha256": "26476151d179b427da3e9d8700c5421926108796ca1e7cde5f94582ddd3b4c3d",
+  "rom_sha256": "a057fe8caff16896c44092607b37585023e44bcab781d2455477d4aef28ac491",
+  "source_entries": 1763,
+  "source_crc": true,
+  "all_source_files_compared": 1763,
+  "root_runtime_headers": 59,
+  "root_tests": 83,
+  "mismatches": 0,
+  "parent_sha256": "69557adf0392e24ad50952a0e2540b16a294d00dae92f5ae85a0f244938a87cc",
+  "parent_crc": "51f2ef81",
+  "balanced_policies_retained": true,
+  "all_four_assignments_preserved": true,
+  "forward_route_quantity": [
+    2,
+    1
+  ],
+  "paid_placements": 5,
+  "paid_cost": {
+    "raw": 18,
+    "stone": 10,
+    "metal": 6,
+    "electronics": 3
+  },
+  "manual_manufacturing_deposits": 0,
+  "requested_raids": 6,
+  "natural_raids": 0,
+  "rounds_fired": 18,
+  "rounds_reloaded": 18,
+  "forward_crates_consumed": 3,
+  "forward_crates_delivered": 3,
+  "home_crates_produced": 3,
+  "unit_losses": 0,
+  "all_units_survive": true,
+  "final_vanguard": {
+    "hp": 8,
+    "ammo": 12,
+    "charge": 1200
+  },
+  "final_target_hp": 8,
+  "initial_forward_raw": 8,
+  "final_forward_raw": 2,
+  "final_crates_home": 8,
+  "final_crates_forward": 4,
+  "operation_route_deliveries": [
+    4,
+    4,
+    4,
+    3
+  ],
+  "first_three": {
+    "ticks": 26422,
+    "raids": 3,
+    "shots": 11,
+    "reloaded": 6,
+    "forward_crates_used": 1,
+    "delivered": 1,
+    "home_replacement": 1,
+    "deliveries": [
+      4,
+      2,
+      2,
+      1
+    ],
+    "fabrication": [
+      4,
+      2
+    ],
+    "civic_net_dawn_lower_bound": 2,
+    "outages": [
+      0,
+      675,
+      0
+    ],
+    "mincharge": 6975,
+    "full_ready": 0,
+    "samples": 880,
+    "night_bad": 50,
+    "night_samples": 306,
+    "crc": "4f2d9cbb",
+    "duplicate_observer_save_byte_identical": true
+  },
+  "fourth": {
+    "ticks": 8625,
+    "raids": 1,
+    "shots": 1,
+    "reloaded": 6,
+    "forward_crates_used": 1,
+    "delivered": 1,
+    "home_replacement": 1,
+    "outages": [
+      0,
+      225,
+      0
+    ],
+    "mincharge": 6975,
+    "full_ready": 0,
+    "samples": 287,
+    "night_bad": 20,
+    "night_samples": 107,
+    "crc": "a75fbd34"
+  },
+  "corrected_grid": {
+    "battery_only_charge": 20344,
+    "required_charge": 24300,
+    "battery_only_exit": 134,
+    "capacity": 43200,
+    "initial_charge": 43182,
+    "day_gen": 24,
+    "night_demand": 9,
+    "discharge": 16,
+    "crc": "a5035837"
+  },
+  "final_two": {
+    "ticks": 17735,
+    "raids": 2,
+    "shots": 6,
+    "reloaded": 6,
+    "forward_crates_used": 1,
+    "delivered": 1,
+    "home_replacement": 1,
+    "deliveries": [
+      0,
+      2,
+      2,
+      1
+    ],
+    "fabrication": [
+      0,
+      2
+    ],
+    "outages": [
+      0,
+      0,
+      0
+    ],
+    "mincharge": 18900,
+    "full_ready": 0,
+    "samples": 591,
+    "night_bad": 10,
+    "night_samples": 184,
+    "crc": "53a00be4"
+  },
+  "quiet": {
+    "cycles": 12,
+    "ticks": 97200,
+    "deliveries": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "fabrication": [
+      4,
+      0
+    ],
+    "civic_net_dawn_lower_bound": 2,
+    "new_crates": 0,
+    "natural_raids": 0,
+    "outages": [
+      0,
+      0,
+      0
+    ],
+    "mincharge": 18900,
+    "full_ready": 0,
+    "samples": 3240,
+    "night_bad": 0,
+    "night_samples": 1080,
+    "crc": "0c050f6c"
+  },
+  "measured_operation_ticks": 52782,
+  "independent_measured_ticks": 149982,
+  "duplicate_observer_ticks": 26422,
+  "independent_cold_receipts": 18,
+  "unique_crc": 11,
+  "old_bank_comparisons": 10,
+  "corruption_fallback_crc": "53a00be4",
+  "receipts": {
+    "total": 38,
+    "exit0": 35,
+    "exit134": 3
+  },
+  "prior_migration_1063_retained": true,
+  "prior_focused29_retained": true,
+  "full_rc40i_regression": false,
+  "integrated_endurance": false,
+  "powered_natural_contested_survival": false,
+  "verified_runtime_defect": false,
+  "runtime_modified": false,
+  "new_cartridge": false,
+  "native_mgba": false,
+  "github_binary_publication": false,
+  "full_release_acceptance": false,
+  "personal_save_used": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1XdQnb_Pl4N0jh15xtmoyA2J-FwW5kPMI/view",
+    "sha256": "0fd8912c41bc527666735ef316b3f33ec65a4dc7674c94a2943317ca87a8bb82",
+    "bytes": 28512,
+    "payload_files": 111,
+    "explicit_exit_receipts": 38
+  }
+}
