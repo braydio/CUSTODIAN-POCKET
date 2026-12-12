@@ -1,0 +1,3 @@
+# RC40C command regression batches
+
+Seven preserved executions: RC3 maintained diagnostic exit1 (1800-tick deterministic continuation passes before preserved sustained-hostility assertion fails), RC23/25/26 first diagnostics exit1, revised RC23/25/26 complete passes exit0. Original 34/42/1/2 inventory unchanged; supplementary 17, unresolved original failures 25. No production changes. [Executable evidence](https://drive.google.com/file/d/1riik9h6pgbVMH0zoMCe5J7LG-OL1vvoL/view) SHA256 c1cbc6d7c8ced2e9eb7967f8a174f80e663c8076d76dbc63e0e4f4837da9478e, 15960 bytes. Manifest checked locally and Drive hash verified. Authoring chat URL not supplied.

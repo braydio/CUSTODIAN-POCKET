@@ -1,0 +1,25 @@
+{
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "supplementary_total": 17,
+  "remaining": 25,
+  "executions": {
+    "rc3_diagnostic": 1,
+    "rc23_diagnostic": 1,
+    "rc25_diagnostic": 1,
+    "rc26_diagnostic": 1,
+    "rc23_reconciled": 0,
+    "rc25_reconciled": 0,
+    "rc26_reconciled": 0
+  },
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1riik9h6pgbVMH0zoMCe5J7LG-OL1vvoL/view",
+    "sha256": "c1cbc6d7c8ced2e9eb7967f8a174f80e663c8076d76dbc63e0e4f4837da9478e",
+    "bytes": 15960
+  },
+  "runtime_modified": false
+}
