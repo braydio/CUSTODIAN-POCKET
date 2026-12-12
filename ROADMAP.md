@@ -213,3 +213,6 @@ Historical next step: RC36C Relic Warden progression from published RC36B (super
 
 
 **RC40C presentation and raid regression batch:** [Evidence](releases/rc40c/regression-presentation-raid/README.md). Presentation reconciled under documented camera tracking contract; 12 supplemental passes, 30 original failures unresolved. RC1 current UI passes but raid assertion fails; RC3 executes three cycles with two raids, retains failed three-raid assertion. Original 34/42/1/2 unchanged. Next scheduler ingress/eligibility; historical archive retrieval, broader endurance, native and binary publication remain open.
+
+
+**RC40C scheduler intelligence regression:** [Evidence](releases/rc40c/regression-scheduler-intelligence/README.md). RC3 night-two deferral explained by intel TTL expiration and night-three reacquisition; original three-raid failure retained. RC1 focused legacy retry and current strategic invalid/valid target plus visible/offscreen withdrawal-refund checks passed; full suite reconciliation pending. Original 34/42/1/2, 12 complete supplementary passes, 30 unresolved. No runtime change.

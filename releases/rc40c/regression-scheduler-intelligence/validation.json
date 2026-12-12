@@ -1,0 +1,78 @@
+{
+  "baseline": "RC40C",
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "supplementary_full_passes": 12,
+  "remaining_original_failures": 30,
+  "rc3": {
+    "exit": 1,
+    "original_assertion_retained": true,
+    "night_launches": [
+      2,
+      0,
+      3
+    ],
+    "reserve_costs": [
+      2,
+      0,
+      3
+    ],
+    "intel_transitions": [
+      {
+        "tick": 1350,
+        "sector": 9,
+        "target": 9276,
+        "value": 7
+      },
+      {
+        "tick": 1650,
+        "sector": 9,
+        "target": 9020,
+        "value": 8
+      },
+      {
+        "tick": 10950,
+        "sector": 9,
+        "target": 65535,
+        "prior_age": 35
+      },
+      {
+        "tick": 16200,
+        "sector": 9,
+        "target": 9020,
+        "value": 8
+      }
+    ],
+    "observer_identity_not_instrumented": true
+  },
+  "rc1": {
+    "legacy_focused_exit": 0,
+    "strategic_focused_exit": 0,
+    "full_suite_pass": false,
+    "synthetic_fixture": true,
+    "reserves": [
+      10,
+      10,
+      8,
+      8,
+      9,
+      9,
+      10
+    ],
+    "no_duplicate_refund": true
+  },
+  "runtime_modified": false,
+  "rom_sha256": "9bc33dbc19c1f8f4b46afe22fcc9c8dbec8a164a29720672fce596a41fc82855",
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1js4aUkUb26iVQE-9YmuHc_UAwBYHWgHi/view",
+    "sha256": "b16ff95198d420b97229fef346cdf838e63a21fd2c829bcfbc2ef4ae33869866",
+    "bytes": 11736
+  },
+  "native_executed": false,
+  "github_binary_publication": false
+}
