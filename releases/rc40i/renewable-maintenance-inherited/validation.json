@@ -1,0 +1,230 @@
+{
+  "candidate": "RC40I",
+  "baseline_commit": "3c677dcd3587ccc3ebdd01b26f52e4e849975cb1",
+  "cartridge_count": 22,
+  "save_version": 51,
+  "source_sha256": "26476151d179b427da3e9d8700c5421926108796ca1e7cde5f94582ddd3b4c3d",
+  "rom_sha256": "a057fe8caff16896c44092607b37585023e44bcab781d2455477d4aef28ac491",
+  "source_entries": 1763,
+  "source_crc": true,
+  "root_runtime_headers": 59,
+  "root_tests": 83,
+  "source_mismatches": 0,
+  "disposable_work_runtime_test_mismatches": 0,
+  "prior_rc40c_inventory": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2,
+    "supplementary_reconciled": 45
+  },
+  "prior_rc40i_migrations_1063_retained": true,
+  "prior_rc40i_affected_29_retained": true,
+  "host_sweep": {
+    "distinct": 83,
+    "pass": 83,
+    "fail": 0,
+    "executions": 83,
+    "previous_current_contract_variants": true,
+    "unmodified_historical_assertions_claim": false,
+    "historical_migration_writers": 2,
+    "interrupted_flash_boundaries": 6923,
+    "rc39b_allocation_comparisons": 320,
+    "rc39b_report_comparisons": 4640
+  },
+  "forward": {
+    "parent_crc": "0c050f6c",
+    "parent_sha256": "a3f92622551b1a75d05cc97a4c74d1f8c5592a8cc2abbfe305dbdcb1162288a0",
+    "paid_placements": 2,
+    "cost": {
+      "raw": 6,
+      "stone": 3,
+      "metal": 0,
+      "electronics": 0
+    },
+    "layout_crc": "e374449d",
+    "primed_crc": "e58258bd",
+    "workshop_initial_raw": 2,
+    "workshop_primed_raw": 6,
+    "all_four_routes_preserved": true,
+    "balanced_policies_retained": true,
+    "requested_raids": 6,
+    "natural_raids": 0,
+    "rounds_fired": 18,
+    "rounds_reloaded": 18,
+    "forward_crates_consumed": 3,
+    "forward_crates_delivered": 3,
+    "home_replacement_crates": 3,
+    "losses": 0,
+    "deliveries": [
+      4,
+      2,
+      2,
+      3
+    ],
+    "fabrication": [
+      4,
+      2
+    ],
+    "civic_net_dawn_lower_bound": 2,
+    "ticks": 53206,
+    "raw_chain_initial": 6,
+    "raw_extracted": 15,
+    "raw_consumed": 6,
+    "raw_arrivals": 10,
+    "raw_chain_final": 15,
+    "workshop_raw_final": 10,
+    "upstream_raw_final": 5,
+    "manual_material_deposits": 0,
+    "outages": [
+      0,
+      0,
+      0
+    ],
+    "minimum_charge": 17100,
+    "final_vanguard": {
+      "hp": 8,
+      "ammo": 12,
+      "charge": 1200
+    },
+    "final_target_hp": 8,
+    "final_home_crates": 8,
+    "final_forward_crates": 4,
+    "full_ready_samples": 0,
+    "samples": 1773,
+    "night_bad": 0,
+    "night_samples": 540,
+    "cold_crc": "c6afb56d",
+    "quiet": {
+      "ticks": 97200,
+      "cycles": 12,
+      "raw_produced": 0,
+      "raw_used": 0,
+      "workshop_raw": 10,
+      "deliveries": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fabrication": [
+        0,
+        0
+      ],
+      "new_crates": 0,
+      "natural_raids": 0,
+      "outages": [
+        0,
+        0,
+        0
+      ],
+      "minimum_charge": 17100,
+      "full_ready": 0,
+      "samples": 3240,
+      "night_bad": 0,
+      "night_samples": 1080,
+      "cold_crc": "3cb4eb89"
+    }
+  },
+  "natural": {
+    "separate_prior_campaign_branch": true,
+    "parent": "RC40G west-bank.sav",
+    "parent_current_projection_crc": "2c3cfa3c",
+    "early_exposed_crc": "2c048264",
+    "ready_crc": "41d0bc0a",
+    "paid_placements": 8,
+    "paid_cost": {
+      "raw": 23,
+      "stone": 11,
+      "metal": 6,
+      "electronics": 3
+    },
+    "charge_ready": 32584,
+    "capacity": 43200,
+    "discharge": 16,
+    "night_demand": 9,
+    "legal_ingress": 9,
+    "cycles": 12,
+    "ticks": 97200,
+    "actual_automatic_launches": 1,
+    "requested_raids": 0,
+    "injected_intelligence": false,
+    "operation_size": 4,
+    "target": [
+      79,
+      19
+    ],
+    "launch_tick": 1025550,
+    "launch_clock": 4950,
+    "launch_charge": 33129,
+    "powered_active_ticks": 607,
+    "active_ticks": 607,
+    "outages": [
+      0,
+      0,
+      0
+    ],
+    "min_charge": 12888,
+    "target_hp_initial": 8,
+    "target_hp_final": 0,
+    "damage": 8,
+    "repaired": 0,
+    "remembered_samples": 156,
+    "eligible_samples": 107,
+    "cold_crc": "ed57f022",
+    "repair_setup_failures": [
+      {
+        "reason": "wrong catalogue selection40, logistics terminal; next placement rejected",
+        "exit": 134,
+        "terminal_checkpoint_crc": "9e6a3b00"
+      },
+      {
+        "reason": "correct workshop34 rejected, no free field slot",
+        "exit": 134
+      },
+      {
+        "reason": "alternate correct workshop34 rejected, no free field slot",
+        "exit": 134
+      }
+    ],
+    "field_slots_capacity": 8,
+    "field_slots_occupied": 8,
+    "field_slots_free": 0,
+    "natural_admission_with_continuous_power_pass": true,
+    "natural_target_survival_pass": false
+  },
+  "cold": {
+    "checkpoints": 16,
+    "distinct_crcs": 15,
+    "active_bank_byte_preservation": 13,
+    "corruption_fallbacks": 2,
+    "fallback_crcs": [
+      "c6afb56d",
+      "41d0bc0a"
+    ]
+  },
+  "receipts": {
+    "regression": 83,
+    "other_explicit": 28,
+    "other_exit0": 25,
+    "other_exit134": 3,
+    "initial_survey_compile_exit1_retained": true
+  },
+  "renewable_forward_maintenance_bounded_pass": true,
+  "full_host_root_current_contract_sweep": true,
+  "integrated_endurance": false,
+  "powered_repeated_natural_contested_survival": false,
+  "verified_runtime_defect": false,
+  "runtime_modified": false,
+  "new_cartridge": false,
+  "native_mgba": false,
+  "github_binary_publication": false,
+  "full_release_acceptance": false,
+  "personal_save_used": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/191QugoojWQ-Q5FrxZ1BGd7AwFG4LdCLN/view",
+    "sha256": "9f4e19a9e7c0707893a31b7f0684d955152b05ab084a593ac043c4630faa122a",
+    "bytes": 153752,
+    "payload_files": 286
+  }
+}
