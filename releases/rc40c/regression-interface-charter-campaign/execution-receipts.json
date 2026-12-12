@@ -1,0 +1,72 @@
+[
+  {
+    "name": "ui_rc4",
+    "kind": "host_suite",
+    "exit_code": 0,
+    "source": "sources/next_test_ui_rc4.py",
+    "source_sha256": "44bd57d56ce482f9ceb8656bc5525ee024cf659741d5c49abb8c95beada22b82",
+    "log": "logs/ui_rc4.log",
+    "log_sha256": "5de8219928e6a988521e8a7071c519344ba1da3af6c72c31a5fe6f6cbca261be",
+    "command": "timeout 60s python -u next_test_ui_rc4.py"
+  },
+  {
+    "name": "ui_rc5",
+    "kind": "host_suite",
+    "exit_code": 0,
+    "source": "sources/next_test_ui_rc5.py",
+    "source_sha256": "4d598e2dc80a0a82f97e97674d78d88e808b0fcc89eb326a16fa99260c4d5c6c",
+    "log": "logs/ui_rc5.log",
+    "log_sha256": "39256b0a6c529bcc95aab296cffe91783d8fe4606e4dd09094ea962e9c81a729",
+    "command": "timeout 60s python -u next_test_ui_rc5.py"
+  },
+  {
+    "name": "rc38e",
+    "kind": "host_suite",
+    "exit_code": 0,
+    "source": "sources/next_test_rc38e.py",
+    "source_sha256": "5b9a34c0905077414589324bda8e45e7f9492066aa6a5d0379b0271004b4f920",
+    "log": "logs/rc38e.log",
+    "log_sha256": "e8d3d7492114ecbc01e062eb5f9f8fe7580b7d05e96275162ab7701b02779d86",
+    "command": "timeout 60s python -u next_test_rc38e.py"
+  },
+  {
+    "name": "full",
+    "kind": "host_suite_replay",
+    "exit_code": 0,
+    "source": "sources/next_reconcile_rc3_integrated.py",
+    "source_sha256": "7a9d7898dd82c812015695d3bb5ee4626d8bf987d298b0b2f1f61c77cd2a3171",
+    "log": "logs/full.log",
+    "log_sha256": "e151a19290b62538e32a764ea3265353391faa79f7cf998bd00e583ef84ec4e6",
+    "command": "timeout 120s python -u next_reconcile_rc3_integrated.py"
+  },
+  {
+    "name": "validation",
+    "kind": "ledger_validator",
+    "exit_code": 0,
+    "source": "logs/verify_integrated.py",
+    "source_sha256": "af2ac125c7dbef1fa434b99cf39c2babbe6377caf2e8499202beb16335e561ab",
+    "log": "logs/validation.log",
+    "log_sha256": "d65d28ff28894bc419b9816eec9998b4d6b906f507f8854725cbb4a79feae045",
+    "command": "python verify_integrated.py"
+  },
+  {
+    "name": "rc3_initial",
+    "kind": "host_suite",
+    "exit_code": 1,
+    "source": "sources/next_test_rc3_initial.py",
+    "source_sha256": "f08559f0595d359f900a4c8d91a8ecda088ba98c36430c7e1a139bf73f9b8cf1",
+    "log": "logs/rc3_initial.log",
+    "log_sha256": "943aec1ce739462153e854bd8fc4603cd920598c9b0c981330b5268685a50b2d",
+    "command": "timeout 60s python -u next_test_rc3_initial.py"
+  },
+  {
+    "name": "rc3_contract",
+    "kind": "host_suite",
+    "exit_code": 0,
+    "source": "sources/next_test_rc3_contract.py",
+    "source_sha256": "3784b4909b2ac490c64381fcf1f7359c59cd846eab0d314cce31a7eaf7e33f6d",
+    "log": "logs/rc3_contract.log",
+    "log_sha256": "5f17e652aaa2568690f3e98265c28f66eacce7574b0fd168140b770e56b38416",
+    "command": "timeout 60s python -u next_test_rc3_contract.py"
+  }
+]

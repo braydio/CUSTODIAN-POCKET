@@ -1,0 +1,98 @@
+{
+  "baseline_commit": "e97421237a0f04bd19ad6d8072c3e27e4a2ca14c",
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "new_unique_supplementary_pass": [
+    "test_ui_rc4.py",
+    "test_ui_rc5.py",
+    "test_rc38e.py",
+    "test_rc3.py"
+  ],
+  "replayed_already_credited": "test_rc3_campaign.py",
+  "supplementary_total": 42,
+  "remaining_original_failures": 0,
+  "historical_timeout_open": "test_acceptance.py",
+  "historical_migration_dependencies_open": [
+    "test_rc36a_migration.py",
+    "test_rc36b_migration.py"
+  ],
+  "executions": {
+    "total": 7,
+    "host_suite_pass": 5,
+    "host_suite_fail": 1,
+    "validator_pass": 1,
+    "timeout": 0
+  },
+  "runtime_files_byte_compared": 57,
+  "original_tests_byte_compared": 79,
+  "runtime_mismatches": 0,
+  "original_test_mismatches": 0,
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "source_bytes": 47199278,
+  "source_entries": 1606,
+  "source_zip_crc": true,
+  "route_delivery": {
+    "preloaded_links": 0,
+    "actual_links": 2,
+    "source_before": 8,
+    "source_after": 0,
+    "destination_stock": [
+      4,
+      4
+    ],
+    "delivery_counts": [
+      1,
+      1
+    ],
+    "cargo_lost": 0,
+    "remaining_charge": [
+      1994,
+      1989
+    ],
+    "synthetic_fixture": true,
+    "menu_claim": true,
+    "archived_v44_to_v46_migration": true
+  },
+  "campaign_replay": {
+    "fresh_ticks": 24356,
+    "fresh_raids_by_night": [
+      1,
+      0,
+      1
+    ],
+    "night_two_retry_windows_without_target": 15,
+    "historical_mandatory_three_raids": false,
+    "fresh_final_hp": 100,
+    "fresh_advanced_progression_complete": true,
+    "maintained_nights": 12,
+    "maintained_deployed": 54,
+    "raid_actor_deaths": 32,
+    "raid_actor_returns": 22,
+    "refunded_reserves": 22,
+    "reserve_cost": 90,
+    "turret_hits": 81,
+    "outage_ticks": 0,
+    "stored_sum": 240,
+    "repair_count": 0,
+    "total_defeated_counter": 46,
+    "historical_54_kill_assertion": false,
+    "synthetic_recon": true,
+    "deterministic_continuation_ticks": 1800,
+    "ledger_byte_identical_to_prior": true
+  },
+  "runtime_modified": false,
+  "rom_reverified_this_slice": false,
+  "native_executed": false,
+  "github_binary_publication": false,
+  "full_acceptance": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1ZaEwDOGvAWnl2TDQc6YcI50-7gVDvlMO/view",
+    "sha256": "459d7c332a6766347c2bd412672e9a9efc249a903f9835d019c0de7c56c177c5",
+    "bytes": 276968,
+    "payload_files": 47
+  }
+}
