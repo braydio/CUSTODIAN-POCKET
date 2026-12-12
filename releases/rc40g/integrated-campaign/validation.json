@@ -1,0 +1,247 @@
+{
+  "candidate": "RC40G",
+  "baseline_commit": "215fb978d58a5ba73c7bbb2ddac7179378c14ed3",
+  "cartridge_count": 20,
+  "save_version": 50,
+  "source_sha256": "6ce96d294cafb4f672b1da1543e631502c43f82dfc1a9ebc66694ffc82b3a31f",
+  "source_bytes": 47056237,
+  "source_entries": 1722,
+  "source_crc": true,
+  "all_archive_files_byte_compared": 1722,
+  "root_runtime_c_h_compared": 58,
+  "root_tests_compared": 83,
+  "mismatches": 0,
+  "rom_sha256": "2a0cf1832bfa7243878e40e3ec08fc976472a39564aac191fe381d17a5b363b5",
+  "rom_bytes": 16777216,
+  "rom_header_revision": 63,
+  "rom_header_checksum_valid": true,
+  "prior_rc40g_migration_fixtures": 528,
+  "new_migration_sweep": false,
+  "original_rc40c_inventory": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2,
+    "supplementary_reconciled": 45
+  },
+  "first_save_old_bank_preserved": 3,
+  "parents": {
+    "campaign_v50": "1472f47d5e85b4fb7eb647fadb3009cf35b3dbf0e07bb091ceb6e02bbe29c873",
+    "exposed_v46": "b051a8061fd7a2528f9058f3b895c5d7191b4208362bef157b60000239cbc115",
+    "near_v46": "e2f980910e4a3cabe525845014c6924ae3ea34eadac82613e9160d36385a0671"
+  },
+  "paid_stone": {
+    "quarry": [
+      29,
+      85
+    ],
+    "source_depot": [
+      26,
+      85
+    ],
+    "destination_depot": [
+      30,
+      97
+    ],
+    "source_sector": 8,
+    "destination_sector": 12,
+    "paid_placements": 6,
+    "cost_raw": 19,
+    "cost_stone": 8,
+    "existing_paid_vehicle_slot": 3,
+    "cycles": 12,
+    "ticks": 97200,
+    "new_stone": 22,
+    "total_initial": 10,
+    "total_final": 32,
+    "measured_delivered": 6,
+    "collected": 6,
+    "foundation_spend": 1,
+    "additional_delivery_after_collection_before_reassignment": 2,
+    "forward_ammo_route_temporarily_reassigned": true,
+    "original_metal_and_electronic_routes_preserved": true,
+    "ammo_route_restored": true,
+    "conservation_every_cycle": true,
+    "cold_crc": "4d3ebca4"
+  },
+  "integrated": {
+    "paid_conduit": [
+      29,
+      15
+    ],
+    "paid_substation": [
+      30,
+      15
+    ],
+    "cost": {
+      "raw": 5,
+      "stone": 2,
+      "metal": 4,
+      "electronics": 3
+    },
+    "initial_priming_deliveries": [
+      0,
+      4,
+      2,
+      0
+    ],
+    "initial_priming_crates_net_increase": 2,
+    "cycles": 12,
+    "ticks": 97200,
+    "new_fabrication": [
+      4,
+      2
+    ],
+    "civic_net_dawn_increment_lower_bound": 2,
+    "new_crates_in_measured_window": 0,
+    "raw_net_positive_increments": 10,
+    "delivery_delta": [
+      4,
+      4,
+      0,
+      0
+    ],
+    "final_charge": [
+      2048,
+      2048,
+      2048,
+      2048
+    ],
+    "full_ready_samples": 0,
+    "samples": 3240,
+    "night_bad": 0,
+    "night_samples": 1080,
+    "new_natural_raids": 0,
+    "final_readiness": {
+      "held": 7,
+      "industry": 0,
+      "night": 3,
+      "links": 2,
+      "home": 0,
+      "missions": 2,
+      "warden": 1
+    },
+    "blocked_inflight_electronics": 2,
+    "destination_raw": 14,
+    "destination_metal": 6,
+    "cold_crc": "1f57079f",
+    "managed_unblock": {
+      "paused_raw_feed": true,
+      "collected_saturated_depot": true,
+      "waiting_electronics_delivered": 2,
+      "manual_input_deposits": 0,
+      "further_deliveries": [
+        2,
+        8,
+        4,
+        0
+      ],
+      "crates_before": 5,
+      "crates_after": 8,
+      "new_crates": 3,
+      "cold_crc": "91fd1fc7"
+    },
+    "documented_backpressure": true,
+    "four_concurrent_productive_flows_pass": false
+  },
+  "defense": {
+    "initial_setup": {
+      "natural_raid": 1,
+      "target": [
+        79,
+        19
+      ],
+      "size": 5,
+      "clock": 4950,
+      "both_supporting_turrets_unpowered": true,
+      "target_hp_final": 0,
+      "cold_crc": "cc4ac02e"
+    },
+    "early_precharge_failed": {
+      "natural_raid": 1,
+      "target": [
+        81,
+        18
+      ],
+      "size": 5,
+      "clock": 4950,
+      "first_turret_power": 2,
+      "second_turret_power": 0,
+      "solar_hp_final": 0,
+      "exit": 134,
+      "cold_crc": "d6a55e78"
+    },
+    "west_precharge": {
+      "stored": 32400,
+      "discharge": 12,
+      "night_demand": 9,
+      "both_turrets_powered": true,
+      "legal_ingress": 9,
+      "retreat_failure_exit": 134,
+      "retry_success": true,
+      "cycles": 12,
+      "raids": 0,
+      "target_hp": 8,
+      "minimum_charge": 6975,
+      "turret_unpowered_ticks": [
+        0,
+        0,
+        2700
+      ],
+      "night_bad_samples": 0,
+      "night_samples": 1080,
+      "byte_identical_traced_replay": true,
+      "cold_crc": "c1e89e64"
+    },
+    "fourth_battery": {
+      "paid_cost": {
+        "raw": 3,
+        "stone": 2,
+        "metal": 2,
+        "electronics": 1
+      },
+      "initial_charge": 42003,
+      "capacity": 43200,
+      "discharge": 16,
+      "day_gen": 20,
+      "night_demand": 9,
+      "cycles": 12,
+      "ticks": 97200,
+      "minimum_charge": 16195,
+      "turret_unpowered_ticks": [
+        0,
+        0,
+        0
+      ],
+      "target_hp": 8,
+      "new_raids": 0,
+      "cold_crc": "130ef96f"
+    },
+    "powered_repeated_natural_contest_pass": false
+  },
+  "distinct_measured_windows": 4,
+  "distinct_measured_ticks": 388800,
+  "duplicate_observation_ticks": 97200,
+  "independent_cold_restores": 21,
+  "receipts": {
+    "explicit_exit_receipts": 37,
+    "exit0": 35,
+    "exit134": 2
+  },
+  "full_inherited_regression": false,
+  "integrated_endurance": false,
+  "verified_runtime_defect": false,
+  "runtime_modified": false,
+  "new_cartridge": false,
+  "native_mgba": false,
+  "github_binary_publication": false,
+  "full_release_acceptance": false,
+  "personal_save_used": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1lg2SACaYzITTGVcXRC8T-GxP7LR2PgzV/view",
+    "sha256": "d23c6557ccffa475d4ebb2676a33c5e5a74d9684e14940454e4cfe5409adbe81",
+    "bytes": 34236,
+    "payload_files": 137,
+    "explicit_exit_receipts": 37
+  }
+}
