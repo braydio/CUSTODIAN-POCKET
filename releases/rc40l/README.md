@@ -1,0 +1,16 @@
+# RC40L — Persistent frontier reconnaissance
+
+25th complete cartridge candidate. Exact RC40K parent ROM and source SHA256 verified; clean parent rebuilt identically. Actual runtime changes only territory.h (surviving replacement Watcher recurring adjacent-sector assignments, existing persisted patrol index, 150-tick cadence, no hidden intelligence or free spawn) and release_version.h (RC40L). Original authored surveyor, initial replacement reserve debit, raid admission, deterrence, RC40K controls/effects and v51 save layout unchanged. No personal save used.
+
+Final source ZIP 1773 entries; all 1768 parent entries preserved except those two headers, five new release/qualification files. ZIP CRC passed, independent final-archive clean packed build reproduced ROM exactly. Focused scout contract passed including active assignment v51 cold restore, no teleport or reserve debit, operation/alert/stun/cadence guards and opening scout unchanged. All eight inherited RC40K input/effect directions and active save test passed; RC38D root suite passed. Original RC16 suite fails obsolete vacant influence decay assertion identically on exact RC40K and RC40L; raw failures preserved. No full inherited sweep or native pacing claim.
+
+Exact disposable RC40I frontier-protection final v51 state CRC365e9c25: parent stationary at 111,19 for 97200 ticks and no new launch. RC40L reassigns scout, one naturally admitted three-actor raid, 575 active ticks. Repair-feed extractor81,15 destroyed, original protected extractor79,19 stays 8/8; four tracked turrets continuously powered. No additional regional deliveries, 128 assignment-start observations, cold state e3db404e. Active bank0 generation119 retained byte-for-byte; alternate bank1 generation120 written. Next-loop additional 97200 ticks from candidate cold state: feeder already recovered to 8/8 and remains intact, workshop12/12 raw20, four turrets 8/8 and powered at cycle checkpoints, zero new raids and feeder stock transfers. Recovery and quiet endurance, not repeated survival or integrated demand acceptance. Replacement scout still cycles within eastern sectors after initial new raid. Next priority paid feeder coverage, repeated natural survival and integrated demand; broader scout route reach to be evaluated, not unconditional extra raids. Full inherited sweep, native mGBA and GitHub binary publication still outstanding.
+
+## Verified Drive deliverables
+
+- [RC40L GBA](https://drive.google.com/file/d/1ezpeweXqVYOmABK_VLLCtY1yj_vTKISe/view) — 16777216 bytes; SHA256 619c780350cd1703e387bd5dd8a73db9aa9cd2faaf09d91e972bedf19e06e357
+- [Full source ZIP](https://drive.google.com/file/d/12gy54ecFeu8dJ-UjGS6I0QvwMFNPxt0w/view) — 54459105 bytes; SHA256 a0320bdfc4d3d31c90a3b895724978cb2447ec0804ee0321d2549e94d31c3637
+- [Executable evidence](https://drive.google.com/file/d/1_gIDIgD9cTACoNA2pcFvqB45Zh4i0vlR/view) — 10908 bytes; SHA256 edbf0fc5a433dd1197e3a871f1c427fbb7a326480ffb7b5e82213c0fc558c7f2
+- [SHA256SUMS](https://drive.google.com/file/d/1thYCeRIEAOM-Umr0OWpOzZd3w_tLNCil/view) — 304 bytes; SHA256 54cd8dea2c0e31517a29500921e7b406dca17782c089e1f118a6e5d88009ec11
+
+All four Drive metadata sizes and SHA256 values match local artifacts. Source and ROM stored as separate full assets in the RC40L sibling folder. No GitHub Release binary attached.
