@@ -1,0 +1,92 @@
+[
+  {
+    "execution": "build",
+    "exit": 0,
+    "log": "build.log",
+    "log_sha256": "ca01c3424fe2d79c107a786cb6b87917df9614de009a45bf090ac90a2a8ce9ab"
+  },
+  {
+    "execution": "charter-cold",
+    "exit": 0,
+    "log": "charter-cold.log",
+    "log_sha256": "aa6fa49e500902fe83058a54a2aeaedd5feb36bb55f09254d7e4a8d8465edf96"
+  },
+  {
+    "execution": "charter",
+    "exit": 0,
+    "log": "charter.log",
+    "log_sha256": "20e40ae33a35d5abb4cd0337f0c7fe55ec2759ebc1ac9127df9914a9b58d3461"
+  },
+  {
+    "execution": "compile-initial",
+    "exit": 1,
+    "log": "compile-initial.log",
+    "log_sha256": "da6aa99ca4e3cb898e00f637dc81dbc616e64dcc421643fa02c2297e898ccd0f"
+  },
+  {
+    "execution": "compile",
+    "exit": 0,
+    "log": "compile.log",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "execution": "defense-cold",
+    "exit": 0,
+    "log": "defense-cold.log",
+    "log_sha256": "85a246cd9a8c334f43645b07be1201fcf26af4bad0fec6355cec050ad9771e24"
+  },
+  {
+    "execution": "defense",
+    "exit": 0,
+    "log": "defense.log",
+    "log_sha256": "4f961c953f1978a87f5b59b23e686d82a9bbcde6f529d100ea2bc3fb26a8e59e"
+  },
+  {
+    "execution": "recovery-cold",
+    "exit": 0,
+    "log": "recovery-cold.log",
+    "log_sha256": "6091ab48b84d3123c2abc4183f3e53b1db1e967bc6c5659e04d0f7db9f94bc08"
+  },
+  {
+    "execution": "recovery-compile",
+    "exit": 0,
+    "log": "recovery-compile.log",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "execution": "recovery-initial-compile",
+    "exit": 0,
+    "log": "recovery-initial-compile.log",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "execution": "recovery-initial",
+    "exit": 134,
+    "log": "recovery-initial.log",
+    "log_sha256": "a3ef08e52bed4f68889d57acfbea66f3f5938dc465942a2f16f9531df22f51a1"
+  },
+  {
+    "execution": "recovery",
+    "exit": 0,
+    "log": "recovery.log",
+    "log_sha256": "aacfb8c491e12687c53da8337b0ac68353e16caf3b49955f31c03196e4a386d4"
+  },
+  {
+    "execution": "repair-cold",
+    "exit": 0,
+    "log": "repair-cold.log",
+    "log_sha256": "c9a849d7c5522d4705cbb955916b722241bca67fe6b41a368beabf00e7b48afd"
+  },
+  {
+    "execution": "repair-compile",
+    "exit": 0,
+    "log": "repair-compile.log",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "execution": "repair",
+    "exit": 0,
+    "log": "repair.log",
+    "log_sha256": "1a2f149b94635e2c6b4b03af914df15e4bd2a912a337f5e12f7758a7d2985585"
+  }
+]

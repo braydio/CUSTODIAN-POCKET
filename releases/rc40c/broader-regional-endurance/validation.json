@@ -1,0 +1,113 @@
+{
+  "baseline_commit": "d5892a2cc44ac193e1709851526f6764a9998c8b",
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "supplementary_nonpass_reconciled": 45,
+  "runtime_files_compared": 57,
+  "root_test_files_compared": 83,
+  "runtime_mismatches": 0,
+  "test_mismatches": 0,
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "rom_sha256": "9bc33dbc19c1f8f4b46afe22fcc9c8dbec8a164a29720672fce596a41fc82855",
+  "rom_bytes": 16777216,
+  "exact_clean_build": true,
+  "idle_cycles": {
+    "charter": {
+      "ticks": 97200,
+      "cycles": 12,
+      "new_fabrication_units": 60,
+      "extracted": 116,
+      "gross_shipped": [
+        522,
+        474
+      ],
+      "new_raids": 0,
+      "ready_samples": 14,
+      "samples": 3241,
+      "night_bad_samples": 0,
+      "night_samples": 1080,
+      "end": {
+        "held": 4,
+        "industry": 0,
+        "night": 3,
+        "links": 2
+      },
+      "cold_crc": "74e18021"
+    },
+    "defense": {
+      "ticks": 97200,
+      "cycles": 12,
+      "new_fabrication_units": 0,
+      "gross_shipped": [
+        0,
+        0
+      ],
+      "new_raids": 12,
+      "defeated_counter_delta": 8,
+      "ready_samples": 0,
+      "samples": 3241,
+      "night_bad_samples": 1080,
+      "night_samples": 1080,
+      "end": {
+        "held": 3,
+        "industry": 0,
+        "night": 2,
+        "links": 0
+      },
+      "solar_disabled": 4,
+      "cold_crc": "9fb357ef"
+    }
+  },
+  "managed_recovery": {
+    "initial_exit": 134,
+    "retry_exit": 0,
+    "depot_collected": 51,
+    "initial_route_resumed": [
+      12,
+      6
+    ],
+    "fabricators_resumed": 2,
+    "end": {
+      "held": 4,
+      "industry": 2,
+      "night": 0,
+      "links": 2
+    },
+    "cold_crc": "1d255bf1"
+  },
+  "paid_repair": {
+    "exit": 0,
+    "target": [
+      66,
+      70
+    ],
+    "hp_before": 0,
+    "hp_after": 6,
+    "scrap_spent": 2,
+    "end": {
+      "held": 4,
+      "industry": 0,
+      "night": 2,
+      "links": 2
+    },
+    "cold_crc": "1b2c95e0"
+  },
+  "broader_regional_endurance_pass": false,
+  "native_executed": false,
+  "github_binary_publication": false,
+  "full_acceptance": false,
+  "runtime_modified": false,
+  "personal_save_used": false,
+  "rom_backup": "https://drive.google.com/file/d/1zZVl7T-0gwsAw51uECuTB7P1tP69PvOD/view",
+  "source_backup": "https://drive.google.com/file/d/1D18buxbp-ao46B1TT4Ss3VXaFr8NVQ0u/view",
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1l-mpM8PA2f19leESA64SigoSP2MUE9qD/view",
+    "sha256": "db43d888b4baa538ae7d76de93056208585088e221a2e6b9a210bca5faeb63e4",
+    "bytes": 62780,
+    "payload_files": 52
+  }
+}
