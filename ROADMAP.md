@@ -231,3 +231,6 @@ Historical next step: RC36C Relic Warden progression from published RC36B (super
 
 
 **RC40C protected solar endurance:** [Evidence](releases/rc40c/regression-protected-solar/README.md). Funded turret, battery and solar construction repels all 12 synthetic-recon assaults with 54/54 actors accounted, zero structural hits/objective disables and zero monitored nighttime outages. First two power-deficient variants retained. Historical 54-kill assertion remains failed, current defensive contract verified; full RC3 reconciliation pending. 17 supplementary passes, 25 unresolved; original inventory unchanged.
+
+
+**RC40C integrated RC3:** [Complete evidence](releases/rc40c/regression-rc3-integrated/README.md). Full suite and ledger validator exit0, historical failure retained. Supplementary 18, unresolved 24. Original inventory unchanged; native/binary publication, broader endurance and historical sources open.

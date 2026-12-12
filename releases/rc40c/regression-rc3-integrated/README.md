@@ -1,0 +1,5 @@
+# RC40C integrated RC3 reconciliation
+
+Verified full suite exit0 and independent ledger validator exit0. Fresh campaign and advanced checkpoint, protected maintained factory, deterministic 1800-tick continuation pass. 54 actors: 32 casualties, 22 returns/refunds, deployment cost90, 81 turret hits across all 12 nights, no target-disable or structure damage, zero monitored outages. Historical extermination assertion explicitly recorded false; original source and three failed protected variants retained. Synthetic reconnaissance remains a fixture limitation. Original 34/42/1/2 unchanged; supplementary full passes18, unresolved original failures24. No production change. Native mGBA, broader regional endurance, original historical source recovery and GitHub binary publication remain open.
+
+[Complete executable evidence](https://drive.google.com/file/d/1PCYSCZBiVmcNEfq6eDbO0NfGu15KZkvr/view) SHA256 1ae13ea697b5a2743d7f7270ce9272f52b0aad48aaaed16c1313ccd608c06ae2, 34208 bytes. Includes integrated derivative, independent validator, logs/receipts, prior historical failure records, checksums. Authoring chat URL not supplied.

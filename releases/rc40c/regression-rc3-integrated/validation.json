@@ -1,0 +1,31 @@
+{
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "supplementary_total": 18,
+  "remaining": 24,
+  "integrated_exit": 0,
+  "validator_exit": 0,
+  "historical_assertion": false,
+  "deterministic_ticks": 1800,
+  "actors": 54,
+  "deaths": 32,
+  "returns": 22,
+  "refunds": 22,
+  "cost": 90,
+  "hits": 81,
+  "nights": 12,
+  "outage_ticks": 0,
+  "synthetic_recon": true,
+  "runtime_modified": false,
+  "native_executed": false,
+  "github_binary_publication": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1PCYSCZBiVmcNEfq6eDbO0NfGu15KZkvr/view",
+    "sha256": "1ae13ea697b5a2743d7f7270ce9272f52b0aad48aaaed16c1313ccd608c06ae2",
+    "bytes": 34208
+  }
+}
