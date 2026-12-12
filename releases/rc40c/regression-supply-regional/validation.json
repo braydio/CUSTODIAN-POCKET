@@ -1,0 +1,27 @@
+{
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "additional_full_pass": [
+    "test_supply.py",
+    "test_regional.py"
+  ],
+  "supplementary_total": 20,
+  "remaining": 22,
+  "executions": {
+    "supply": 0,
+    "regional": 0
+  },
+  "runtime_modified": false,
+  "historical_archives_retrieved": 0,
+  "native_executed": false,
+  "github_binary_publication": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1pIOX2R_PwHLtNWukF765Nuju7ArHiZ5x/view",
+    "sha256": "4acbfe559bc0667728523e5d07a9b9bbcad9164c32b63d6411ef94547e97371f",
+    "bytes": 9380
+  }
+}

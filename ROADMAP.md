@@ -234,3 +234,6 @@ Historical next step: RC36C Relic Warden progression from published RC36B (super
 
 
 **RC40C integrated RC3:** [Complete evidence](releases/rc40c/regression-rc3-integrated/README.md). Full suite and ledger validator exit0, historical failure retained. Supplementary 18, unresolved 24. Original inventory unchanged; native/binary publication, broader endurance and historical sources open.
+
+
+**RC40C supply and regional regression batch:** [Complete evidence](releases/rc40c/regression-supply-regional/README.md). Both full supplementary suites passed; cumulative 20, remaining 22. Original inventory unchanged. No runtime changes; native/binary publication, historical sources and broader endurance open.
