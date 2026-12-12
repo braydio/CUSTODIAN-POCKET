@@ -243,3 +243,6 @@ Historical next step: RC36C Relic Warden progression from published RC36B (super
 
 
 **RC40C industrial movement and historical identity:** [Complete evidence](releases/rc40c/regression-movement-identity/README.md). Seven full supplementary passes, 31 cumulative, 11 unresolved original failures. Exact gate displacement and current release/schema identity verified; original migration inputs unchanged. Original 34/42/1/2 preserved; no runtime changes; historical dependencies, broader endurance, native and binary publication open.
+
+
+**RC40C residual combat/interface batch:** [Evidence](releases/rc40c/regression-residual-combat-interface/README.md). RC20 and RC36A complete passes; 33 supplementary, 9 remaining. RC16/17 vacant claim checks pass but scheduler assertion fails. All 17 execution receipts retained; original inventory unchanged. No runtime changes; historical dependencies, native, broader endurance and binary publication remain open.

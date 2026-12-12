@@ -1,0 +1,32 @@
+{
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "additional_full_pass": [
+    "test_rc20.py",
+    "test_rc36a.py"
+  ],
+  "supplementary_total": 33,
+  "remaining": 9,
+  "executions": {
+    "total": 17,
+    "pass": 2,
+    "fail": 15,
+    "timeout": 0
+  },
+  "runtime_files_byte_compared": 57,
+  "original_tests_byte_compared": 11,
+  "runtime_mismatches": 0,
+  "runtime_modified": false,
+  "native_executed": false,
+  "github_binary_publication": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1RN-Pn1uyDPn3VocH9gdVFeqoOORQ0_L6/view",
+    "sha256": "34aed2e4ac33ae10fd0d91db2b8a89f9a5725b80845a83bb51c7f68743b47cc4",
+    "bytes": 27520,
+    "payload_files": 65
+  }
+}
