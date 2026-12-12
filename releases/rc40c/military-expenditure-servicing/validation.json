@@ -1,0 +1,139 @@
+{
+  "baseline_commit": "a425a9bee222b74e861d07185c488d22a61fd6f1",
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "supplementary_nonpass_reconciled": 45,
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "rom_sha256": "9bc33dbc19c1f8f4b46afe22fcc9c8dbec8a164a29720672fce596a41fc82855",
+  "source_entries": 1606,
+  "source_crc": true,
+  "runtime_files_compared": 57,
+  "root_test_files_compared": 83,
+  "runtime_mismatches": 0,
+  "test_mismatches": 0,
+  "runtime_modified": false,
+  "production_change_needed": false,
+  "parents": {
+    "balance": "e7694c255e34bf08e3f53ef86dd8ac1b1428623db22b69279b861e23f9f26c03",
+    "exposed": "b051a8061fd7a2528f9058f3b895c5d7191b4208362bef157b60000239cbc115"
+  },
+  "synthetic_grants": false,
+  "controlled_intelligence": false,
+  "forced_spawns": false,
+  "tactical_orders": "production tac_assign function, not physical tactical menu",
+  "requested_raids": true,
+  "home_initial": {
+    "requested_raids": 3,
+    "shots": 10,
+    "units_lost": 2,
+    "crates_used": 0,
+    "target_final_hp": 8,
+    "cold_crc": "8ae0cc77"
+  },
+  "linked_operations": {
+    "requested_raids": 2,
+    "shots": [
+      7,
+      6
+    ],
+    "crates_consumed": 2,
+    "rounds_replenished": 12,
+    "replacement_crates_manufactured": 2,
+    "paid_deposits": {
+      "raw": 2,
+      "metal": 2,
+      "electronics": 2
+    },
+    "civilian_electronics_collected": 18,
+    "recall_stalled_with_operator_in_path": true,
+    "recall_cold_crc": "87aa0a6a",
+    "serviced_cold_crc": "335cffb5",
+    "replenished_cold_crc": "793671e1",
+    "second_cold_crc": "36798ae7",
+    "final_ammo": 11,
+    "final_hp": 8,
+    "final_charge": 1200,
+    "final_warehouse_crates": 8,
+    "target_final_hp": 8,
+    "new_sector14_metal_delivery": 0
+  },
+  "forward": {
+    "retrofit_cost": {
+      "raw": 2,
+      "metal": 3,
+      "electronics": 2
+    },
+    "initial_config_exit": 134,
+    "retry_exit": 0,
+    "route": 1,
+    "quantity": 2,
+    "crates_delivered": 4,
+    "source": [
+      25,
+      101
+    ],
+    "dest": [
+      69,
+      100
+    ],
+    "dest_initial_crates": 0,
+    "dest_final_crates": 4,
+    "cold_crc": "79367e81",
+    "unit_charge_before": 535,
+    "unit_charge_after": 1200,
+    "requested_raid_admitted": false,
+    "forward_shots": 0,
+    "forward_crates_expended": 0,
+    "ops_cold_crc": "240a0693",
+    "original_metal_route_repurposed": true
+  },
+  "natural_protection": {
+    "paid_placements": 3,
+    "cost": {
+      "raw": 11,
+      "stone": 6,
+      "metal": 4,
+      "electronics": 2
+    },
+    "cycles": 12,
+    "ticks": 97200,
+    "new_raids_including_setup": 0,
+    "raid_number_before": 8,
+    "raid_number_after": 8,
+    "auto_nights_before": 7,
+    "auto_nights_after": 7,
+    "target_hp_before": 8,
+    "target_hp_after": 8,
+    "intel_expired": true,
+    "full_ready_samples": 0,
+    "samples": 3241,
+    "cold_crc": "2684606e"
+  },
+  "independent_cold_restores": 8,
+  "receipts": {
+    "total": 29,
+    "exit0": 27,
+    "exit1": 1,
+    "exit134": 1
+  },
+  "bounded_ammo_expenditure_replacement_pass": true,
+  "forward_crate_transport_pass": true,
+  "autonomous_electronics_supply_pass": false,
+  "broader_regional_endurance_pass": false,
+  "paid_repeated_contested_endurance_pass": false,
+  "native_executed": false,
+  "github_binary_publication": false,
+  "full_acceptance": false,
+  "personal_save_used": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1kfDyT_vi1T_ujQqVqqtm-yHizwv5lUBN/view",
+    "sha256": "883a768be2073707a89015273900f4cca895454ceb1f6f9fe608e9014287e712",
+    "bytes": 51180,
+    "payload_files": 81,
+    "execution_receipts": 29
+  }
+}
