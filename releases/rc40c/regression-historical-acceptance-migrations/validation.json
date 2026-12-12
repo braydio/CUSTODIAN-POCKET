@@ -1,0 +1,96 @@
+{
+  "candidate": "RC40C",
+  "baseline_commit": "9cbbe49f0796238e3d67a48f5dea7a63482a9834",
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "supplementary_failure_passes": 42,
+  "supplementary_timeout_passes": 1,
+  "supplementary_previously_blocked_passes": 2,
+  "unreconciled_nonpass": 0,
+  "runtime_files_byte_compared": 57,
+  "original_tests_byte_compared": 79,
+  "runtime_mismatches": 0,
+  "original_test_mismatches": 0,
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "acceptance": {
+    "original_15s_exit": 124,
+    "original_90s_exit": 124,
+    "selector_cycle": "0 -> 50 -> 0, target 22",
+    "diagnostic_exit": 1,
+    "corrected_exit": 0,
+    "elapsed_seconds": 10.175,
+    "fresh_raids": 3,
+    "maintained_nights": 12,
+    "maintained_raids": 12,
+    "maintained_defeated_counter": 54,
+    "monitored_outage_ticks": 0,
+    "stored_sum": 240,
+    "deterministic_continuation_ticks": 1800,
+    "legacy_input": true,
+    "maintained_fixture": true
+  },
+  "predecessors": [
+    {
+      "release": "RC35F.1",
+      "name": "CUSTODIAN-GBA-v1.0.0-rc35f.1-source.zip",
+      "sha256": "e189f711f9dadd73478f35530b75426657d3f27196cb4d260f7165e414b7b400",
+      "bytes": 46230028,
+      "entries": 1421,
+      "url": "https://drive.google.com/file/d/1WDHKLJA4nT9T0cjArH1DbZQkJEHDgiIa/view",
+      "crc": true,
+      "extracted_files_byte_identical": true
+    },
+    {
+      "release": "RC36A",
+      "name": "CUSTODIAN-GBA-v1.0.0-rc36a-source.zip",
+      "sha256": "73683825d8d14405462087800e19240eb9c99c108de4788ca87b6c675d182a8d",
+      "bytes": 45752595,
+      "entries": 1427,
+      "url": "https://drive.google.com/file/d/1qsTc6McZwlNUwmT_qV1joc85HEd-3ST9/view",
+      "crc": true,
+      "extracted_files_byte_identical": true
+    }
+  ],
+  "migration": {
+    "original_v43_expectation_exits": [
+      1,
+      1
+    ],
+    "current_v46_exits": [
+      0,
+      0
+    ],
+    "archived_fixture_replay_exit": 0,
+    "exact_regenerated_fixture_count": 4,
+    "cold_reload_pass_count": 4,
+    "fallback_pass_count": 4,
+    "old_bank_unchanged_count": 4,
+    "personal_save_used": false
+  },
+  "executions": {
+    "total": 9,
+    "pass": 4,
+    "fail": 3,
+    "timeout": 2
+  },
+  "remaining": [
+    "broader regional endurance",
+    "native mGBA acceptance",
+    "GitHub binary publication"
+  ],
+  "runtime_modified": false,
+  "rom_reverified_this_slice": false,
+  "native_executed": false,
+  "github_binary_publication": false,
+  "full_acceptance": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1uaPfsVK_8ZDVf9tlRd8EOKUIs8u7FbXj/view",
+    "sha256": "a01d1794bee41b8a71f6976869d445e9f966d08f3b79cd055bb5eee96d8324ef",
+    "bytes": 20512,
+    "payload_files": 56
+  }
+}

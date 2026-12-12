@@ -1,0 +1,15 @@
+# RC40C historical acceptance timeout and exact predecessor migration closure
+
+Pinned baseline 9cbbe49f0796238e3d67a48f5dea7a63482a9834. Exact RC40C source SHA256 9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353; 57 runtime files and 79 original tests byte-identical. No production changes; no new cartridge.
+
+Original test_acceptance.py runs at 15s and 90s both exit 124. Diagnostic reproduces obsolete 27-entry selector arithmetic cycling 0 -> 50 -> 0 targeting battery 22; explicit cycle exit1. Derivative uses bounded forward cycling through BUILD_LAST and host -O0 rather than -O1; all original gameplay assertions remain. Exit0 in 10.175s; fresh three raids, 12 maintained nights and 12 raids, defeated counter 54, zero monitored outages, stored sum 240, 1800 deterministic continuation ticks. Legacy input and maintained fixture, not native or natural regional acceptance. Separate from previously credited RC3 shipping-input campaign.
+
+Exact RC35F.1 and RC36A source archives recovered from Library, verified SHA256 and ZIP CRC, extracted byte-identical, copied into qualification-transfer/RC40C and Drive SHA256 read back:
+- [RC35F.1 exact source](https://drive.google.com/file/d/1WDHKLJA4nT9T0cjArH1DbZQkJEHDgiIa/view) 46230028 bytes, 1421 entries, SHA256 e189f711f9dadd73478f35530b75426657d3f27196cb4d260f7165e414b7b400
+- [RC36A exact source](https://drive.google.com/file/d/1qsTc6McZwlNUwmT_qV1joc85HEd-3ST9/view) 45752595 bytes, 1427 entries, SHA256 73683825d8d14405462087800e19240eb9c99c108de4788ca87b6c675d182a8d
+
+Both unmodified migration scripts execute but fail obsolete v43 header assertion. Current v46 derivatives preserve state assertions. RC36A pinned/unpinned v41 migration exit0. RC36B exact v41/v42 serializer regenerates all four archived fixtures byte-for-byte, all four migrate to v46, cold host reload, corruption fallback and old-bank byte preservation pass. Independent archived fixture replay also passes. No personal save used.
+
+Original historical 34/42/1/2 immutable; all 42 original failures, one timeout and two previously dependency-blocked suites have distinct supplementary current-contract evidence. Zero unreconciled nonpass suites. Nine receipts: four pass, three fail (including intentional diagnostic), two timeout. Remaining broader regional endurance, native mGBA acceptance and GitHub binary publication. ROM not independently re-retrieved this slice; prior verified RC40C remains fixed.
+
+[Executable evidence](https://drive.google.com/file/d/1uaPfsVK_8ZDVf9tlRd8EOKUIs8u7FbXj/view) 20512 bytes, 56 manifest payloads, SHA256 a01d1794bee41b8a71f6976869d445e9f966d08f3b79cd055bb5eee96d8324ef. Contains original and derivative scripts, diffs, receipts, logs, disposable regenerated/migrated/corrupt saves, complete inventory and validation. Run derivatives beside original game.c in exact RC40C extraction, point migration scripts at exact predecessor rc28 directories and empty disposable output directory. No production or personal-save changes.

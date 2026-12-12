@@ -1,0 +1,65 @@
+[
+  {
+    "name": "acceptance-original",
+    "exit_code": 124,
+    "source_sha256": "76a8badd41c04b390cc44f4524024559554c3950324a1f6d438af93391019a28",
+    "log_sha256": "23c84a02e780ae78e30ec20756b26dcb83159c1195482090e725a08ce3c3b54b",
+    "log": "logs/acceptance-original.log"
+  },
+  {
+    "name": "acceptance-original-long",
+    "exit_code": 124,
+    "source_sha256": "76a8badd41c04b390cc44f4524024559554c3950324a1f6d438af93391019a28",
+    "log_sha256": "aade1e664b36a2e60cce8bb790c500f7e15d134e4a684dd83fcc3874e80f8a8d",
+    "log": "logs/acceptance-original-long.log"
+  },
+  {
+    "name": "acceptance-diagnostic",
+    "exit_code": 1,
+    "source_sha256": "bb349d2ab29dfc6acdc20f2086f823e16d3ddcb7ab1fc26c8cc7e3f04d5417ac",
+    "log_sha256": "bd4701c41c95a3429fbdbc497de9dedce7b4d665dc0f59020b1668ac742e3f6b",
+    "log": "logs/acceptance-diagnostic.log"
+  },
+  {
+    "name": "acceptance-selector",
+    "exit_code": 0,
+    "source_sha256": "dcf6ac8b06cc3f6ade77f745cdc95ce0cd654abdc9f164b77a387f8fd9158bce",
+    "log_sha256": "e951ce299ac23f0beeba16a3dabab37a9890e44e2eafbf5ec7c601d69e244da7",
+    "log": "logs/acceptance-selector.log"
+  },
+  {
+    "name": "archived-migration",
+    "exit_code": 0,
+    "source_sha256": "baea9a8dbae4f1a76ee118dbaab03d85686bb98cf727dabc667998bfc0efa9bd",
+    "log_sha256": "93b00935b3798db7f2f10b3eb455027b8abcbd8466e10f705be271162edb1612",
+    "log": "logs/archived-migration.log"
+  },
+  {
+    "name": "rc36a-original",
+    "exit_code": 1,
+    "source_sha256": "b2666b51bdec72d358dd2b08c1dda3a79f74fe2142e1a82b1b88b2c2529e3186",
+    "log_sha256": "3a3d8ac96c62b814dadd0e1556a4f89bca932458512dc6baff17207bc728490e",
+    "log": "logs/rc36a-original.log"
+  },
+  {
+    "name": "rc36a-current",
+    "exit_code": 0,
+    "source_sha256": "d6abfedd5478be4c1c206c750662d339667c5220404ec09396a3ac80cb4e3814",
+    "log_sha256": "f3b4d558021a82a46c45a0f29928fc15567e11b3fa1fe74844d4c24bd573e7e3",
+    "log": "logs/rc36a-current.log"
+  },
+  {
+    "name": "rc36b-original",
+    "exit_code": 1,
+    "source_sha256": "4730fba6a680ff4620e188f7c666d552b47b81b99e4a02d034ecc1a9095c3294",
+    "log_sha256": "e2a99b39a3bf1cf69885330311c53283671df88a4bffaf0967c47c176438e57f",
+    "log": "logs/rc36b-original.log"
+  },
+  {
+    "name": "rc36b-current",
+    "exit_code": 0,
+    "source_sha256": "ba287e277eaee5e94fc2e94d0061757a634af1682b3d21374c667d373e30edd0",
+    "log_sha256": "417e185755347f0f49c8b3fe9be679f14af290e1e707e510a0a480b43cb628a8",
+    "log": "logs/rc36b-current.log"
+  }
+]
