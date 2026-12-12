@@ -1,0 +1,175 @@
+{
+  "baseline_commit": "bbb66c5e7e89044b9b5ccb920590805085261d5b",
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "supplementary_nonpass_reconciled": 45,
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "rom_sha256": "9bc33dbc19c1f8f4b46afe22fcc9c8dbec8a164a29720672fce596a41fc82855",
+  "rom_bytes": 16777216,
+  "source_crc": true,
+  "runtime_files_compared": 57,
+  "root_test_files_compared": 83,
+  "runtime_mismatches": 0,
+  "test_mismatches": 0,
+  "runtime_modified": false,
+  "production_change_needed": false,
+  "parent_save_sha256": "c75ccc97d0fe38ea4539ec058edf84f41287ebd1700428e8d53b9cb937470d51",
+  "paid_placements": 32,
+  "paid_costs": {
+    "raw": 103,
+    "stone": 53,
+    "metal": 15,
+    "electronics": 7
+  },
+  "synthetic_grants": false,
+  "controlled_intelligence": false,
+  "forced_raids": false,
+  "measured_cycles": 48,
+  "measured_ticks": 388800,
+  "retrofit": {
+    "cycles": 12,
+    "paid_placements": 14,
+    "sector10_fabrication": 14,
+    "sector14_fabrication": 21,
+    "positive_cycles": [
+      1,
+      1
+    ],
+    "shipments": [
+      4,
+      12
+    ],
+    "factory_raw_final": [
+      8,
+      8
+    ],
+    "factory_output_final": [
+      4,
+      4
+    ],
+    "civic_production": 0,
+    "full_ready_samples": 12,
+    "samples": 3241,
+    "night_bad": 0,
+    "night_samples": 1080,
+    "new_raids": 0,
+    "cold_crc": "4f13e941"
+  },
+  "buffer": {
+    "paid_placements": 7,
+    "setup_exit": 134,
+    "duplicate_belt_failure": true,
+    "initial_terminal_raw": 25,
+    "initial_terminal_metal": 8,
+    "cycles": 12,
+    "sector10_fabrication": 28,
+    "sector14_fabrication": 20,
+    "shipments": [
+      18,
+      4
+    ],
+    "civic_electronics": 6,
+    "trade_dispatches": 1,
+    "terminal_final": {
+      "raw": 34,
+      "metal": 1,
+      "electronics": 5
+    },
+    "upstream_metal_final": 11,
+    "full_ready_samples": 0,
+    "samples": 3241,
+    "night_bad": 0,
+    "night_samples": 1080,
+    "new_raids": 0,
+    "cold_crc": "63d3d6f6"
+  },
+  "natural_frontier": {
+    "paid_placements": 8,
+    "cycles": 12,
+    "new_raids": 1,
+    "raid_size": 5,
+    "target": [
+      51,
+      54
+    ],
+    "target_hp_lost": 6,
+    "target_hp_final": 0,
+    "wrong_bunker_selection": true,
+    "cold_crc": "8e0fe743"
+  },
+  "corrected_frontier": {
+    "paid_placements": 3,
+    "civic_electronics_collected_for_construction": 5,
+    "workshop_kind": 50,
+    "target_hp_after_setup": 6,
+    "workshop_raw_after_setup": 7,
+    "cycles": 12,
+    "civic_positive_cycles": 12,
+    "civic_electronics": 24,
+    "trade_dispatches": 7,
+    "terminal_final": {
+      "raw": 10,
+      "metal": 13,
+      "electronics": 17
+    },
+    "sector10_fabrication": 32,
+    "sector10_positive_cycles": 10,
+    "sector14_fabrication": 0,
+    "sector14_positive_cycles": 0,
+    "shipments": [
+      32,
+      0
+    ],
+    "factory_raw_final": [
+      8,
+      8
+    ],
+    "factory_output_final": [
+      4,
+      4
+    ],
+    "target_hp_final": 6,
+    "workshop_raw_final": 20,
+    "new_raids": 0,
+    "watcher_final": [
+      65,
+      16
+    ],
+    "full_ready_samples": 0,
+    "samples": 3241,
+    "night_bad": 0,
+    "night_samples": 1080,
+    "final": {
+      "held": 6,
+      "industry": 0,
+      "night": 3,
+      "links": 2,
+      "home": 1,
+      "missions": 2,
+      "warden": 1
+    },
+    "cold_crc": "e8767f2f"
+  },
+  "receipts": {
+    "total": 23,
+    "exit0": 22,
+    "exit134": 1
+  },
+  "broader_regional_endurance_pass": false,
+  "paid_repeated_contested_endurance_pass": false,
+  "native_executed": false,
+  "github_binary_publication": false,
+  "full_acceptance": false,
+  "personal_save_used": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1y_KRVwT2fBfVkM-78iFeTh6xNm0pNABo/view",
+    "sha256": "3a85213715e1d18ddef94ca1a94b6c353342786edac31a659e62b6dbf43a7b5f",
+    "bytes": 51752,
+    "payload_files": 75,
+    "execution_receipts": 23
+  }
+}
