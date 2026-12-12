@@ -1,0 +1,181 @@
+{
+  "baseline_commit": "6af6f163b7baed712eff14ae3bdf04100056cab4",
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "supplementary_nonpass_reconciled": 45,
+  "source_sha256": "9ed5be9e8284191993ab784ca02343418005519c9df31df842c0b91c13074353",
+  "rom_sha256": "9bc33dbc19c1f8f4b46afe22fcc9c8dbec8a164a29720672fce596a41fc82855",
+  "source_entries": 1606,
+  "source_crc": true,
+  "runtime_files_compared": 57,
+  "root_test_files_compared": 83,
+  "runtime_mismatches": 0,
+  "test_mismatches": 0,
+  "runtime_modified": false,
+  "verified_runtime_defect": false,
+  "architecture_constraint_verified": true,
+  "parents": {
+    "away": "784e1a4835faa7493149a3ecdffff80ef28ef82b63ffd8e3aff065171da233b1",
+    "exposed": "b051a8061fd7a2528f9058f3b895c5d7191b4208362bef157b60000239cbc115"
+  },
+  "synthetic_grants": false,
+  "controlled_intelligence": false,
+  "forced_spawns": false,
+  "autonomous_inputs": {
+    "paid_placements": 4,
+    "cost": {
+      "raw": 11,
+      "stone": 5
+    },
+    "cycles": 12,
+    "raw_delivered": 15,
+    "electronic_delivery": 2,
+    "crates_initial": 7,
+    "crates_final": 8,
+    "manufactured": 1,
+    "manual_deposits": 0,
+    "warehouse_final": {
+      "raw": 14,
+      "metal": 5,
+      "electronics": 1
+    },
+    "terminal_final": {
+      "raw": 24,
+      "metal": 1,
+      "electronics": 15
+    },
+    "sector14_metal_delivery": 0,
+    "original_metal_route0_displaced": true,
+    "original_metal_route1_retained": true,
+    "qualifying_destination_sectors": 1,
+    "full_ready_samples": 0,
+    "samples": 3241,
+    "night_bad": 0,
+    "night_samples": 1080,
+    "new_natural_raids": 0,
+    "cold_crcs": {
+      "raw": "a322bd8b",
+      "route": "94654912",
+      "auto": "dc245e7e"
+    }
+  },
+  "repeat_requested": {
+    "raid_admitted": 1,
+    "shots": 6,
+    "crates_consumed": 1,
+    "rounds_reloaded": 6,
+    "replacement_crates": 1,
+    "electronics_delivered": 2,
+    "manual_deposits": 0,
+    "final_ammo": 11,
+    "final_hp": 8,
+    "final_crates": 8,
+    "final_raw": 14,
+    "final_metal": 4,
+    "final_electronics": 2,
+    "cold_crc": "10fdf91f",
+    "tactical_orders": "production tac_assign, not physical tactical menu"
+  },
+  "capacity": {
+    "custom_routes": 2,
+    "physical_menu_wrap": [
+      0,
+      1,
+      0
+    ],
+    "materials_per_route": 1,
+    "required_distinct_flows": 3,
+    "with_forward_ammo": 4,
+    "links_count_unique_destination_sector": true,
+    "terminal_arbitrary_belt_output": false,
+    "regional_trade_contract_cap": 12,
+    "arm_ewram_bytes": 250676,
+    "arm_ewram_headroom": 11468,
+    "arm_iwram_code_bytes": 21808,
+    "arm_iwram_bss_bytes": 2356,
+    "arm_iwram_safe_headroom": 412,
+    "route_record_bytes": 1084,
+    "nominal_four_route_ewram_headroom_before_other_changes": 9300,
+    "expanded_build_verified": false
+  },
+  "natural": {
+    "independent_same_parent": true,
+    "cycles_each": 12,
+    "inline_turret": {
+      "position": [
+        79,
+        22
+      ],
+      "cost": {
+        "raw": 4,
+        "stone": 2,
+        "metal": 2,
+        "electronics": 1
+      },
+      "final_ingress": 0,
+      "new_raids": 0,
+      "target_final_hp": 8,
+      "cold_crc": "e3393c98"
+    },
+    "flank_turret": {
+      "position": [
+        80,
+        22
+      ],
+      "cost": {
+        "raw": 4,
+        "stone": 2,
+        "metal": 2,
+        "electronics": 1
+      },
+      "original_ingress": 9,
+      "after_ingress": 9,
+      "raid_launch_tick": 1009350,
+      "raid_clock": 4950,
+      "raid_size": 5,
+      "new_raids": 1,
+      "turret_power_at_launch": [
+        0,
+        0
+      ],
+      "target_hp_initial": 8,
+      "target_hp_final": 0,
+      "damage": 8,
+      "repair": 0,
+      "turret_final_hp": [
+        8,
+        8
+      ],
+      "cold_crc": "fb30c3f0",
+      "trace_replay_byte_identical": true
+    }
+  },
+  "measured_distinct_twelve_cycle_windows": 3,
+  "measured_ticks_excluding_duplicate_replay": 291600,
+  "receipts": {
+    "total": 25,
+    "exit0": 24,
+    "exit1": 1
+  },
+  "independent_checkpoint_cold_restores": 7,
+  "bounded_automatic_ammo_replacement_pass": true,
+  "simultaneous_original_industrial_routes_preserved": false,
+  "autonomous_renewable_civilian_production_pass": false,
+  "broader_regional_endurance_pass": false,
+  "paid_repeated_contested_endurance_pass": false,
+  "native_executed": false,
+  "github_binary_publication": false,
+  "full_acceptance": false,
+  "personal_save_used": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1Et1-pOG_Q0su0glI3x5luC-1dzBgJPBE/view",
+    "sha256": "d2930185e3f0e7406478c2e65f4276bcc723b6eb7589a14c4fdca3f285683276",
+    "bytes": 52432,
+    "payload_files": 70,
+    "execution_receipts": 25
+  }
+}
