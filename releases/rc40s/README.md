@@ -14,7 +14,7 @@
 ## Build and validation
 
 - Packed ARM build: passed; 16,777,216-byte ROM; GBA header revision 74 and header checksum passed.
-- Complete source ZIP: 1,795 entries; ZIP integrity passed.
+- Complete source ZIP: 1,796 entries; ZIP integrity passed.
 - Independent clean rebuild from the final source ZIP: byte-identical ROM, SHA-256 `5ec85b878ad83cdbf5984c650058f0489a7b2649f0f3fd89528b7443c6255d53`.
 - RC40S controlled survival-service tests: 10/10 passed.
 - Inherited focused tests: RC40P 8/8, RC40Q 8/8, RC40R 14/14 passed.
@@ -34,6 +34,6 @@ No campaign .sav file was accessed or modified. RC40R ROM/source were moved to r
 ## Verified Google Drive delivery
 
 - [Complete ROM](https://drive.google.com/file/d/1Lj9ybpgUp6Cb7tQf8_v73zcS2jWuSmIo/view) — 16,777,216 bytes; SHA-256 `5ec85b878ad83cdbf5984c650058f0489a7b2649f0f3fd89528b7443c6255d53`.
-- [Complete source ZIP](https://drive.google.com/file/d/1rdnLJTw12BFuPTnWZJSbvAlKETXM00r6/view) — 54,360,954 bytes; SHA-256 `c17e21c7d9e8067f6dc828d596885265c79d78cdcca9e331affd935ba06e75ab`.
-- [SHA256SUMS.txt](https://drive.google.com/file/d/14kejckr40t7v81aL1EVBXwtZKF6-v9cS/view).
+- [Complete source ZIP](https://drive.google.com/file/d/1yfTNIQSr6yncuOE15BwnVHEVr3_TUT3L/view) — 54,373,069 bytes; SHA-256 `70f0b6727fef6c958cd46135c5be4c15fc7047bd2b2dd0318b69a62961083170`.
+- [SHA256SUMS.txt](https://drive.google.com/file/d/1xGzETfYZP895GNHXBadEy3jlulXJr_1U/view).
 - [Transfer folder](https://drive.google.com/drive/folders/1l9Auuf_ftPY-7xCEqa3ykXI0KPujv7bQ).
