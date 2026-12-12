@@ -1,0 +1,139 @@
+{
+  "candidate": "RC40E",
+  "parent_commit": "161889fd23dbedd64c055246c40f95a032a15ef8",
+  "parent_source_sha256": "da4fff1846a1c99044cb5aaa3a9a1750714b03207ff8757e3448fb86909146d2",
+  "parent_rom_sha256": "94d026f719fe443d73fbe4e1e4704f69fdad1173572c9bac4f3009dc24d37dba",
+  "cartridge_count": 18,
+  "save_version": 48,
+  "header_revision": 61,
+  "flash_schema": "0x52463031",
+  "production_build_tool_files_changed": 12,
+  "manual_updated": true,
+  "clean_rebuild_byte_identical": true,
+  "source_zip_crc": true,
+  "memory": {
+    "ewram": 252844,
+    "ewram_free": 9300,
+    "iwram_code": 21544,
+    "iwram_bss": 2396,
+    "iwram_safe_free": 636
+  },
+  "quest_feedback": {
+    "duration_ticks": 84,
+    "simulation_hz": 30,
+    "effect_ticks": 15,
+    "render_rectangle": [
+      76,
+      39,
+      160,
+      32
+    ],
+    "named_quest_ids": 24,
+    "group_fixture": 23,
+    "natural_harvest": true,
+    "seeded_actual_production_events": [
+      "solar",
+      "extraction",
+      "paid fleet",
+      "relic",
+      "license",
+      "civic power"
+    ],
+    "persistent_named_history": 16,
+    "persistent_reduced_motion": true,
+    "transient_queue": true,
+    "manual_dismissal": "Select in Notifications",
+    "threat_pause": true,
+    "completion_audio_added": false,
+    "save_reload_no_duplicate": true,
+    "reward_claim_distinct": true,
+    "cold_crc": "06763486"
+  },
+  "migration": {
+    "fixtures": 131,
+    "passed": 131,
+    "legacy_and_historical_and_paid": 63,
+    "prior_migrated_v47": 63,
+    "additional_v47": 5,
+    "process_receipts": 393,
+    "parent_legacy_crc_equal": true,
+    "old_bank_byte_identical": true,
+    "independent_cold": true,
+    "corrupt_newest_fallback": true
+  },
+  "focused_regressions": {
+    "passed": 10,
+    "suites": [
+      "courier",
+      "rc34c1",
+      "rc35f",
+      "rc35f1",
+      "rc36a",
+      "rc36b",
+      "rc37",
+      "rc38e",
+      "ui_rc4",
+      "ui_rc5"
+    ],
+    "v47_expectation_retries": [
+      "rc34c1",
+      "rc38e"
+    ],
+    "broader_persistence_sweep": "interrupted, not credited",
+    "rc39b": "not completed, not credited",
+    "full_inherited": false
+  },
+  "four_route_replay": {
+    "deliveries": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "proof_mask": 15,
+    "deterministic_ticks": 2000,
+    "fairness": true,
+    "metadata_persistence": true,
+    "corrupt_newest_fallback": true,
+    "cold_crc": "f59aab05"
+  },
+  "stone_production": "planned only",
+  "native_mgba": false,
+  "github_binary_publication": false,
+  "integrated_endurance": false,
+  "full_release_acceptance": false,
+  "artifacts": {
+    "rom": {
+      "name": "CUSTODIAN-GBA-v1.0.0-rc40e.gba",
+      "bytes": 16777216,
+      "sha256": "65741fb6d7d8c14ddfd26b66977f8219ea358d26138a8e46318d81dbd5fa66f3",
+      "url": "https://drive.google.com/file/d/1D8B8nWCjXH8U0gjEqDLv6zuDpH-51Z_f/view"
+    },
+    "source": {
+      "name": "CUSTODIAN-GBA-v1.0.0-rc40e-source.zip",
+      "bytes": 46939768,
+      "entries": 1676,
+      "sha256": "7def41afd0b1d5822c32397e3e19d4de47cb3ec6365d5ff7f9e5010ec077d389",
+      "url": "https://drive.google.com/file/d/1tACSJ8ZuUi5-0FEKWWiY25Nu1NGqfwex/view"
+    },
+    "evidence": {
+      "name": "RC40E-quest-feedback-evidence.tar.xz",
+      "bytes": 141280,
+      "payload_files": 387,
+      "sha256": "2fb5540516ed976611d0f3dc8ddb9526af37449e8adf35301ec4b8246541e67b",
+      "url": "https://drive.google.com/file/d/1ZXV5Q_I9jibVxaHznkO5KXxXPrPCeeeY/view"
+    },
+    "checksums": {
+      "name": "RC40E-SHA256SUMS.txt",
+      "bytes": 304,
+      "sha256": "6c135434a152c5788545b56eb61479ebdcd4f80e0d6d236f1728f5f35c23f9d4",
+      "url": "https://drive.google.com/file/d/1TMemcwrADXnJ-QWAd-a_MRK3Loeiw32A/view"
+    },
+    "preview": {
+      "name": "RC40E-quest-feedback.png",
+      "bytes": 38252,
+      "sha256": "43e533519ec162be43c1e1fa3fc6e5db2a0dd9432cf36183f62121f2d169e4fd",
+      "url": "https://drive.google.com/file/d/1fw6k2A1ilOXswdd9_qKX7YUt2XSt1tgg/view"
+    }
+  }
+}
