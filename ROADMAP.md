@@ -237,3 +237,6 @@ Historical next step: RC36C Relic Warden progression from published RC36B (super
 
 
 **RC40C supply and regional regression batch:** [Complete evidence](releases/rc40c/regression-supply-regional/README.md). Both full supplementary suites passed; cumulative 20, remaining 22. Original inventory unchanged. No runtime changes; native/binary publication, historical sources and broader endurance open.
+
+
+**RC40C industrial fleet dispatch and territory regressions:** [Complete evidence](releases/rc40c/regression-industrial-dispatch/README.md). Four complete supplementary passes (fleet armory, advanced fleet armory, RC15, RC18); 24 cumulative, 18 unreconciled. Original eight plus nine new receipts retained. Fleet retry uses 90 courier updates; RC18 vacant claim retention matches RC34D contract. Industrial movement unresolved. Original inventory unchanged. No runtime changes; historical archives, broader endurance, native and binary publication open.

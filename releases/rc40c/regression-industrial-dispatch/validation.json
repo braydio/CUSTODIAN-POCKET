@@ -1,0 +1,63 @@
+{
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "additional_full_pass": [
+    "test_fleet_armory.py",
+    "test_advanced_fleet_armory.py",
+    "test_rc15.py",
+    "test_rc18.py"
+  ],
+  "supplementary_total": 24,
+  "remaining": 18,
+  "executions": {
+    "total": 17,
+    "original_batch": 8,
+    "new": 9,
+    "pass": 4,
+    "fail": 13,
+    "timeout": 0
+  },
+  "fleet": {
+    "stock_before": 10,
+    "reserve": 2,
+    "quantity": 6,
+    "charge_before": 501,
+    "retry_updates": 90,
+    "remaining_after_31": 59,
+    "stock_after": 4,
+    "delivery": 6,
+    "route_steps_out": 2,
+    "route_steps_back": 2,
+    "charge_after": 497,
+    "post_admission_courier_updates": 30,
+    "world_tick_advanced": false
+  },
+  "rc18": {
+    "influence_before": 108,
+    "influence_after": 108,
+    "legacy_expected": 107,
+    "flags": 0,
+    "generator_disabled": true,
+    "lamp_power": 0,
+    "turret_power": 0,
+    "hold": 0,
+    "contract": "RC34D_RELEASE.md"
+  },
+  "runtime_files_byte_compared": 57,
+  "runtime_mismatches": 0,
+  "original_tests_byte_compared": 5,
+  "runtime_modified": false,
+  "historical_archives_retrieved": 0,
+  "native_executed": false,
+  "github_binary_publication": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1ym4JRz7uO2m7GrwcqIGzfnqfVfDgCaNS/view",
+    "sha256": "f4a13f46c0f69724c741c3a4fe28038b3e147b44aef3689e31169be21c18072d",
+    "bytes": 44496,
+    "payload_files": 63
+  }
+}
