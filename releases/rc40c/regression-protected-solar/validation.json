@@ -1,0 +1,65 @@
+{
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "supplementary_total": 17,
+  "remaining": 25,
+  "variants": [
+    {
+      "name": "turrets",
+      "outages": 21323,
+      "exit": 1
+    },
+    {
+      "name": "storage",
+      "outages": 11387,
+      "exit": 1
+    },
+    {
+      "name": "generation",
+      "outages": 0,
+      "exit": 1
+    }
+  ],
+  "final": {
+    "construction_tick": 546,
+    "spent": [
+      26,
+      14,
+      12,
+      6
+    ],
+    "power": [
+      32,
+      64
+    ],
+    "raids": 12,
+    "deployed": 54,
+    "deaths": 32,
+    "returns": 22,
+    "refunds": 22,
+    "unresolved": 0,
+    "cost": 90,
+    "hits": 81,
+    "hp_lost": 137,
+    "structure_hits": 0,
+    "phase3": 0,
+    "global_kills": 46,
+    "nonraid_kills": 14,
+    "stored_sum": 240,
+    "repairs": 0,
+    "ledger_validator_pass": true,
+    "deterministic_continuation_pass": true,
+    "synthetic_observer": true,
+    "original_assertion_retained": true
+  },
+  "runtime_modified": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1ITKT7mFIkr65_buLfVu3AkC2rxGF-XcL/view",
+    "sha256": "563c30c26dd4a4f9f2ad26dbe85b8e6b53f26bbf9d35de5be2e9ca24704d7a5b",
+    "bytes": 26672
+  }
+}
