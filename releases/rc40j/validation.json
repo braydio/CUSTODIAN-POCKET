@@ -1,0 +1,88 @@
+{
+  "candidate": "RC40J",
+  "parent_commit": "a6fd7a109adc42a70dbeb78876d37c9b1040498a",
+  "cartridge_count": 23,
+  "save_version": 51,
+  "header_revision": 66,
+  "parent_source_sha256": "26476151d179b427da3e9d8700c5421926108796ca1e7cde5f94582ddd3b4c3d",
+  "parent_rom_sha256": "a057fe8caff16896c44092607b37585023e44bcab781d2455477d4aef28ac491",
+  "owner_native_feedback": "RC40I dodge too fast and barely visible; VFX/presentation otherwise good",
+  "body_asset_byte_identical": true,
+  "body_header_sha256": "cc663b40437adfccaa3694ee2e5fa71d0db51498032b57b71035f13fcafc0998",
+  "simulation_hz": 30,
+  "previous_visual_ticks": 16,
+  "new_visual_ticks": 27,
+  "held_original_direction_ticks": 18,
+  "mechanics": {
+    "dodge_ticks": 4,
+    "cooldown_ticks": 16,
+    "stamina": 24,
+    "greaves": 16,
+    "unchanged": true
+  },
+  "effects_unchanged": true,
+  "save_payload_unchanged": true,
+  "comparison": {
+    "observations": 461,
+    "exact": true,
+    "directions": 8,
+    "stationary_and_held": true,
+    "active_and_cosmetic_save": true,
+    "actual_v51_crc": "365e9c25",
+    "capture_trace_initial_mismatch": "save helper camera snap; isolated capture from state comparison",
+    "final_trace_exact": true
+  },
+  "original_root_tests_unchanged": 83,
+  "full_rc40j_inherited_sweep": false,
+  "prior_rc40i_full_sweep_retained": true,
+  "prior_rc40i_migrations_retained": 1063,
+  "source_crc": true,
+  "clean_rebuild_byte_identical": true,
+  "memory": {
+    "ewram": 252876,
+    "iwram_code": 21660,
+    "iwram_bss": 2400,
+    "iwram_safe_free": 516
+  },
+  "native_rc40i_owner_feedback": true,
+  "native_rc40j_retest": false,
+  "github_binary_publication": false,
+  "full_release_acceptance": false,
+  "integrated_endurance": false,
+  "repeated_natural_contest": false,
+  "anim_vfx_01": "planned",
+  "artifacts": {
+    "rom": {
+      "name": "CUSTODIAN-GBA-v1.0.0-rc40j.gba",
+      "bytes": 16777216,
+      "sha256": "65ee0ac8bc9348a575559986b32bba1f7a3dd8bbe262fd9b0141fa7d88099949",
+      "url": "https://drive.google.com/file/d/12PETz0Kd6udoPWY3yUYPGyU5tNdwlytE/view"
+    },
+    "source": {
+      "name": "CUSTODIAN-GBA-v1.0.0-rc40j-source.zip",
+      "bytes": 54457041,
+      "entries": 1765,
+      "sha256": "ea03a6c9311a22440071a79d969caa28394a14b36771a8b8a1dc99c1cc99952f",
+      "url": "https://drive.google.com/file/d/1lxvAy6WVqgFQV8dM3Qe2_0890ebwhCCv/view"
+    },
+    "evidence": {
+      "name": "RC40J-evade-timing-evidence.tar.xz",
+      "bytes": 200136,
+      "payloads": 23,
+      "sha256": "0bc54452e060964d453990e9887b266287d432ca48a62b8d9a11a7e97cd609f4",
+      "url": "https://drive.google.com/file/d/1aKPtIIILhJviNYuAWg6eGrWPeVzM3snK/view"
+    },
+    "preview": {
+      "name": "RC40J-evade-timing.png",
+      "bytes": 202929,
+      "sha256": "70ab98d6660eb6f6c979f62f3ccc3f5e44ff8775fb6f5aa96ffc2f0bc9390f3a",
+      "url": "https://drive.google.com/file/d/1zLB3A93Feu9c7QDipY9uSypgvDLHBnsS/view"
+    },
+    "checksums": {
+      "name": "RC40J-SHA256SUMS.txt",
+      "bytes": 391,
+      "sha256": "a7adf46544dc763ab00234e0f9b8baacfd9d451b6f9605b3b698c8ac045528ba",
+      "url": "https://drive.google.com/file/d/1gMmeVbeQmuRDXJ7vAVk691cnwkEhfNej/view"
+    }
+  }
+}
