@@ -1,0 +1,174 @@
+{
+  "candidate": "RC40G",
+  "parent_commit": "7f0d6201806cc99a99502b587d0de7baa7216735",
+  "parent_source_sha256": "9c564ea4a6edf37be02433ce11adb238537a826a2f4a2ba4760c47b126c414db",
+  "parent_rom_sha256": "43650cdface7461ff0c1586a6d1f66b6266b7826840822cebac6afe15f66b8b7",
+  "cartridge_count": 20,
+  "save_version": 50,
+  "header_revision": 63,
+  "flash_schema": "0x52463031",
+  "changed_production_build_tool_files": [
+    "approachability.h",
+    "build.py",
+    "courier.h",
+    "game.c",
+    "inspect_save.py",
+    "persistence.h",
+    "release_version.h",
+    "ui_rc4.h",
+    "quarry.h"
+  ],
+  "original_root_tests_unchanged": 83,
+  "source_zip_crc": true,
+  "clean_rebuild_byte_identical": true,
+  "memory": {
+    "ewram": 252844,
+    "ewram_free": 9300,
+    "iwram_code": 21660,
+    "iwram_bss": 2396,
+    "iwram_safe_free": 520
+  },
+  "materials": {
+    "raw": 1,
+    "metal": 2,
+    "electronics": 3,
+    "munitions": 4,
+    "stone": 5,
+    "belt_transient_flags": [
+      16,
+      32
+    ],
+    "depot_stone_storage": "previously unused machine_out at depot anchor; shared capacity",
+    "new_payload_fields": 0,
+    "legacy_pre_v50_depot_output_must_be_zero": true
+  },
+  "natural_paid_chain": {
+    "parent": "quarry-v49.sav",
+    "belt": [
+      28,
+      85
+    ],
+    "source_depot": [
+      26,
+      85
+    ],
+    "second_depot": [
+      33,
+      89
+    ],
+    "source_stone_observed": 5,
+    "construction_spend_stone": 1,
+    "cold_crc": "c1f91931",
+    "cross_region_paid_campaign": false,
+    "retained_failed_attempts": [
+      "second depot unaffordable before collection",
+      "uncommissioned courier in starter checkpoint"
+    ]
+  },
+  "controlled_transport": {
+    "quarry_adjacency": true,
+    "shared_capacity": true,
+    "one_hop": true,
+    "mixed_merge": true,
+    "splitter_fairness": true,
+    "recall": true,
+    "inbound_reservation": true,
+    "destination_feed": true,
+    "loaded_demolition_rejected": true,
+    "material_menu_wrap": true,
+    "four_concurrent_deliveries": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "materials": [
+      "stone",
+      "metal",
+      "electronics",
+      "munitions"
+    ],
+    "source_reserve": 1,
+    "stone_total": 3,
+    "proof_mask": 15,
+    "deterministic_ticks": 2000,
+    "cold_crc": "29101abe",
+    "corrupt_newest_fallback": true,
+    "controlled_fixture": true
+  },
+  "migration": {
+    "fixtures": 528,
+    "passed": 528,
+    "legacy": 263,
+    "v49_migrated": 263,
+    "actual_quarry_v49": 2,
+    "process_receipts": 1584,
+    "parent_crc_equal": true,
+    "old_bank_byte_identical": true,
+    "cold_reload": true,
+    "corrupt_newest_fallback": true
+  },
+  "focused_inherited": {
+    "passed": 15,
+    "suites": [
+      "courier",
+      "rc33c",
+      "rc33d",
+      "rc34c",
+      "rc34c1",
+      "rc35f",
+      "rc35f1",
+      "rc36a",
+      "rc36b",
+      "rc37",
+      "rc38e",
+      "rc39a",
+      "surfaces",
+      "ui_rc4",
+      "ui_rc5"
+    ],
+    "full_inherited": false
+  },
+  "quest_feedback_replay": true,
+  "four_route_replay": true,
+  "packaging_preview_regeneration_restored": true,
+  "native_mgba": false,
+  "github_binary_publication": false,
+  "integrated_endurance": false,
+  "full_release_acceptance": false,
+  "personal_save_used": false,
+  "artifacts": {
+    "rom": {
+      "name": "CUSTODIAN-GBA-v1.0.0-rc40g.gba",
+      "bytes": 16777216,
+      "sha256": "2a0cf1832bfa7243878e40e3ec08fc976472a39564aac191fe381d17a5b363b5",
+      "url": "https://drive.google.com/file/d/173NjfxIsLexkPku3-pFRVt82sifC7rY0/view"
+    },
+    "source": {
+      "name": "CUSTODIAN-GBA-v1.0.0-rc40g-source.zip",
+      "bytes": 47056237,
+      "entries": 1722,
+      "sha256": "6ce96d294cafb4f672b1da1543e631502c43f82dfc1a9ebc66694ffc82b3a31f",
+      "url": "https://drive.google.com/file/d/1b0ncrXd-QhSETlbjRxenh3OTBL7Lrozz/view"
+    },
+    "evidence": {
+      "name": "RC40G-stone-logistics-evidence.tar.xz",
+      "bytes": 194940,
+      "payload_files": 1161,
+      "sha256": "83cf939347821ccf1c48cdece051963713c147b1f280abd4eaaddb36f2c328d8",
+      "url": "https://drive.google.com/file/d/1bDilsvgAzwQMLrEko7Th840Q-poDPA_O/view"
+    },
+    "checksums": {
+      "name": "RC40G-SHA256SUMS.txt",
+      "bytes": 305,
+      "sha256": "69a1550a5a7ad4de5a5f9effda13a38e7877e322d2fc3153dcd469cd449902eb",
+      "url": "https://drive.google.com/file/d/1lZ32B-s4_a5TbkSeYyRYYWOGFYGYZj0V/view"
+    },
+    "preview": {
+      "name": "RC40G-stone-logistics.png",
+      "bytes": 33167,
+      "sha256": "d45884ead70b2f4c088a98ded8ada60c404ad88b1f821a1db475bf41e25855b0",
+      "url": "https://drive.google.com/file/d/11iS5Ktei6ZW0VNBuR3STBkfIv9fi4D4-/view"
+    }
+  }
+}

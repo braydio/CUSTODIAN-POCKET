@@ -167,3 +167,7 @@ RC36A reuses four existing commercial relic tiles with runtime population dots; 
 ## RC40F stone quarry (IND-STONE-01)
 
 Runtime contract: building kind71, one 16x16 ground tile, normal structure collision and occlusion, HP8. Provisional indexed idle/operating sprite states, surveyed source corner markers distinct from finite manual deposits, power accent, output capacity bar, inspection and disabled/manual-off/repair state cues. No conveyor ports or automatic stone transport in this slice; player collects at reachable adjacent side. Preserve actual footprint/anchor, readability at 240x160 and terrain eligibility markers. Future editable 3D master, matched camera/lighting and native visual review remain planned; no art approval or native acceptance implied. See [RC40F release](releases/rc40f/README.md).
+
+## RC40G stone cargo visual contract
+
+Existing quarry art remains provisional; adjacent belt unloading uses distinct stone cargo (ID5), neutral rock-pile belt marker, stone convoy marker and existing stone inventory icon in shared depot status, route editor and interaction HUD. Host frames in [RC40G release](releases/rc40g/README.md); no new external master or approval, native readability pending. Preserve resource identities, 16x16 quarry anchor and cardinal outlet semantics; no crusher or dedicated new structure in this slice.
