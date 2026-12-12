@@ -1,0 +1,43 @@
+{
+  "original": {
+    "pass": 34,
+    "fail": 42,
+    "timeout": 1,
+    "blocked": 2
+  },
+  "additional_full_pass": [
+    "test_industrial.py",
+    "test_rc34c.py",
+    "test_rc34c1.py",
+    "test_rc35c.py",
+    "test_rc35d.py",
+    "test_rc35d1.py",
+    "test_rc35e.py"
+  ],
+  "supplementary_total": 31,
+  "remaining": 11,
+  "executions": {
+    "pass": 7,
+    "fail": 2,
+    "timeout": 0
+  },
+  "movement": {
+    "start": 1171,
+    "end": 1135,
+    "updates": 8,
+    "return_exact": true
+  },
+  "release": "RC40C",
+  "schema": 46,
+  "runtime_files_byte_compared": 57,
+  "original_tests_byte_compared": 7,
+  "runtime_mismatches": 0,
+  "runtime_modified": false,
+  "native_executed": false,
+  "github_binary_publication": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1EpESvFRJZA0DflkpFZDNsoUaVA_bXJ0l/view",
+    "sha256": "07d94c727d1906a5247a9b102f21a5661f4526c5230fd3b9893ac44e40366506",
+    "bytes": 27492
+  }
+}
