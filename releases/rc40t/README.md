@@ -1,0 +1,14 @@
+# RC40T — Protected nighttime return recharge
+
+33rd cartridge candidate, header revision75, 16MiB, save v51 unchanged. Intentional roadmap change: RC40S earned checkpoint CRC29691d42 exposed returning Vanguard at full HP but 1176/1200 charge, unable to resume during night. RC40T permits live returning or manually recalled units adjacent to valid workshop, full HP and >=6 ammunition when war supply enabled, to gain up to10 charge for one actual surplus watt-tick; skip 30-tick maintenance cadence. Fixed-load forecast, shared residual budget and earlier services retained. No free resources, raid or save changes.
+
+Same input, production tactical admission/assignment defend106,55, 24300 ticks per branch, no requested engagements or diagnostic state injection. RC40S 3 natural/3 shots/0 reload/1 return/0 resume/1 loss, raw25+38-38=25, feeder8100 outage ticks. RC40T 3 natural/7 shots/6 reload/1 actual crate decrement/4 returns/3 resumes/1 loss, raw25+0-25=0, feeder22792 outage ticks. Raw consumption includes military and infrastructure repairs. Both sector7 influence200, relay not rebuilt, contested, no carrier loss. Input disposable earned save SHA256 fe31942dd7ab6e59e900dfb26ec6b63512b673b5dfd315419e26761f92220403. The unit did not survive; complete natural service circuit and renewable endurance failed. No claim of net strategic advantage. Source includes replay harness/helpers and logs.
+
+Ten focused recharge output checks passed including both night policies, floor, shared margin, readiness, preview, cap, cadence and manual off. Packed asset generation succeeded, initial ARM compile timed out, exact compiler/link/objcopy/header retry completed. ROM size/header checksum, complete ZIP CRC and all1796 parent entries retained, four modified (game.c,military_rc22.h,build.py,release_version.h), ten added,1806 entries. Independent clean archive rebuild, inherited suite execution and full reconciliation, native gameplay/save/performance, continuous feeder protection, carrier interdiction and sovereignty remain open. Last RC40N original inventory34 pass/46 fail/1 timeout/2 missing historical serializers. No personal save touched.
+
+- [ROM](https://drive.google.com/file/d/1DUyPAM6fD-yuYgFQePwWDgGnp8VJ7_sf/view) — 16777216 bytes, SHA256 7a311ab5a6622b123628d8cbd21595b3b7e36dadfad47fa036e63d1425616602
+- [Complete source ZIP](https://drive.google.com/file/d/1LJpRKfvWqLkPfF1zilLfuk1J--UyL23W/view) — 54542207 bytes, SHA256 9de8c155acf3fe96fb02fd3ca5027d7a71e1f5ffd59d6c1075ce08f4564ec6d7
+- [Checksums](https://drive.google.com/file/d/1tp3AaE1f8uH9Yohzi8OB0mvs61UO614T/view)
+- [Folder](https://drive.google.com/drive/folders/1xtMrv5LWMhAFpa-ylbQIA1RlwzkZpAzI)
+
+Drive metadata hashes match exact local artifacts. Development candidate only; next priority safe service perimeter and renewable repair conservation under natural pressure. GitHub binary release outstanding.
