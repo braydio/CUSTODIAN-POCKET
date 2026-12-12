@@ -163,3 +163,7 @@ RC36A reuses four existing commercial relic tiles with runtime population dots; 
 - [ART-S01 — measured asset manifest](docs/art/ART-S01_MANIFEST.md)
 - [3D artwork production roadmap](docs/art/3D_PRERENDERED_STRUCTURE_ROADMAP.md)
 - [Integrated gameplay roadmap](docs/roadmaps/INTEGRATED_POST_RC32_ROADMAP.md)
+
+## RC40F stone quarry (IND-STONE-01)
+
+Runtime contract: building kind71, one 16x16 ground tile, normal structure collision and occlusion, HP8. Provisional indexed idle/operating sprite states, surveyed source corner markers distinct from finite manual deposits, power accent, output capacity bar, inspection and disabled/manual-off/repair state cues. No conveyor ports or automatic stone transport in this slice; player collects at reachable adjacent side. Preserve actual footprint/anchor, readability at 240x160 and terrain eligibility markers. Future editable 3D master, matched camera/lighting and native visual review remain planned; no art approval or native acceptance implied. See [RC40F release](releases/rc40f/README.md).
