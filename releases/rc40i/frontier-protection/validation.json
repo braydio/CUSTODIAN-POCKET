@@ -1,0 +1,135 @@
+{
+  "candidate": "RC40I",
+  "baseline_commit": "2e23b7b9550c9cfb16da905ccad2aa5322c2a10c",
+  "cartridge_count": 22,
+  "save_version": 51,
+  "source_sha256": "26476151d179b427da3e9d8700c5421926108796ca1e7cde5f94582ddd3b4c3d",
+  "rom_sha256": "a057fe8caff16896c44092607b37585023e44bcab781d2455477d4aef28ac491",
+  "source_entries": 1763,
+  "source_crc": true,
+  "root_runtime_headers": 59,
+  "root_tests": 83,
+  "mismatches": 0,
+  "parent_crc": "41d0bc0a",
+  "baseline": {
+    "crc": "ed57f022",
+    "byte_identical": true,
+    "clear_ray_pairs": [
+      0,
+      0,
+      951
+    ],
+    "in_range_pairs": [
+      902,
+      930,
+      1062
+    ]
+  },
+  "field_service": {
+    "capacity": 8,
+    "occupied": 8,
+    "removed_empty_unpowered_workshop": [
+      63,
+      17
+    ],
+    "removed_slot": 7,
+    "relocated_workshop": [
+      81,
+      18
+    ],
+    "reused_slot": 7,
+    "geometrically_covered_structures": 3,
+    "whole_network_coverage_verified": false,
+    "expansion_justified": false
+  },
+  "relocation": {
+    "unconnected_feed_crc": "9dcefc7f",
+    "connected_feed_crc": "10d32b42",
+    "minimum_target_hp": 0,
+    "final_hp": 8,
+    "workshop_raw": 20
+  },
+  "flank": {
+    "initial_crc": "8256146e",
+    "corrected_crc": "cf78b7fd",
+    "corrected_outages": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "corrected_target_hp": 3
+  },
+  "combined_single": {
+    "crc": "e87e854b",
+    "target_min_hp": 3,
+    "target_final_hp": 8,
+    "post_window_outages": [
+      0,
+      0,
+      220,
+      219
+    ]
+  },
+  "final_combined": {
+    "paid_placements": 8,
+    "cost": {
+      "raw": 29,
+      "stone": 14,
+      "metal": 7,
+      "electronics": 4
+    },
+    "natural_raids_total": 1,
+    "raid_admitted_during_setup": true,
+    "attackers": 5,
+    "raid_active_ticks": 527,
+    "raid_outages": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "target_initial_hp": 8,
+    "target_min_hp": 3,
+    "target_final_hp": 8,
+    "damage": 5,
+    "repair": 5,
+    "post_setup_ticks": 97200,
+    "post_setup_additional_launches": 0,
+    "post_setup_outages": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "min_charge": 7775,
+    "raw_arrivals_post_setup": 22,
+    "raw_drops_post_setup": 2,
+    "workshop_raw_final": 20,
+    "feed_output_final": 4,
+    "ready_crc": "5b5b0b26",
+    "end_crc": "365e9c25",
+    "full_replay_byte_identical": true
+  },
+  "cold_restores": 25,
+  "unique_crcs": 21,
+  "previous_bank_comparisons": 23,
+  "corruption_fallbacks": 2,
+  "natural_single_raid_survival_pass": true,
+  "local_renewable_recovery_pass": true,
+  "repeated_natural_survival": false,
+  "integrated_endurance": false,
+  "prior_root_sweep_83_retained": true,
+  "prior_migrations_1063_retained": true,
+  "verified_runtime_defect": false,
+  "runtime_modified": false,
+  "native_mgba_acceptance": false,
+  "github_binary_publication": false,
+  "full_release_acceptance": false,
+  "evidence": {
+    "url": "https://drive.google.com/file/d/1ONTJmZJ5jEjZZdeXk4TB_q2YS2MyZbWA/view",
+    "sha256": "197a95628db1fc357ca9057726022ddfed8ac50d34166bc10640b90b12a6c606",
+    "bytes": 34880,
+    "payload_files": 152
+  }
+}
