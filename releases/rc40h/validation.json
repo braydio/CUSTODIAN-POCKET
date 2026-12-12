@@ -1,0 +1,99 @@
+{
+  "candidate": "RC40H",
+  "parent_commit": "73962e236d9bb32e0776e2772f99ab0efe13620b",
+  "parent_rom_sha256": "2a0cf1832bfa7243878e40e3ec08fc976472a39564aac191fe381d17a5b363b5",
+  "parent_source_sha256": "6ce96d294cafb4f672b1da1543e631502c43f82dfc1a9ebc66694ffc82b3a31f",
+  "source_render_sha256": "08a5ad40198b382a8fc067a6fd1a9a5c23950f080f0e752892b211cbb592b2f9",
+  "source_manifest_entries": 219,
+  "frames": 216,
+  "directions": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "source_fps": 24,
+  "canvas": [
+    52,
+    52
+  ],
+  "anchor": [
+    26,
+    43
+  ],
+  "packed_bytes": 584064,
+  "packed_sha256": "1718482098307466f26923e6506251eb23660afc4819c124a7d4a5e0e363574a",
+  "source_clip_seconds": 1.0833333333333333,
+  "visual_ticks": 16,
+  "simulation_hz": 30,
+  "dodge_ticks": 4,
+  "cooldown_ticks": 16,
+  "body_only": true,
+  "vfx_added": false,
+  "save_version": 50,
+  "header_revision": 64,
+  "cartridge_count": 21,
+  "differential_trace_lines": 136,
+  "serialized_state_trace_equal": true,
+  "active_dodge_save_replay": true,
+  "actual_v50_parent_cold_crc": "130ef96f",
+  "actual_v50_parent_sha256": "eb23b96352cae162dff2167555b9579d3ff9c22684840bf0a337989efae78f9a",
+  "original_tests_unchanged": 83,
+  "clean_rebuild_exact": true,
+  "memory": {
+    "ewram": 252844,
+    "iwram_code": 21660,
+    "iwram_bss": 2400,
+    "iwram_safe_free": 516
+  },
+  "full_inherited_regression": false,
+  "integrated_endurance": false,
+  "native_mgba": false,
+  "github_binary_publication": false,
+  "full_release_acceptance": false,
+  "personal_save_used": false,
+  "artifacts": {
+    "rom": {
+      "name": "CUSTODIAN-GBA-v1.0.0-rc40h.gba",
+      "bytes": 16777216,
+      "sha256": "9b77511a008c51cb1df2736346ffe27ab281a81180a3bbd2ea6abccc47128588",
+      "url": "https://drive.google.com/file/d/1x9Lkn-NdOUDkU1-PmaFSAfgENlXfKbUm/view"
+    },
+    "source": {
+      "name": "CUSTODIAN-GBA-v1.0.0-rc40h-source.zip",
+      "bytes": 54357512,
+      "entries": 1730,
+      "sha256": "9f013d393ed6846c777e773b3f5388b98bceaa32055ebb6d14fbd71a4eb83d71",
+      "url": "https://drive.google.com/file/d/1x9qDT6mR2oYQ02f0lVYoM1cCshjj-ahh/view"
+    },
+    "evidence": {
+      "name": "RC40H-aerial-evade-evidence.tar.xz",
+      "bytes": 293996,
+      "payload_files": 57,
+      "sha256": "aa61f1b7008be04614077f2cf8434d3f845e225472051d3a810caffa6c783d0b",
+      "url": "https://drive.google.com/file/d/1ryFi4M-hsFLRSx50M-rKs8TaEuDxFCQv/view"
+    },
+    "checksums": {
+      "name": "RC40H-SHA256SUMS.txt",
+      "bytes": 302,
+      "sha256": "c8eb7a1f4120f3a7d11931f5c2921e1f8ab61c745ef94f1fc03a1540f4e7901a",
+      "url": "https://drive.google.com/file/d/1k-FKrAofMMP0HPzlZTy_-8GUbVaZVm-p/view"
+    },
+    "sprites": {
+      "name": "RC40H-aerial-evade-sprites.png",
+      "bytes": 36081,
+      "sha256": "75c8ce74eebc2058bfb572808893e0bf0c389fb3a293973249f8d49fb720aa68",
+      "url": "https://drive.google.com/file/d/1l7Adqfv0DKjQEGnAlhqblmugaZeRpo4q/view"
+    },
+    "runtime": {
+      "name": "RC40H-aerial-evade-runtime.png",
+      "bytes": 219526,
+      "sha256": "f03e5537c7a64e2b0e24faeab897b763f72e2abfe7ddcf518c989823afa91951",
+      "url": "https://drive.google.com/file/d/1an0yGG1-obABps-hjUf2G-XyrySbe9Os/view"
+    }
+  }
+}

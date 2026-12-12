@@ -171,3 +171,7 @@ Runtime contract: building kind71, one 16x16 ground tile, normal structure colli
 ## RC40G stone cargo visual contract
 
 Existing quarry art remains provisional; adjacent belt unloading uses distinct stone cargo (ID5), neutral rock-pile belt marker, stone convoy marker and existing stone inventory icon in shared depot status, route editor and interaction HUD. Host frames in [RC40G release](releases/rc40g/README.md); no new external master or approval, native readability pending. Preserve resource identities, 16x16 quarry anchor and cardinal outlet semantics; no crusher or dedicated new structure in this slice.
+
+## RC40H Operator Aerial Evade V4
+
+Owner source render ZIP preserved intact in complete RC40H source; eight directions, 27 body-only frames at24 FPS, 52x52 indexed packed sprites, fixed (26,43) anchor. Existing Operator palette and occlusion path; visual retime to existing dodge cooldown, no source animation edits. [Release and host captures](releases/rc40h/README.md). Native motion/visual approval pending. ANIM-VFX-01 is separate planned effect atlas/event/attachment contract; no baked particles in body frames and no approval of future effect assets implied.
